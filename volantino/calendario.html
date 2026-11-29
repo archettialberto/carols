@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PF;src:url(fonts/PlayfairDisplay.ttf);font-weight:400 900}
+@font-face{font-family:PF;font-style:italic;src:url(fonts/PlayfairDisplay-Italic.ttf);font-weight:400 900}
+:root{--cream:#f6ead0;--gold:#d9b46a;--red:#a3261f}
+*{margin:0;box-sizing:border-box}
+html,body{width:1024px;height:1536px;overflow:hidden}
+body{font-variant-numeric:lining-nums;position:relative;background:url(image.png) 0 0/1024px 1536px;font-family:PF;color:var(--cream)}
+.patch{position:absolute;left:24px;right:24px;top:236px;height:1011px;background:#0a2519;
+ -webkit-mask-image:linear-gradient(#0000,#000 3px,#000 calc(100% - 20px),#0000);mask-image:linear-gradient(#0000,#000 3px,#000 calc(100% - 20px),#0000)}
+.patch svg{width:100%;height:100%;display:block}
+.page{position:absolute;left:0;right:0;top:236px;display:flex;flex-direction:column;align-items:center}
+h1{font-family:PF;font-weight:600;font-size:64px;line-height:1;letter-spacing:.5px;font-variant:small-caps;color:var(--cream);text-shadow:0 2px 6px #0008}
+.banner{position:relative;margin-top:16px;width:480px;height:70px}
+.banner svg{position:absolute;inset:0}
+.banner span{position:absolute;left:36px;right:36px;top:4px;height:54px;padding-bottom:2px;display:flex;align-items:center;justify-content:center;font-family:PF;font-style:italic;font-weight:500;font-size:34px;color:var(--cream)}
+ol{list-style:none;padding:0;width:740px;margin-top:26px}
+li{display:grid;grid-template-columns:150px 1fr;align-items:center;height:79px;position:relative}
+li+li::before{content:"";position:absolute;left:158px;right:0;top:0;height:1px;background:#d9b46a66}
+li+li::after{content:"";position:absolute;left:calc((100% + 158px) / 2);top:.5px;width:14px;height:14px;background:var(--gold);transform:translate(-50%,-50%);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.date{position:relative;width:140px;height:50px}
+.date svg{position:absolute;inset:0;overflow:visible}
+.date b{position:absolute;left:6px;right:6px;top:0;bottom:2px;display:flex;align-items:center;justify-content:center;font-family:PF;font-weight:700;font-size:26px;letter-spacing:1px;color:var(--cream)}
+.w{padding-left:22px;border-left:2px solid var(--gold);margin-left:8px}
+.p{font-family:PF;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:1.2px;text-transform:uppercase;color:var(--cream)}
+.p i{font-style:normal;color:var(--gold);margin:0 8px}
+.x{font-family:PF;font-style:italic;font-size:20px;line-height:1.2;color:#e9dcc0;margin-top:2px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .05  0 0 0 0 .17  0 0 0 0 .12  0 0 0 .22 0"/></filter>
+ <radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#0a251b"/><stop offset="1" stop-color="#09231a"/></radialGradient>
+ <g id="sprig">
+  <path d="M0 0C14-2 30-4 48-2" stroke="#c99a48" stroke-width="2" fill="none"/>
+  <g fill="#d6ad5c"><ellipse cx="14" cy="-8" rx="9" ry="3.5" transform="rotate(-35 14 -8)"/><ellipse cx="14" cy="7" rx="9" ry="3.5" transform="rotate(35 14 7)"/>
+  <ellipse cx="28" cy="-9" rx="9" ry="3.5" transform="rotate(-35 28 -9)"/><ellipse cx="28" cy="6" rx="9" ry="3.5" transform="rotate(35 28 6)"/>
+  <ellipse cx="4" cy="0" rx="8" ry="3" /></g>
+  <circle cx="42" cy="-8" r="4.5" fill="#c2271f"/><circle cx="46" cy="5" r="4.5" fill="#c2271f"/><circle cx="36" cy="2" r="4" fill="#d83a2c"/>
+ </g>
+</defs></svg>
+<div class="page">
+ <h1>Christmas Carol Choir</h1>
+ <div class="banner"><svg viewBox="0 0 480 70">
+   <path d="M0 14H36V66H0L18 40ZM480 14H444V66H480L462 40Z" fill="#7c1813"/>
+   <path d="M36 58V66H26ZM444 58V66H454Z" fill="#5c100c"/>
+   <path d="M36 4H444V58H36Z" fill="#a3261f"/>
+   <path d="M44 10H436M44 52H436" stroke="#d9b46a" stroke-width="1.2" opacity=".7"/>
+  </svg><span>Il calendario di Natale</span></div>
+ <ol>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>4 DIC</b></div><div class="w"><div class="p">Clusane<i>·</i>19:30</div><div class="x">Ristorante Muliner · aperitivo con canti</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>5 DIC</b></div><div class="w"><div class="p">Calino<i>·</i>20:00</div><div class="x">Canti sotto l’albero · piazza dell’Oratorio</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>6 DIC</b></div><div class="w"><div class="p">Rovato</div><div class="x">15:00 RSA · 17:00–18:00 piazza Cavour</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>8 DIC</b></div><div class="w"><div class="p">Passirano<i>·</i>15:00</div><div class="x">Piazza Europa</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>19 DIC</b></div><div class="w"><div class="p">Brescia</div><div class="x">Festa di Natale · ristorante Nineteen</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>24 DIC</b></div><div class="w"><div class="p">Clusane</div><div class="x">Sul sagrato, dopo la Messa delle 22:00</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>26 DIC</b></div><div class="w"><div class="p">Rovato<i>·</i>11:00</div><div class="x">Santo Stefano · Messa e canti fuori dalla chiesa</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>30 DIC</b></div><div class="w"><div class="p">Adro<i>·</i>sera</div><div class="x">Grande concerto in chiesa</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>3 GEN</b></div><div class="w"><div class="p">Iseo</div><div class="x">Pieve di Sant’Andrea · Messa e concerto</div></div></li>
+  <li><div class="date"><svg viewBox="0 0 140 50"><path d="M0 4H140L128 25L140 46H0L12 25Z" fill="#a3261f"/><path d="M12 9H128" stroke="#e7b9a0" stroke-width="1" opacity=".35"/></svg><b>10 GEN</b></div><div class="w"><div class="p">Paderno<i>·</i>10:00</div><div class="x">Messa e concerto</div></div></li>
+ </ol>
+</div>
+</body></html>
