@@ -680,51 +680,51 @@
       {
         "voice": "soprano",
         "file": "recordings/the-first-nowell/soprano.m4a",
-        "seconds": 270.9,
+        "seconds": 161.8,
         "tempo": 84,
-        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/the-first-nowell.musicxml (tools/cantai_scores.py)",
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/the-first-nowell.musicxml (tools/cantai_scores.py), cut to stanzas 1–3",
         "play": "recordings/the-first-nowell/play-soprano.m4a",
-        "play_seconds": 276.4,
+        "play_seconds": 168.4,
         "lead": "recordings/the-first-nowell/play-lead-soprano.m4a",
-        "lead_seconds": 277.4
+        "lead_seconds": 168.4
       },
       {
         "voice": "alto",
         "file": "recordings/the-first-nowell/alto.m4a",
-        "seconds": 270.9,
+        "seconds": 161.8,
         "tempo": 84,
-        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/the-first-nowell.musicxml (tools/cantai_scores.py)",
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/the-first-nowell.musicxml (tools/cantai_scores.py), cut to stanzas 1–3",
         "play": "recordings/the-first-nowell/play-alto.m4a",
-        "play_seconds": 276.4,
+        "play_seconds": 168.4,
         "lead": "recordings/the-first-nowell/play-lead-alto.m4a",
-        "lead_seconds": 277.4
+        "lead_seconds": 168.4
       },
       {
         "voice": "tenor",
         "file": "recordings/the-first-nowell/tenor.m4a",
-        "seconds": 270.9,
+        "seconds": 161.8,
         "tempo": 84,
-        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/the-first-nowell.musicxml (tools/cantai_scores.py)",
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/the-first-nowell.musicxml (tools/cantai_scores.py), cut to stanzas 1–3",
         "play": "recordings/the-first-nowell/play-tenor.m4a",
-        "play_seconds": 276.4,
+        "play_seconds": 168.4,
         "lead": "recordings/the-first-nowell/play-lead-tenor.m4a",
-        "lead_seconds": 277.4
+        "lead_seconds": 168.4
       },
       {
         "voice": "bass",
         "file": "recordings/the-first-nowell/bass.m4a",
-        "seconds": 270.9,
+        "seconds": 161.8,
         "tempo": 84,
-        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/the-first-nowell.musicxml (tools/cantai_scores.py)",
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/the-first-nowell.musicxml (tools/cantai_scores.py), cut to stanzas 1–3",
         "play": "recordings/the-first-nowell/play-bass.m4a",
-        "play_seconds": 276.4,
+        "play_seconds": 168.4,
         "lead": "recordings/the-first-nowell/play-lead-bass.m4a",
-        "lead_seconds": 277.4
+        "lead_seconds": 168.4
       },
       {
         "voice": "choir",
         "file": "recordings/the-first-nowell/choir.m4a",
-        "seconds": 270.9,
+        "seconds": 161.9,
         "built": true
       }
     ],

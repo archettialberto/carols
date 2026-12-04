@@ -47,6 +47,9 @@ harmonization was substituted; the supplied scans remain the source.
   voice crossings deserve an independent musical proofreading pass; pencil
   strokes obscure some printed stems. These are explicit review points, not a
   claim of a fully verified edition.
+- Only stanzas 1–3 are sung (user choice, 2026-12-04): 4 and 5 stay in the data, hidden by
+  `hidden_verses`. The Cantai parts were cut to those stanzas (161.8 s, faded before stanza 4);
+  the full WAVs stay local in `full/`.
 
 ## Jingle Bells
 

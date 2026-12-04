@@ -64,8 +64,8 @@ class ScoresTest(unittest.TestCase):
 
     def test_all_printed_verses_and_chorus_order(self):
         nowell=performance(self.songs['the-first-nowell'],'all')
-        self.assertEqual(len(nowell['bars']),125)
-        self.assertEqual([nowell['bars'][i*25]['verse'] for i in range(5)],list(range(1,6)))
+        self.assertEqual(len(nowell['bars']),75)  # stanzas 4–5 hidden
+        self.assertEqual([nowell['bars'][i*25]['verse'] for i in range(3)],[1,2,3])
         jingle=performance(self.songs['jingle-bells'],'all')
         self.assertEqual(len(jingle['bars']),112)
         self.assertEqual([jingle['bars'][i*32]['verse'] for i in range(3)],[1,2,3])
@@ -113,7 +113,7 @@ class ScoresTest(unittest.TestCase):
         # A final return replays its measures once, silencing a listed pickup.
         song['final_playback']=[{'measure':25,'silence_last':['bass']}]
         p=performance(song,'all')
-        self.assertEqual(len(p['bars']),126)
+        self.assertEqual(len(p['bars']),76)
         self.assertTrue(p['bars'][-1]['final_return'])
         self.assertEqual(p['bars'][-1]['parts']['bass'][-1]['pitch'],'R')
         self.assertEqual(p['bars'][-2]['parts']['bass'][-1]['pitch'],'D3')
