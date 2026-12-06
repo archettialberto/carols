@@ -224,7 +224,7 @@ Run locally: `python app.py`, then open http://localhost:8000. Validate with `py
   key gets `"transpose": <semitones>`.
 - `.venv/bin/python tools/recordings.py build` joins separate parts into one track per voice,
   `recordings/<song-id>/play-<voice>.m4a`: the spoken title (`title.m4a`, Piper TTS, offline voices in
-  gitignored `.tts/`), the voice's first note on the app's piano and a metronome count-in (one bar,
+  gitignored `.tts/`), the voice's first note (the MuseScore piano render `recordings/piano-notes.m4a`, one note a bar from `tools/recordings.py piano-notes`; else the app's synthesized piano) and a metronome count-in (one bar,
   two when a bar has under three beats; beat group as in the engraving), both computed from the song
   data, then the recording one beat after the last click. Decoded and encoded once, sample-accurate.
   A solo track (`play-<voice>`) skips the bars at the start and end where that voice does not sing

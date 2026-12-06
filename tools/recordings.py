@@ -2,6 +2,7 @@
 
     python tools/recordings.py convert <input> <song-id> <voice> [--source TEXT]
     .venv/bin/python tools/recordings.py build [--retitle]
+    python tools/recordings.py piano-notes [<musescore-wav>]
 
 convert: writes recordings/<song-id>/<voice>.m4a in the one repo format (AAC-LC, mono, 48 kHz,
 64 kbit/s, loudness -16 LUFS, true peak -1.5 dBTP, metadata stripped; plays in every browser,
@@ -16,7 +17,8 @@ build: for every song with S/A/T/B recordings, writes recordings/<song-id>/play-
 one track a voice's playlist plays. It joins separate parts, sample-accurately, and encodes once:
   1. the spoken title: recordings/<song-id>/title.m4a (Piper TTS, offline voices in the gitignored
      .tts/; made once, --retitle remakes it);
-  2. the voice's first sounding note on the app's piano spectrum, and
+  2. the voice's first sounding note: the MuseScore piano render (recordings/piano-notes.m4a, made
+     with `piano-notes`; see PIANO_NOTES), else the app's synthesized piano, and
   3. a metronome count-in at the score's tempo and beat (one bar; two bars when a bar has fewer
      than three beats), both computed from data/<song-id>.json, so the score stays the ground truth;
   4. the recording itself (<voice>.m4a), starting one beat after the last click.
@@ -122,6 +124,62 @@ def piano_tone(midi, length=2.2, held=1.7):
     return wave_*env
 
 
+# Sampled piano for the starting notes: MuseScore Studio renders scratch/piano-notes.musicxml (one note
+# a bar, 4/4 at quarter = 60, from PIANO_LOW to PIANO_HIGH chromatically, the WAV starting at bar 1);
+# `piano-notes <wav>` stores it here. Without it the synthesized piano_tone is used.
+PIANO_NOTES = ROOT/'recordings'/'piano-notes.m4a'
+PIANO_LOW, PIANO_HIGH, PIANO_BAR = 36, 84, 4.0
+NAMES = ['C', 'C', 'D', 'D', 'E', 'F', 'F', 'G', 'G', 'A', 'A', 'B']
+
+
+def piano_notes_score(target):
+    """One piano note per bar (half note then half rest), on a grand staff, for MuseScore."""
+    bars = []
+    for k, midi in enumerate(range(PIANO_LOW, PIANO_HIGH + 1)):
+        staff = 1 if midi >= 60 else 2
+        alter = '<alter>1</alter>' if NAMES[midi % 12] == NAMES[(midi - 1) % 12] else ''
+        note = (f'<note><pitch><step>{NAMES[midi % 12]}</step>{alter}<octave>{midi//12 - 1}</octave></pitch>'
+                f'<duration>2</duration><voice>{staff}</voice><type>half</type><staff>{staff}</staff></note>'
+                f'<note><rest/><duration>2</duration><voice>{staff}</voice><type>half</type><staff>{staff}</staff></note>')
+        other = 3 - staff
+        rest = f'<note><rest measure="yes"/><duration>4</duration><voice>{other}</voice><staff>{other}</staff></note>'
+        head = ('<attributes><divisions>1</divisions><key><fifths>0</fifths></key><time><beats>4</beats>'
+                '<beat-type>4</beat-type></time><staves>2</staves><clef number="1"><sign>G</sign><line>2</line></clef>'
+                '<clef number="2"><sign>F</sign><line>4</line></clef></attributes>'
+                '<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit>'
+                '<per-minute>60</per-minute></metronome></direction-type><sound tempo="60"/></direction>') if k == 0 else ''
+        bars.append(f'<measure number="{k + 1}">{head}{note}<backup><duration>4</duration></backup>{rest}</measure>')
+    target.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<score-partwise version="3.1"><work><work-title>'
+                      'Piano notes</work-title></work><part-list><score-part id="P1"><part-name>Piano</part-name>'
+                      '<score-instrument id="P1-I1"><instrument-name>Piano</instrument-name></score-instrument>'
+                      '<midi-instrument id="P1-I1"><midi-program>1</midi-program></midi-instrument></score-part>'
+                      '</part-list><part id="P1">' + ''.join(bars) + '</part></score-partwise>\n')
+
+
+def store_piano_notes(source):
+    """The MuseScore piano render, kept almost lossless (it is cut into notes, then encoded again)."""
+    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', str(source), '-vn', '-map_metadata', '-1',
+                    '-ac', '1', '-ar', str(RATE), '-c:a', 'aac', '-b:a', '192k', '-aac_coder', 'fast',
+                    '-movflags', '+faststart', str(PIANO_NOTES)], check=True)
+
+
+_piano_samples = None
+
+
+def sampled_tone(midi, held=1.7, length=2.2):
+    """The rendered piano note `midi`, held `held` s then damped like the app's piano (0.06 s)."""
+    import numpy as np
+    global _piano_samples
+    if not PIANO_NOTES.exists() or not PIANO_LOW <= midi <= PIANO_HIGH:
+        return None
+    if _piano_samples is None:
+        _piano_samples = decode(PIANO_NOTES)
+    at = round((midi - PIANO_LOW)*PIANO_BAR*RATE)
+    tone = _piano_samples[at:at + round(length*RATE)].copy()
+    t = np.arange(len(tone))/RATE
+    return tone*np.where(t > held, np.exp(-(t - held)/.06), 1)
+
+
 def click(accent):
     """A short woodblock-like metronome tick; the first beat of each bar is higher."""
     import numpy as np
@@ -199,7 +257,9 @@ def track(song, voice, entry, title, recording=None, trim=False):
     speech = decode(title)
     speech *= .9*level/max(np.sqrt(np.mean(speech[np.abs(speech) > .02]**2)), 1e-6)
     first = next(e for e in performance(song, 'all')['events'][voice])
-    tone = piano_tone(first['midi'] + entry.get('transpose', 0))
+    tone = sampled_tone(first['midi'] + entry.get('transpose', 0))
+    if tone is None:
+        tone = piano_tone(first['midi'] + entry.get('transpose', 0))
     tone *= 1.6*level/np.abs(tone).max()
     beat, per_bar, clicks = count_in(song)
     lead = np.zeros(round(clicks*beat*RATE))
@@ -247,7 +307,7 @@ def fingerprint(song, entries):
     """Hash of everything a song's built tracks depend on: its parts, title, data and this script."""
     h = hashlib.sha256()
     for path in sorted({ROOT/e['file'] for e in entries if e['voice'] != 'choir'}) + [
-            ROOT/'recordings'/song['id']/'title.m4a', ROOT/'data'/f"{song['id']}.json", pathlib.Path(__file__)]:
+            ROOT/'recordings'/song['id']/'title.m4a', ROOT/'data'/f"{song['id']}.json", pathlib.Path(__file__), PIANO_NOTES]:
         h.update(path.name.encode()); h.update(path.read_bytes() if path.exists() else b'-')
     return h.hexdigest()
 
@@ -318,11 +378,20 @@ if __name__ == '__main__':
     c.add_argument('input'); c.add_argument('song_id'); c.add_argument('voice'); c.add_argument('--source')
     p = commands.add_parser('piano', help='parts played by the app piano (songs Cantai cannot sing)')
     p.add_argument('song_id')
+    n = commands.add_parser('piano-notes', help='without input: write scratch/piano-notes.musicxml; '
+                            'with the MuseScore WAV: store it as the starting notes')
+    n.add_argument('input', nargs='?')
     b = commands.add_parser('build')
     b.add_argument('--retitle', action='store_true', help='remake the spoken titles')
     args = parser.parse_args()
     if args.command == 'convert':
         print(convert(args.input, args.song_id, args.voice, args.source).relative_to(ROOT))
+    elif args.command == 'piano-notes':
+        if args.input:
+            store_piano_notes(args.input); print(PIANO_NOTES.relative_to(ROOT))
+        else:
+            (ROOT/'scratch').mkdir(exist_ok=True)
+            piano_notes_score(ROOT/'scratch'/'piano-notes.musicxml'); print('scratch/piano-notes.musicxml')
     elif args.command == 'piano':
         piano(args.song_id)
     else:
