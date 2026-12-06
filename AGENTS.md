@@ -73,6 +73,9 @@ Run locally: `python app.py`, then open http://localhost:8000. Validate with `py
 - Show the minimum and never repeat information on one screen: no page title that repeats the tab,
   no captions under covers, no decorative eyebrows or taglines, no "Strofa" section beside a stanza
   number, no lyric heading or tap hints.
+- Faint falling snow behind the content (`web/snow.js`, a fixed canvas under every element: three
+  depths for parallax, ink-coloured, twice as opaque on dark paper), never in the score, off with
+  reduced motion or a hidden page.
 - Offer light, dark and device-adaptive appearance from one cycling icon button (half disc, sun, moon,
   in the tabs' colour), remember the preference, and follow live device changes in adaptive mode.
   The PDF download is always the light edition, in every theme.
