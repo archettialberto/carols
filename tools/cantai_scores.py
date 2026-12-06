@@ -86,8 +86,9 @@ ITALIAN = {
     'tà': 'tah', 'va': 'vah', 'vin': 'veen', 'za‿in': 'tsayeen', 'zia': 'tsyah',
 }
 # Whole Italian words respelled syllable by syllable where the table alone misleads: "chahs" was
-# sung with a hard k ("k ascolterà"), so the s goes to the next note, as Italian splits "a-scol".
-ITALIAN_WORDS = {'ci‿ascolterà': ['chah', 'skohl', 'teh', 'rah']}
+# sung with a hard k ("k ascolterà"), and so was "chah skohl": "tch" is never a k in English;
+# the s goes to the next note, as Italian splits "a-scol".
+ITALIAN_WORDS = {'ci‿ascolterà': ['tchah', 'skohl', 'teh', 'rah']}
 PUNCTUATION = '.,;:!?’‘\'"“”()'
 TYPES = {.25: '16th', .5: 'eighth', .75: 'eighth', 1: 'quarter', 1.5: 'quarter', 2: 'half', 3: 'half', 4: 'whole'}
 
