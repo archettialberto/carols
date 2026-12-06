@@ -49,7 +49,8 @@ DEFAULT_TITLE_VOICE = 'en_GB-alba-medium'
 RATE = 48000
 LEAD_OTHERS = .4  # "in evidenza" with recorded voices: the others at -8 dB
 PIANO_OTHERS = .25  # with piano parts, as the score's piano emphasis
-AAC = ['-vn', '-map_metadata', '-1', '-ac', '1', '-ar', str(RATE), '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart']
+# The fast coder: ffmpeg's default (twoloop) codes a sustained piano tone with audible noise.
+AAC = ['-vn', '-map_metadata', '-1', '-ac', '1', '-ar', str(RATE), '-c:a', 'aac', '-b:a', '64k', '-aac_coder', 'fast', '-movflags', '+faststart']
 ENCODE = ['-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', *AAC]
 
 
@@ -107,7 +108,15 @@ def piano_tone(midi, length=2.2, held=1.7):
     t = np.arange(int(RATE*length))/RATE
     f = 440*2**((midi-69)/12)
     partials = [1, .55, .32, .22, .12, .08, .05, .035, .02, .012]
-    wave_ = sum(a*np.sin(2*np.pi*f*(n+1)*t) for n, a in enumerate(partials) if f*(n+1) < RATE/2)
+    # The app's lowpass (biquad, Q 1): a bright hammer cutoff gliding down as the string decays.
+    # Without it every partial stays loud, and the bright tone turns to hiss in 64 kbit/s AAC.
+    low, high = min(5000, 4*f), min(12000, 14*f)
+    cutoff = low + (high - low)*np.exp(-t/.25)
+    def lowpass(fn):
+        r = fn/cutoff
+        return 1/np.sqrt((1 - r*r)**2 + r*r)
+    wave_ = sum(a*lowpass(f*(n+1))*np.sin(2*np.pi*f*(n+1)*t)
+                for n, a in enumerate(partials) if f*(n+1) < RATE/2)
     env = np.where(t < .005, t/.005*1.5, .35 + 1.15*np.exp(-(t-.005)/.35))
     env = np.where(t > held, env[int(held*RATE)]*np.exp(-(t-held)/.06), env)
     return wave_*env
