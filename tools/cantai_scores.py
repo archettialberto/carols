@@ -85,6 +85,9 @@ ITALIAN = {
     'sof': 'sohf', 'sul': 'zool', 'sù': 'soo', 'ta': 'tah', 'te': 'teh', 'to': 'toh', 'tro': 'troh',
     'tà': 'tah', 'va': 'vah', 'vin': 'veen', 'za‿in': 'tsayeen', 'zia': 'tsyah',
 }
+# Whole Italian words respelled syllable by syllable where the table alone misleads: "chahs" was
+# sung with a hard k ("k ascolterà"), so the s goes to the next note, as Italian splits "a-scol".
+ITALIAN_WORDS = {'ci‿ascolterà': ['chah', 'skohl', 'teh', 'rah']}
 PUNCTUATION = '.,;:!?’‘\'"“”()'
 TYPES = {.25: '16th', .5: 'eighth', .75: 'eighth', 1: 'quarter', 1.5: 'quarter', 2: 'half', 3: 'half', 4: 'whole'}
 
@@ -318,8 +321,9 @@ def respell_as(root, language, song=''):
                 if name not in LATIN or (name == 'in' and following != 'excelsis'):
                     continue
                 table = LATIN[name]
-            for lyric, (lead, core, trail) in zip(word, texts):
-                sung = table[core.lower()]
+            whole = ITALIAN_WORDS.get(''.join(core for _, core, _ in texts).lower()) if language == 'italian' else None
+            for k, (lyric, (lead, core, trail)) in enumerate(zip(word, texts)):
+                sung = whole[k] if whole else table[core.lower()]
                 lyric.find('text').text = lead + (sung.capitalize() if core[:1].isupper() else sung) + trail
                 if language in ('italian', 'english'):
                     # each syllable its own word: Cantai respells a whole word by English rules and
