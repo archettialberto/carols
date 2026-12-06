@@ -110,10 +110,10 @@ with sync_playwright() as p:
         page.evaluate('seek(77,false)')
         assert page.locator('#verse-now').inner_text()=='Strofa 2'
         assert page.locator('.syllable.current').inner_text()=='They'
-        options(page); page.locator('#verses .verse-chip').nth(4).click(); page.keyboard.press('Escape')
-        assert page.locator('#verse-now').inner_text()=='Strofa 5'
+        options(page); page.locator('#verses .verse-chip').nth(2).click(); page.keyboard.press('Escape')
+        assert page.locator('#verse-now').inner_text()=='Strofa 3'
         page.evaluate('seek(position+2,false)')  # the soprano enters on beat 3 of the stanza
-        assert page.locator('.syllable.current').inner_text()=='Then'
+        assert page.locator('.syllable.current').inner_text()=='And'
         if width>760:
             page.locator('#zoom-in').click(); assert page.evaluate('zoom > 1')
         # End all sounds and highlighting at the end of a run.

@@ -134,7 +134,6 @@
 </section>
 
 <section id="mini-player" class="mini" aria-label="Playlist in riproduzione" data-label="nowPlaying" hidden>
-  <input id="mini-seek" type="range" min="0" max="1" step="0.1" value="0" data-label="seek" aria-label="Posizione nel brano">
   <a id="mini-open" class="mini-info" href="#/playlist"><span id="mini-cover" class="mini-art" aria-hidden="true"></span><span class="mini-copy"><span id="mini-title" class="mini-title"></span><span id="mini-status" class="mini-sub"></span></span></a>
   <div class="mini-buttons">
     <button id="mini-previous" class="icon-btn" type="button" data-label="previousSong" aria-label="Brano precedente"><svg class="ic" aria-hidden="true"><use href="icons.svg#prev"/></svg></button>
@@ -142,6 +141,7 @@
     <button id="mini-next" class="icon-btn" type="button" data-label="nextSong" aria-label="Brano successivo"><svg class="ic" aria-hidden="true"><use href="icons.svg#next"/></svg></button>
     <button id="mini-close" class="icon-btn" type="button" data-label="stopPlaylist" aria-label="Interrompi la riproduzione"><svg class="ic" aria-hidden="true"><use href="icons.svg#close"/></svg></button>
   </div>
+  <div class="mini-progress"><span id="mini-time" class="time">0:00</span><input id="mini-seek" type="range" min="0" max="1" step="0.1" value="0" data-label="seek" aria-label="Posizione nel brano"><span id="mini-total" class="time">0:00</span></div>
 </section>
 <div class="scrim" aria-hidden="true"></div>
 </body>

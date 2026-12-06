@@ -222,7 +222,10 @@ body[data-intro] .play-btn .ic { display:none; }
 .mini { position:fixed; z-index:28; left:50%; bottom:calc(16px + env(safe-area-inset-bottom)); transform:translateX(-50%); width:min(720px, calc(100% - 24px));
   display:grid; grid-template-columns:1fr auto; align-items:center; gap:6px; padding:8px 8px 8px 10px; border-radius:16px;
   background:color-mix(in oklab, var(--surface) 94%, transparent); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border:1px solid var(--rule); box-shadow:var(--shadow); overflow:hidden; }
-.mini #mini-seek { position:absolute; inset:-12px 0 auto; height:26px; --track-h:3px; --thumb:0px; --track:transparent; }
+.mini-progress { grid-column:1 / -1; display:flex; align-items:center; gap:10px; padding:0 4px; }
+.mini-progress .time { font-size:12px; min-width:3.2ch; }
+.mini-progress .time:last-child { text-align:right; }
+.mini #mini-seek { flex:1; min-width:0; height:24px; --thumb:14px; }
 .mini-info { display:flex; align-items:center; gap:12px; min-width:0; }
 .mini-art .cover { display:block; width:44px; height:44px; border-radius:2px; }
 .mini-copy { display:grid; min-width:0; }
@@ -230,7 +233,7 @@ body[data-intro] .play-btn .ic { display:none; }
 .mini-sub { font:italic 14px var(--text); color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .mini-buttons { display:flex; }
 .mini-play, .mini-play:hover:enabled { background:var(--rubric); color:var(--on-rubric); }
-body.mini-open main { padding-bottom:180px; }
+body.mini-open main { padding-bottom:210px; }
 
 .scrim { position:fixed; inset:0; z-index:40; background:rgb(10 8 6 / .38); opacity:0; pointer-events:none; transition:opacity .2s; }
 
@@ -247,7 +250,7 @@ body.mini-open main { padding-bottom:180px; }
   .tabs a[aria-current=page] { background:none; }
   .tabs a[aria-current=page] .ic { color:var(--rubric); }
   main { padding-bottom:170px; }
-  body.mini-open main { padding-bottom:240px; }
+  body.mini-open main { padding-bottom:270px; }
   .mini { bottom:calc(76px + env(safe-area-inset-bottom)); }
   body[data-view=practice] .appbar, body[data-view=practice] .tabs { display:none; }
   .practice { height:calc(100dvh - var(--dock-h, 90px)); padding-top:6px; }

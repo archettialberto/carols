@@ -149,6 +149,7 @@ const Playlist = (() => {
     const duration = Number.isFinite(media.duration) ? media.duration : 0;
     el('mini-seek').max = duration || 1; el('mini-seek').value = media.currentTime;
     el('mini-seek').style.setProperty('--fill', `${duration ? media.currentTime / duration * 100 : 0}%`);
+    el('mini-time').textContent = UI.clock(media.currentTime || 0); el('mini-total').textContent = UI.clock(duration);
     if ('mediaSession' in navigator && duration) {
       try { navigator.mediaSession.setPositionState({duration, position:Math.min(duration, media.currentTime), playbackRate:1}); } catch {}
     }

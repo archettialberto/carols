@@ -166,8 +166,9 @@ def store_piano_notes(source):
 _piano_samples = None
 
 
-def sampled_tone(midi, held=1.7, length=2.2):
-    """The rendered piano note `midi`, held `held` s then damped like the app's piano (0.06 s)."""
+def sampled_tone(midi, quiet=-45):
+    """The rendered piano note `midi` with its own release (key up after 2 s at quarter = 60), cut
+    where it has died away: the first 50 ms after the release more than `quiet` dB below its loudest 50 ms."""
     import numpy as np
     global _piano_samples
     if not PIANO_NOTES.exists() or not PIANO_LOW <= midi <= PIANO_HIGH:
@@ -175,9 +176,14 @@ def sampled_tone(midi, held=1.7, length=2.2):
     if _piano_samples is None:
         _piano_samples = decode(PIANO_NOTES)
     at = round((midi - PIANO_LOW)*PIANO_BAR*RATE)
-    tone = _piano_samples[at:at + round(length*RATE)].copy()
-    t = np.arange(len(tone))/RATE
-    return tone*np.where(t > held, np.exp(-(t - held)/.06), 1)
+    tone = _piano_samples[at:at + round(PIANO_BAR*RATE)].copy()
+    step = round(.05*RATE)
+    peak = max(np.sqrt(np.mean(tone[k:k + step]**2)) for k in range(0, round(.5*RATE), step))
+    end = next((k for k in range(round(2*RATE), len(tone) - step, step)
+                if np.sqrt(np.mean(tone[k:k + step]**2)) < peak*10**(quiet/20)), len(tone))
+    tone = tone[:end]
+    tone[-step:] *= np.linspace(1, 0, step)
+    return tone
 
 
 def click(accent):
