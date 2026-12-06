@@ -266,7 +266,7 @@ def track(song, voice, entry, title, recording=None, trim=False):
     tone = sampled_tone(first['midi'] + entry.get('transpose', 0))
     if tone is None:
         tone = piano_tone(first['midi'] + entry.get('transpose', 0))
-    tone *= 1.6*level/np.abs(tone).max()
+    tone *= 2.25*level/np.abs(tone).max()  # peak at 2.25x the recording's RMS (+3 dB on the earlier 1.6)
     beat, per_bar, clicks = count_in(song)
     lead = np.zeros(round(clicks*beat*RATE))
     for k in range(clicks):
