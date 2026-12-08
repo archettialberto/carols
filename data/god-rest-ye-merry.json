@@ -13,7 +13,8 @@
     "Pitches and accidentals read from the vector notehead positions of the clean copy of the same edition; rhythms, ties and slurs read from that page and compared with the scan.",
     "Dashed curves: tenor ties in measure 3 (stanzas 2–4), 7 (stanzas 1–3) and 11 (stanza 4) are encoded as verse-specific ties; the other dashed curves join different pitches and are phrase slurs (melismas for those stanzas).",
     "The refrain from “O tidings” (measure 13, beat 3) is common to all stanzas.",
-    "Handwritten notes on the scan (“Scritta in Re, da fare in Mi”, unison/part allocation, stanza assignments) are not transcribed. Playback is at printed pitch."
+    "Handwritten notes on the scan (“Scritta in Re, da fare in Mi”, unison/part allocation, stanza assignments) are not transcribed. Playback is at printed pitch.",
+    "Only stanzas 1–3 are sung (user choice, 2026-12-08): stanza 4 is kept in the data but hidden (`hidden_verses`); recordings were cut to the three stanzas."
   ],
   "review_notes_it": [
     "Altezze e alterazioni dalla copia vettoriale pulita della stessa edizione; ritmi e legature letti su quella pagina e confrontati con la scansione.",
@@ -433,5 +434,8 @@
       }
     ],
     "instructions": "Strofe 1–4 sulle righe numerate; il ritornello “O tidings” è comune."
-  }
+  },
+  "hidden_verses": [
+    4
+  ]
 }

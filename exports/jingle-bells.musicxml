@@ -2494,7 +2494,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -2506,7 +2506,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -2518,7 +2518,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -2532,7 +2532,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -2544,7 +2544,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -2556,7 +2556,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -2570,7 +2570,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -2582,7 +2582,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -2595,7 +2595,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -2607,7 +2607,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -2621,7 +2621,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -2640,7 +2640,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -2652,7 +2652,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -2665,7 +2665,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -2677,7 +2677,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -2691,7 +2691,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -2703,7 +2703,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -2715,7 +2715,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -2727,7 +2727,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -2739,7 +2739,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -2753,7 +2753,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -2765,7 +2765,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -2777,7 +2777,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -2789,7 +2789,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -2804,7 +2804,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh.</text>
         </lyric>
@@ -2823,7 +2823,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -2835,7 +2835,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -2847,7 +2847,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -2861,7 +2861,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -2873,7 +2873,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -2885,7 +2885,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -2899,7 +2899,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -2911,7 +2911,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -2924,7 +2924,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -2936,7 +2936,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -2950,7 +2950,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -2969,7 +2969,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -2981,7 +2981,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -2994,7 +2994,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -3006,7 +3006,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -3020,7 +3020,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -3032,7 +3032,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -3044,7 +3044,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -3056,7 +3056,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -3068,7 +3068,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -3082,7 +3082,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -3094,7 +3094,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -3106,7 +3106,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -3118,7 +3118,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -3133,7 +3133,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh!</text>
         </lyric>
@@ -3159,9 +3159,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Now</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Dash</text>
         </lyric>
       </note>
       <note>
@@ -3171,9 +3171,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>the</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -3183,9 +3183,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>ground</text>
+          <text>through</text>
         </lyric>
       </note>
       <note>
@@ -3195,9 +3195,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>is</text>
+          <text>the</text>
         </lyric>
       </note>
     </measure>
@@ -3214,9 +3214,9 @@
         <notations>
           <tied type="start" />
         </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>white;</text>
+          <text>snow,</text>
         </lyric>
       </note>
       <note>
@@ -3240,9 +3240,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Go</text>
+          <text>One</text>
         </lyric>
       </note>
       <note>
@@ -3252,9 +3252,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>it</text>
+          <text>horse</text>
         </lyric>
       </note>
       <note>
@@ -3264,9 +3264,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>while</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>o</text>
         </lyric>
       </note>
       <note>
@@ -3276,9 +3276,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>you're</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>pen</text>
         </lyric>
       </note>
     </measure>
@@ -3290,9 +3290,9 @@
         </pitch>
         <duration>8</duration>
         <type>half</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>young;</text>
+          <text>sleigh,</text>
         </lyric>
       </note>
     </measure>
@@ -3309,9 +3309,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>And</text>
+          <text>Yes</text>
         </lyric>
       </note>
       <note>
@@ -3321,9 +3321,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>you</text>
+          <text>we</text>
         </lyric>
       </note>
       <note>
@@ -3333,9 +3333,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>can</text>
+          <text>go</text>
         </lyric>
       </note>
     </measure>
@@ -3347,9 +3347,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>sing</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Laugh</text>
         </lyric>
       </note>
       <note>
@@ -3359,9 +3359,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>this</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -3371,9 +3371,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>sleigh</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>all</text>
         </lyric>
       </note>
       <note>
@@ -3383,9 +3383,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>ing</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>the</text>
         </lyric>
       </note>
     </measure>
@@ -3397,34 +3397,17 @@
         </pitch>
         <duration>8</duration>
         <type>half</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>song.</text>
+          <text>way.</text>
         </lyric>
       </note>
     </measure>
     <measure number="89">
       <note>
         <rest />
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest />
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Just</text>
-        </lyric>
+        <duration>8</duration>
+        <type>half</type>
       </note>
     </measure>
     <measure number="90">
@@ -3435,9 +3418,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>get</text>
+          <text>Bells</text>
         </lyric>
       </note>
       <note>
@@ -3447,9 +3430,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>a</text>
+          <text>on</text>
         </lyric>
       </note>
       <note>
@@ -3459,7 +3442,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>bob</text>
         </lyric>
@@ -3471,9 +3454,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
-          <text>tailed</text>
+          <text>tail</text>
         </lyric>
       </note>
     </measure>
@@ -3485,9 +3468,9 @@
         </pitch>
         <duration>8</duration>
         <type>half</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>bay,</text>
+          <text>ring,</text>
         </lyric>
       </note>
     </measure>
@@ -3504,9 +3487,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>And</text>
+          <text>We</text>
         </lyric>
       </note>
       <note>
@@ -3516,9 +3499,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>then</text>
+          <text>know</text>
         </lyric>
       </note>
       <note>
@@ -3528,9 +3511,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>you</text>
+          <text>what</text>
         </lyric>
       </note>
     </measure>
@@ -3542,9 +3525,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>hitch</text>
+          <text>fun</text>
         </lyric>
       </note>
       <note>
@@ -3554,9 +3537,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>him</text>
+          <text>it</text>
         </lyric>
       </note>
       <note>
@@ -3566,9 +3549,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>to</text>
+          <text>is</text>
         </lyric>
       </note>
       <note>
@@ -3578,9 +3561,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>an</text>
+          <text>to</text>
         </lyric>
       </note>
     </measure>
@@ -3592,33 +3575,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>o</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>pen</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>sleigh,</text>
+          <text>ride</text>
         </lyric>
       </note>
       <note>
@@ -3628,9 +3587,33 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>And</text>
+          <text>and</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>sing</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>a</text>
         </lyric>
       </note>
     </measure>
@@ -3642,9 +3625,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>crack,</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>sleigh</text>
         </lyric>
       </note>
       <note>
@@ -3654,9 +3637,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>you'll</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -3666,9 +3649,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>take</text>
+          <text>song</text>
         </lyric>
       </note>
       <note>
@@ -3678,9 +3661,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>the</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>to</text>
         </lyric>
       </note>
     </measure>
@@ -3692,9 +3675,9 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>lead.</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>night.</text>
         </lyric>
       </note>
       <note>
@@ -3704,7 +3687,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -3723,7 +3706,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -3735,7 +3718,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -3747,7 +3730,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -3761,7 +3744,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -3773,7 +3756,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -3785,7 +3768,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -3799,7 +3782,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -3811,7 +3794,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -3824,7 +3807,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -3836,7 +3819,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -3850,7 +3833,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -3869,7 +3852,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -3881,7 +3864,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -3894,7 +3877,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -3906,7 +3889,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -3920,7 +3903,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -3932,7 +3915,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -3944,7 +3927,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -3956,7 +3939,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -3968,7 +3951,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -3982,7 +3965,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -3994,7 +3977,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -4006,7 +3989,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -4018,7 +4001,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -4033,7 +4016,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh.</text>
         </lyric>
@@ -4052,7 +4035,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -4064,7 +4047,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -4076,7 +4059,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -4090,7 +4073,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -4102,7 +4085,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -4114,7 +4097,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -4128,7 +4111,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -4140,7 +4123,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -4153,7 +4136,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -4165,7 +4148,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -4179,7 +4162,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -4198,7 +4181,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -4210,7 +4193,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -4223,7 +4206,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -4235,7 +4218,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -4249,7 +4232,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -4261,7 +4244,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -4273,7 +4256,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -4285,7 +4268,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -4297,7 +4280,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -4311,7 +4294,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -4323,7 +4306,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -4335,7 +4318,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -4347,7 +4330,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -4362,7 +4345,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh!</text>
         </lyric>
@@ -7092,7 +7075,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -7104,7 +7087,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -7116,7 +7099,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -7130,7 +7113,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -7142,7 +7125,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -7154,7 +7137,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -7168,7 +7151,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -7181,7 +7164,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -7194,7 +7177,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -7207,7 +7190,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -7221,7 +7204,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -7240,7 +7223,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -7252,7 +7235,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -7265,7 +7248,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -7277,7 +7260,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -7291,7 +7274,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -7303,7 +7286,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -7315,7 +7298,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -7327,7 +7310,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -7339,7 +7322,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -7353,7 +7336,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -7365,7 +7348,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -7377,7 +7360,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -7389,7 +7372,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -7405,7 +7388,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh.</text>
         </lyric>
@@ -7424,7 +7407,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -7436,7 +7419,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -7448,7 +7431,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -7462,7 +7445,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -7474,7 +7457,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -7486,7 +7469,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -7500,7 +7483,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -7513,7 +7496,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -7526,7 +7509,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -7539,7 +7522,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -7553,7 +7536,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -7572,7 +7555,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -7584,7 +7567,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -7597,7 +7580,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -7609,7 +7592,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -7623,7 +7606,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -7635,7 +7618,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -7647,7 +7630,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -7659,7 +7642,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -7671,7 +7654,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -7686,7 +7669,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -7699,7 +7682,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -7712,7 +7695,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -7725,7 +7708,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -7740,7 +7723,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh!</text>
         </lyric>
@@ -7759,9 +7742,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Now</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Dash</text>
         </lyric>
       </note>
       <note>
@@ -7771,9 +7754,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>the</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -7783,9 +7766,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>ground</text>
+          <text>through</text>
         </lyric>
       </note>
       <note>
@@ -7795,9 +7778,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>is</text>
+          <text>the</text>
         </lyric>
       </note>
     </measure>
@@ -7808,15 +7791,11 @@
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
-        <tie type="start" />
         <type>quarter</type>
         <dot />
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>white;</text>
+          <text>snow,</text>
         </lyric>
       </note>
       <note>
@@ -7825,13 +7804,11 @@
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
-        <tie type="stop" />
-        <tie type="start" />
         <type>16th</type>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>In</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -7839,11 +7816,11 @@
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
-        <tie type="stop" />
         <type>16th</type>
-        <notations>
-          <tied type="stop" />
-        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
       </note>
     </measure>
     <measure number="83">
@@ -7854,9 +7831,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Go</text>
+          <text>one</text>
         </lyric>
       </note>
       <note>
@@ -7866,9 +7843,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>it</text>
+          <text>horse</text>
         </lyric>
       </note>
       <note>
@@ -7878,9 +7855,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>while</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>o</text>
         </lyric>
       </note>
       <note>
@@ -7890,9 +7867,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>you're</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>pen</text>
         </lyric>
       </note>
     </measure>
@@ -7909,9 +7886,9 @@
         <notations>
           <tied type="start" />
         </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>young;</text>
+          <text>sleigh,</text>
         </lyric>
       </note>
       <note>
@@ -7935,9 +7912,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Take</text>
+          <text>O'er</text>
         </lyric>
       </note>
       <note>
@@ -7947,7 +7924,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -7959,9 +7936,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>girls</text>
+          <text>fields</text>
         </lyric>
       </note>
       <note>
@@ -7971,9 +7948,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>to</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>we</text>
         </lyric>
       </note>
     </measure>
@@ -7985,11 +7962,15 @@
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start" />
         <type>quarter</type>
         <dot />
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>night,</text>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>go,</text>
         </lyric>
       </note>
       <note>
@@ -7999,11 +7980,11 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
+        <tie type="stop" />
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>And</text>
-        </lyric>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
     </measure>
     <measure number="87">
@@ -8015,35 +7996,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>sing</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>this</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
-          <text>sleigh</text>
+          <text>Laugh</text>
         </lyric>
       </note>
       <note>
@@ -8054,9 +8009,35 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>ing</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>all</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>the</text>
         </lyric>
       </note>
     </measure>
@@ -8067,11 +8048,15 @@
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start" />
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>song.</text>
+          <text>way.</text>
         </lyric>
       </note>
       <note>
@@ -8080,11 +8065,11 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
+        <tie type="stop" />
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Just</text>
-        </lyric>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
     </measure>
     <measure number="89">
@@ -8095,9 +8080,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>get</text>
+          <text>Bells</text>
         </lyric>
       </note>
       <note>
@@ -8107,9 +8092,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>a</text>
+          <text>on</text>
         </lyric>
       </note>
       <note>
@@ -8119,7 +8104,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>bob</text>
         </lyric>
@@ -8131,9 +8116,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
-          <text>tailed</text>
+          <text>tail</text>
         </lyric>
       </note>
     </measure>
@@ -8144,97 +8129,20 @@
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
-        <type>quarter</type>
-        <dot />
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>bay,</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Two</text>
-        </lyric>
-      </note>
-    </measure>
-    <measure number="91">
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>for</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>ty</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>as</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>his</text>
-        </lyric>
-      </note>
-    </measure>
-    <measure number="92">
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
         <tie type="start" />
         <type>quarter</type>
         <dot />
         <notations>
           <tied type="start" />
         </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>speed;</text>
+          <text>ring,</text>
         </lyric>
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
@@ -8245,29 +8153,41 @@
         </notations>
       </note>
     </measure>
-    <measure number="93">
+    <measure number="91">
       <note>
         <pitch>
-          <step>C</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Hitch</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Mak</text>
         </lyric>
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>him</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>spi</text>
         </lyric>
       </note>
       <note>
@@ -8277,9 +8197,24 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>rits</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="92">
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot />
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>to</text>
+          <text>bright,</text>
         </lyric>
       </note>
       <note>
@@ -8289,9 +8224,59 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>an</text>
+          <text>What</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="93">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>fun</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>it</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>is</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>to</text>
         </lyric>
       </note>
     </measure>
@@ -8303,33 +8288,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>o</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>pen</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>sleigh,</text>
+          <text>ride</text>
         </lyric>
       </note>
       <note>
@@ -8339,9 +8300,33 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>And</text>
+          <text>and</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>sing</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>a</text>
         </lyric>
       </note>
     </measure>
@@ -8354,9 +8339,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>crack,</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>sleigh</text>
         </lyric>
       </note>
       <note>
@@ -8367,9 +8352,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>you'll</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -8380,9 +8365,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>take</text>
+          <text>song</text>
         </lyric>
       </note>
       <note>
@@ -8393,9 +8378,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>the</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>to</text>
         </lyric>
       </note>
     </measure>
@@ -8407,9 +8392,9 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>lead.</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>night.</text>
         </lyric>
       </note>
       <note>
@@ -8420,7 +8405,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -8439,7 +8424,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -8451,7 +8436,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -8463,7 +8448,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -8477,7 +8462,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -8489,7 +8474,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -8501,7 +8486,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -8515,7 +8500,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -8528,7 +8513,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -8541,7 +8526,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -8554,7 +8539,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -8568,7 +8553,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -8587,7 +8572,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -8599,7 +8584,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -8612,7 +8597,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -8624,7 +8609,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -8638,7 +8623,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -8650,7 +8635,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -8662,7 +8647,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -8674,7 +8659,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -8686,7 +8671,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -8700,7 +8685,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -8712,7 +8697,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -8724,7 +8709,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -8736,7 +8721,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -8752,7 +8737,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh.</text>
         </lyric>
@@ -8771,7 +8756,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -8783,7 +8768,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -8795,7 +8780,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -8809,7 +8794,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -8821,7 +8806,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -8833,7 +8818,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -8847,7 +8832,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -8860,7 +8845,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -8873,7 +8858,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -8886,7 +8871,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -8900,7 +8885,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -8919,7 +8904,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -8931,7 +8916,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -8944,7 +8929,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -8956,7 +8941,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -8970,7 +8955,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -8982,7 +8967,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -8994,7 +8979,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -9006,7 +8991,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -9018,7 +9003,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -9033,7 +9018,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -9046,7 +9031,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -9059,7 +9044,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -9072,7 +9057,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -9087,7 +9072,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh!</text>
         </lyric>
@@ -11780,7 +11765,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -11792,7 +11777,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -11804,7 +11789,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -11818,7 +11803,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -11830,7 +11815,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -11842,7 +11827,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -11856,7 +11841,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -11868,7 +11853,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -11881,7 +11866,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -11893,7 +11878,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -11907,7 +11892,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -11926,7 +11911,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -11938,7 +11923,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -11951,7 +11936,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -11963,7 +11948,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -11977,7 +11962,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -11989,7 +11974,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -12001,7 +11986,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -12013,7 +11998,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -12025,7 +12010,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -12039,7 +12024,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -12051,7 +12036,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -12063,7 +12048,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -12076,7 +12061,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -12091,7 +12076,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh.</text>
         </lyric>
@@ -12110,7 +12095,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -12122,7 +12107,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -12134,7 +12119,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -12148,7 +12133,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -12160,7 +12145,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -12172,7 +12157,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -12186,7 +12171,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -12198,7 +12183,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -12211,7 +12196,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -12223,7 +12208,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -12237,7 +12222,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -12256,7 +12241,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -12268,7 +12253,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -12281,7 +12266,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -12293,7 +12278,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -12307,7 +12292,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -12319,7 +12304,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -12331,7 +12316,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -12343,7 +12328,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -12355,7 +12340,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -12369,7 +12354,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -12381,7 +12366,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -12393,7 +12378,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -12405,7 +12390,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -12420,7 +12405,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh!</text>
         </lyric>
@@ -12439,9 +12424,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Now</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Dash</text>
         </lyric>
       </note>
       <note>
@@ -12451,9 +12436,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>the</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -12463,9 +12448,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>ground</text>
+          <text>through</text>
         </lyric>
       </note>
       <note>
@@ -12475,9 +12460,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>is</text>
+          <text>the</text>
         </lyric>
       </note>
     </measure>
@@ -12488,15 +12473,11 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
-        <tie type="start" />
         <type>quarter</type>
         <dot />
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>white;</text>
+          <text>snow,</text>
         </lyric>
       </note>
       <note>
@@ -12505,13 +12486,11 @@
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
-        <tie type="stop" />
-        <tie type="start" />
         <type>16th</type>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>In</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -12519,11 +12498,11 @@
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
-        <tie type="stop" />
         <type>16th</type>
-        <notations>
-          <tied type="stop" />
-        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
       </note>
     </measure>
     <measure number="83">
@@ -12534,9 +12513,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Go</text>
+          <text>one</text>
         </lyric>
       </note>
       <note>
@@ -12546,9 +12525,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>it</text>
+          <text>horse</text>
         </lyric>
       </note>
       <note>
@@ -12558,9 +12537,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>while</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>o</text>
         </lyric>
       </note>
       <note>
@@ -12570,9 +12549,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>you're</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>pen</text>
         </lyric>
       </note>
     </measure>
@@ -12589,9 +12568,9 @@
         <notations>
           <tied type="start" />
         </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>young;</text>
+          <text>sleigh,</text>
         </lyric>
       </note>
       <note>
@@ -12615,9 +12594,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Take</text>
+          <text>O'er</text>
         </lyric>
       </note>
       <note>
@@ -12627,7 +12606,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -12639,9 +12618,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>girls</text>
+          <text>fields</text>
         </lyric>
       </note>
       <note>
@@ -12651,9 +12630,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>to</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>we</text>
         </lyric>
       </note>
     </measure>
@@ -12664,11 +12643,15 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start" />
         <type>quarter</type>
         <dot />
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>night,</text>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>go,</text>
         </lyric>
       </note>
       <note>
@@ -12677,11 +12660,11 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
+        <tie type="stop" />
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>And</text>
-        </lyric>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
     </measure>
     <measure number="87">
@@ -12692,33 +12675,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>sing</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>this</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
-          <text>sleigh</text>
+          <text>Laugh</text>
         </lyric>
       </note>
       <note>
@@ -12728,9 +12687,33 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>ing</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>all</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>the</text>
         </lyric>
       </note>
     </measure>
@@ -12741,11 +12724,15 @@
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start" />
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>song.</text>
+          <text>way.</text>
         </lyric>
       </note>
       <note>
@@ -12754,11 +12741,11 @@
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
+        <tie type="stop" />
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Just</text>
-        </lyric>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
     </measure>
     <measure number="89">
@@ -12769,9 +12756,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>get</text>
+          <text>Bells</text>
         </lyric>
       </note>
       <note>
@@ -12781,9 +12768,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>a</text>
+          <text>on</text>
         </lyric>
       </note>
       <note>
@@ -12793,7 +12780,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>bob</text>
         </lyric>
@@ -12805,9 +12792,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
-          <text>tailed</text>
+          <text>tail</text>
         </lyric>
       </note>
     </measure>
@@ -12818,97 +12805,20 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
-        <type>quarter</type>
-        <dot />
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>bay,</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Two</text>
-        </lyric>
-      </note>
-    </measure>
-    <measure number="91">
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>for</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>ty</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>as</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>his</text>
-        </lyric>
-      </note>
-    </measure>
-    <measure number="92">
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>6</duration>
         <tie type="start" />
         <type>quarter</type>
         <dot />
         <notations>
           <tied type="start" />
         </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>speed;</text>
+          <text>ring,</text>
         </lyric>
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>B</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -12919,6 +12829,83 @@
         </notations>
       </note>
     </measure>
+    <measure number="91">
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Mak</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>spi</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>rits</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="92">
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>bright,</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>What</text>
+        </lyric>
+      </note>
+    </measure>
     <measure number="93">
       <note>
         <pitch>
@@ -12927,9 +12914,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Hitch</text>
+          <text>fun</text>
         </lyric>
       </note>
       <note>
@@ -12939,9 +12926,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>him</text>
+          <text>it</text>
         </lyric>
       </note>
       <note>
@@ -12951,21 +12938,21 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>is</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>an</text>
         </lyric>
       </note>
     </measure>
@@ -12977,33 +12964,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>o</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>pen</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>sleigh,</text>
+          <text>ride</text>
         </lyric>
       </note>
       <note>
@@ -13013,9 +12976,33 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>And</text>
+          <text>and</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>sing</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>a</text>
         </lyric>
       </note>
     </measure>
@@ -13027,9 +13014,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>crack,</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>sleigh</text>
         </lyric>
       </note>
       <note>
@@ -13039,9 +13026,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>you'll</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -13051,9 +13038,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>take</text>
+          <text>song</text>
         </lyric>
       </note>
       <note>
@@ -13063,9 +13050,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>the</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>to</text>
         </lyric>
       </note>
     </measure>
@@ -13077,9 +13064,9 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>lead.</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>night.</text>
         </lyric>
       </note>
       <note>
@@ -13089,7 +13076,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -13108,7 +13095,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -13120,7 +13107,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -13132,7 +13119,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -13146,7 +13133,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -13158,7 +13145,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -13170,7 +13157,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -13184,7 +13171,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -13196,7 +13183,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -13209,7 +13196,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -13221,7 +13208,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -13235,7 +13222,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -13254,7 +13241,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -13266,7 +13253,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -13279,7 +13266,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -13291,7 +13278,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -13305,7 +13292,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -13317,7 +13304,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -13329,7 +13316,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -13341,7 +13328,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -13353,7 +13340,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -13367,7 +13354,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -13379,7 +13366,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -13391,7 +13378,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -13404,7 +13391,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -13419,7 +13406,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh.</text>
         </lyric>
@@ -13438,7 +13425,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -13450,7 +13437,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -13462,7 +13449,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -13476,7 +13463,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -13488,7 +13475,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -13500,7 +13487,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -13514,7 +13501,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -13526,7 +13513,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -13539,7 +13526,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -13551,7 +13538,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -13565,7 +13552,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way.</text>
         </lyric>
@@ -13584,7 +13571,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -13596,7 +13583,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -13609,7 +13596,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -13621,7 +13608,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -13635,7 +13622,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -13647,7 +13634,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -13659,7 +13646,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -13671,7 +13658,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -13683,7 +13670,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -13697,7 +13684,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -13709,7 +13696,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -13721,7 +13708,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -13733,7 +13720,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -13748,7 +13735,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh!</text>
         </lyric>
@@ -16762,7 +16749,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -16775,7 +16762,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -16787,7 +16774,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -16809,7 +16796,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -16822,7 +16809,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -16834,7 +16821,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -16856,7 +16843,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -16869,7 +16856,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -16882,7 +16869,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -16894,7 +16881,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -16908,7 +16895,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way,</text>
         </lyric>
@@ -16921,7 +16908,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -16933,7 +16920,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way,</text>
         </lyric>
@@ -16955,7 +16942,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -16967,7 +16954,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -16980,7 +16967,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -16993,7 +16980,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -17007,7 +16994,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -17020,7 +17007,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -17032,7 +17019,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -17044,7 +17031,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -17056,7 +17043,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -17071,7 +17058,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -17083,7 +17070,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -17095,7 +17082,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -17108,7 +17095,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -17122,7 +17109,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh,</text>
         </lyric>
@@ -17134,7 +17121,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>I</text>
         </lyric>
@@ -17146,7 +17133,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>tell</text>
         </lyric>
@@ -17159,7 +17146,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>you.</text>
         </lyric>
@@ -17173,7 +17160,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -17186,7 +17173,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -17198,7 +17185,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -17220,7 +17207,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -17233,7 +17220,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -17245,7 +17232,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -17267,7 +17254,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -17280,7 +17267,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -17293,7 +17280,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -17305,7 +17292,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -17319,7 +17306,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way,</text>
         </lyric>
@@ -17332,7 +17319,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -17344,7 +17331,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way,</text>
         </lyric>
@@ -17366,7 +17353,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -17378,7 +17365,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -17391,7 +17378,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -17404,7 +17391,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -17418,7 +17405,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -17431,7 +17418,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -17443,7 +17430,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -17455,7 +17442,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -17467,7 +17454,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -17481,7 +17468,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -17493,7 +17480,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -17505,7 +17492,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -17518,7 +17505,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -17533,7 +17520,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh!</text>
         </lyric>
@@ -17552,9 +17539,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Now</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Dash</text>
         </lyric>
       </note>
       <note>
@@ -17564,9 +17551,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>the</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -17577,9 +17564,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>ground</text>
+          <text>through</text>
         </lyric>
       </note>
       <note>
@@ -17589,9 +17576,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>is</text>
+          <text>the</text>
         </lyric>
       </note>
     </measure>
@@ -17602,15 +17589,11 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
-        <tie type="start" />
         <type>quarter</type>
         <dot />
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>white;</text>
+          <text>snow,</text>
         </lyric>
       </note>
       <note>
@@ -17619,13 +17602,11 @@
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
-        <tie type="stop" />
-        <tie type="start" />
         <type>16th</type>
-        <notations>
-          <tied type="stop" />
-          <tied type="start" />
-        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>In</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -17633,11 +17614,11 @@
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
-        <tie type="stop" />
         <type>16th</type>
-        <notations>
-          <tied type="stop" />
-        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
       </note>
     </measure>
     <measure number="83">
@@ -17648,9 +17629,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Go</text>
+          <text>one</text>
         </lyric>
       </note>
       <note>
@@ -17660,9 +17641,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>it</text>
+          <text>horse</text>
         </lyric>
       </note>
       <note>
@@ -17673,9 +17654,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>while</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>o</text>
         </lyric>
       </note>
       <note>
@@ -17685,9 +17666,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>you're</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>pen</text>
         </lyric>
       </note>
     </measure>
@@ -17704,9 +17685,9 @@
         <notations>
           <tied type="start" />
         </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>young;</text>
+          <text>sleigh,</text>
         </lyric>
       </note>
       <note>
@@ -17730,9 +17711,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Take</text>
+          <text>O'er</text>
         </lyric>
       </note>
       <note>
@@ -17742,7 +17723,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -17754,9 +17735,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>girls</text>
+          <text>fields</text>
         </lyric>
       </note>
       <note>
@@ -17766,9 +17747,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>to</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>we</text>
         </lyric>
       </note>
     </measure>
@@ -17779,11 +17760,15 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start" />
         <type>quarter</type>
         <dot />
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>night,</text>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>go,</text>
         </lyric>
       </note>
       <note>
@@ -17792,11 +17777,11 @@
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
+        <tie type="stop" />
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>And</text>
-        </lyric>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
     </measure>
     <measure number="87">
@@ -17807,9 +17792,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>sing</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Laugh</text>
         </lyric>
       </note>
       <note>
@@ -17819,9 +17804,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>this</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -17831,9 +17816,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>sleigh</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>all</text>
         </lyric>
       </note>
       <note>
@@ -17844,9 +17829,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>ing</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>the</text>
         </lyric>
       </note>
     </measure>
@@ -17858,9 +17843,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>song.</text>
+          <text>way</text>
         </lyric>
       </note>
       <note>
@@ -17871,7 +17856,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>(ha</text>
         </lyric>
@@ -17883,9 +17868,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>ha)</text>
+          <text>ha</text>
         </lyric>
       </note>
       <note>
@@ -17895,9 +17880,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>Just</text>
+          <text>ha)</text>
         </lyric>
       </note>
     </measure>
@@ -17909,9 +17894,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>get</text>
+          <text>Bells</text>
         </lyric>
       </note>
       <note>
@@ -17921,9 +17906,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>a</text>
+          <text>on</text>
         </lyric>
       </note>
       <note>
@@ -17934,7 +17919,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>bob</text>
         </lyric>
@@ -17946,9 +17931,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
-          <text>tailed</text>
+          <text>tail</text>
         </lyric>
       </note>
     </measure>
@@ -17959,98 +17944,20 @@
           <octave>3</octave>
         </pitch>
         <duration>6</duration>
-        <type>quarter</type>
-        <dot />
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>bay,</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Two</text>
-        </lyric>
-      </note>
-    </measure>
-    <measure number="91">
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>for</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>ty</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>as</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>his</text>
-        </lyric>
-      </note>
-    </measure>
-    <measure number="92">
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>6</duration>
         <tie type="start" />
         <type>quarter</type>
         <dot />
         <notations>
           <tied type="start" />
         </notations>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>speed;</text>
+          <text>ring,</text>
         </lyric>
       </note>
       <note>
         <pitch>
-          <step>C</step>
+          <step>G</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -18061,41 +17968,29 @@
         </notations>
       </note>
     </measure>
-    <measure number="93">
+    <measure number="91">
       <note>
         <pitch>
-          <step>C</step>
+          <step>G</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>Hitch</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Mak</text>
         </lyric>
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>G</step>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>him</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>to</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -18106,9 +18001,99 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>spi</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>rits</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="92">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot />
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>an</text>
+          <text>bright,</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>What</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="93">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>fun</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>it</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>is</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>to</text>
         </lyric>
       </note>
     </measure>
@@ -18120,9 +18105,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>begin</syllabic>
-          <text>o</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>ride</text>
         </lyric>
       </note>
       <note>
@@ -18133,9 +18118,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>end</syllabic>
-          <text>pen</text>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>and</text>
         </lyric>
       </note>
       <note>
@@ -18145,9 +18130,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>sleigh,</text>
+          <text>sing</text>
         </lyric>
       </note>
       <note>
@@ -18157,9 +18142,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>And</text>
+          <text>a</text>
         </lyric>
       </note>
     </measure>
@@ -18171,9 +18156,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>crack,</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>sleigh</text>
         </lyric>
       </note>
       <note>
@@ -18183,9 +18168,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>you'll</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ing</text>
         </lyric>
       </note>
       <note>
@@ -18195,9 +18180,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
-          <text>take</text>
+          <text>song</text>
         </lyric>
       </note>
       <note>
@@ -18208,9 +18193,9 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>the</text>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>to</text>
         </lyric>
       </note>
     </measure>
@@ -18222,9 +18207,9 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
-          <syllabic>single</syllabic>
-          <text>lead.</text>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>night.</text>
         </lyric>
       </note>
       <note>
@@ -18234,7 +18219,7 @@
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -18253,7 +18238,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -18266,7 +18251,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -18278,7 +18263,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -18300,7 +18285,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -18313,7 +18298,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -18325,7 +18310,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -18347,7 +18332,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -18360,7 +18345,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -18373,7 +18358,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -18385,7 +18370,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -18399,7 +18384,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way,</text>
         </lyric>
@@ -18412,7 +18397,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -18424,7 +18409,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way,</text>
         </lyric>
@@ -18446,7 +18431,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -18458,7 +18443,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -18471,7 +18456,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -18484,7 +18469,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -18498,7 +18483,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -18511,7 +18496,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -18523,7 +18508,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -18535,7 +18520,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -18547,7 +18532,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -18562,7 +18547,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -18574,7 +18559,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -18586,7 +18571,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -18599,7 +18584,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -18613,7 +18598,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh,</text>
         </lyric>
@@ -18625,7 +18610,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>I</text>
         </lyric>
@@ -18637,7 +18622,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>tell</text>
         </lyric>
@@ -18650,7 +18635,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>you.</text>
         </lyric>
@@ -18664,7 +18649,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Jin</text>
         </lyric>
@@ -18677,7 +18662,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -18689,7 +18674,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -18711,7 +18696,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -18724,7 +18709,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -18736,7 +18721,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>bells,</text>
         </lyric>
@@ -18758,7 +18743,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>jin</text>
         </lyric>
@@ -18771,7 +18756,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>gle</text>
         </lyric>
@@ -18784,7 +18769,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>all</text>
         </lyric>
@@ -18796,7 +18781,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -18810,7 +18795,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way,</text>
         </lyric>
@@ -18823,7 +18808,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>the</text>
         </lyric>
@@ -18835,7 +18820,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>way,</text>
         </lyric>
@@ -18857,7 +18842,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>Oh</text>
         </lyric>
@@ -18869,7 +18854,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>what</text>
         </lyric>
@@ -18882,7 +18867,7 @@
         <duration>3</duration>
         <type>eighth</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>fun</text>
         </lyric>
@@ -18895,7 +18880,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>it</text>
         </lyric>
@@ -18909,7 +18894,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>is</text>
         </lyric>
@@ -18922,7 +18907,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>to</text>
         </lyric>
@@ -18934,7 +18919,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>ride</text>
         </lyric>
@@ -18946,7 +18931,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>in</text>
         </lyric>
@@ -18958,7 +18943,7 @@
         </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>a</text>
         </lyric>
@@ -18972,7 +18957,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>one</text>
         </lyric>
@@ -18984,7 +18969,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>horse</text>
         </lyric>
@@ -18996,7 +18981,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>begin</syllabic>
           <text>o</text>
         </lyric>
@@ -19009,7 +18994,7 @@
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>end</syllabic>
           <text>pen</text>
         </lyric>
@@ -19024,7 +19009,7 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot />
-        <lyric number="3">
+        <lyric number="1">
           <syllabic>single</syllabic>
           <text>sleigh!</text>
         </lyric>

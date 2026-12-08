@@ -68,7 +68,7 @@ class ScoresTest(unittest.TestCase):
         self.assertEqual([nowell['bars'][i*25]['verse'] for i in range(3)],[1,2,3])
         jingle=performance(self.songs['jingle-bells'],'all')
         self.assertEqual(len(jingle['bars']),112)
-        self.assertEqual([jingle['bars'][i*32]['verse'] for i in range(3)],[1,2,3])
+        self.assertEqual([jingle['bars'][i*32]['verse'] for i in range(3)],[1,2,1])  # verse_order 1, 2, 1
         self.assertEqual([b['measure'] for b in jingle['bars'][-16:]],list(range(1,17)))
         self.assertEqual(jingle['bars'][-1]['parts']['alto'][-1]['pitch'],'R')
         self.assertEqual(len(performance(self.songs['jingle-bells'],2)['bars']),48)

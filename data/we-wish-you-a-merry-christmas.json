@@ -775,5 +775,6 @@
       }
     ],
     "instructions": "Brano in forma continua: tenori e bassi da soli (1–9), soprani e contralti da soli (9–17), poi tutti."
-  }
+  },
+  "hidden": true
 }

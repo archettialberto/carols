@@ -1175,5 +1175,6 @@
   "shared_lyrics": true,
   "compact": {
     "instructions": "Tre strofe numerate sulle stesse note; testo comune alle quattro voci."
-  }
+  },
+  "hidden": true
 }

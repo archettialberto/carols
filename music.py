@@ -140,7 +140,8 @@ def playback_order(song, verse=1):
     numbers=[v['number'] for v in song['verses']]
     if verse != 'all' and verse not in numbers:
         raise ValueError('Unknown verse')
-    chosen=numbers if verse == 'all' else [verse]
+    # `verse_order` (optional) is the sung sequence of stanzas, which may repeat one (Jingle Bells: 1, 2, 1).
+    chosen=[n for n in song.get('verse_order',numbers) if n in numbers] if verse == 'all' else [verse]
     # Each stanza follows `playback`; an optional `final_playback` (e.g. D.C. al Fine)
     # is played once after the last chosen stanza.
     # A verse may define its own `playback` when it is set to different printed music
@@ -337,6 +338,8 @@ def recordings_payload():
     for album in ALBUMS:
         items = []
         for song in songs:
+            if song.get('hidden'):
+                continue
             entries = index['songs'].get(song['id'], [])
             if album == 'choir':
                 tracks = [{'file': e['file'], 'voice': 'choir', 'intro': False, 'seconds': e.get('seconds', 0)}

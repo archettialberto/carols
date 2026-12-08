@@ -62,7 +62,8 @@ systems = crop_systems('what-child-is-this', PDF, [(5, .12, .31), (4, .32, .50),
                        page=2, x=(.04, .97))
 
 song = {
-    'id': 'what-child-is-this', 'title': 'What Child Is This', 'emoji': '👶',
+    'id': 'what-child-is-this', 'hidden': True,  # not sung this season (user choice, 2026-12-08)
+    'title': 'What Child Is This', 'emoji': '👶',
     'composer': 'Traditional', 'arranger': 'the arranger',
     'meter': [6, 8], 'key_fifths': 1, 'tempo': 78,
     'measure_beats': [0.5] + [3] * 15 + [2.5],

@@ -108,7 +108,8 @@ for page, (first, rows) in enumerate(((1, [(5, 115, 335), (6, 345, 565), (6, 570
                             page=page, x=(.05, .94), first=first, start_index=len(systems))
 
 song = {
-    'id': 'we-wish-you-a-merry-christmas', 'title': 'We Wish You a Merry Christmas', 'emoji': '🎁',
+    'id': 'we-wish-you-a-merry-christmas', 'hidden': True,  # not sung this season (user choice, 2026-12-08)
+    'title': 'We Wish You a Merry Christmas', 'emoji': '🎁',
     'composer': 'Traditional English (“Canto autoctono Inglese”)', 'arranger': 'unnamed (NoteWorthy Composer file supplied by the user)',
     'meter': [3, 4], 'key_fifths': -2, 'tempo': 120, 'source_pdf': PDF,
     'sources': [{'description': 'Vector PDF supplied by the user (WhatsApp document DOC-20261103-WA0004.pdf, '

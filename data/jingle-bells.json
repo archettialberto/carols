@@ -12,7 +12,8 @@
   "review_notes": [
     "Manual first-pass transcription, checked visually against all three pages; not independently proofread. Dotted phrasing marks in the verses are slurs, not ties. Parenthesized pickups in measure 16 sound on the first pass only.",
     "Bar-by-bar audit against the scan (2026-11): corrected tenor m23–27 (had been read one staff step low: now D4×4 | D4 dotted–D4 | B3 D4 D4 B3 | B3 dotted–B3 | B3 D4 D4 D4, matching the D/G harmony and the m17–19 pattern), bass m19 G3 G3 F#3 B2 (was G3 F#3 E3 A2) and m20 C3 dotted–C3 (was B2), soprano m29 E4 C5 B4 A4 (was E4 D5 C5 B4), and bass m24 verses 2–3, whose last eighth carries 'The'/'Just' after '(ha ha)'.",
-    "Per-stanza articulation as printed (2026-11-15): the bracketed pickup “(A)” (alto/tenor/bass m16, soprano m17) is sung only in stanza 2 (“A day or two ago”), and a rest in stanzas 1 and 3, as is the soprano pickup in m25 of stanza 1 (the print has “-” there). Dashed ties hold the note in the stanzas without a syllable on it: stanza 1 soprano m19 and A/T/B m20, 22, 24 (alto, tenor), 26; stanza 2 A/T/B m18 sixteenths; stanza 3 soprano m19 and A/T/B m18 (whole bar), 20, 28."
+    "Per-stanza articulation as printed (2026-11-15): the bracketed pickup “(A)” (alto/tenor/bass m16, soprano m17) is sung only in stanza 2 (“A day or two ago”), and a rest in stanzas 1 and 3, as is the soprano pickup in m25 of stanza 1 (the print has “-” there). Dashed ties hold the note in the stanzas without a syllable on it: stanza 1 soprano m19 and A/T/B m20, 22, 24 (alto, tenor), 26; stanza 2 A/T/B m18 sixteenths; stanza 3 soprano m19 and A/T/B m18 (whole bar), 20, 28.",
+    "Sung as stanzas 1, 2, then 1 again (user choice, 2026-12-08): `verse_order` [1, 2, 1], stanza 3 hidden (`hidden_verses`); recordings re-spliced from the Cantai parts (the third pass reuses stanza 1)."
   ],
   "parts": {
     "soprano": [
@@ -954,9 +955,17 @@
         "to": "(A)"
       }
     ],
-    "instructions": "Strofe 1–3: cantare il ritornello, poi la strofa scelta e tornare al ritornello. Dopo l’ultima strofa fermarsi al Fine, senza l’anacrusi (A).",
+    "instructions": "Strofe 1, 2, poi di nuovo 1: cantare il ritornello, poi la strofa e tornare al ritornello. Dopo l’ultima strofa fermarsi al Fine, senza l’anacrusi (A).",
     "notes": [
       "All’ultimo ritornello: Fine, senza l’anacrusi (A)."
     ]
-  }
+  },
+  "hidden_verses": [
+    3
+  ],
+  "verse_order": [
+    1,
+    2,
+    1
+  ]
 }

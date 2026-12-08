@@ -14,7 +14,8 @@ Turn the PDFs in `songs/` into actual editable music and a very simple local cho
 - Describe form in the data, not in code: `playback` is one stanza's measure order (repeats
   unfolded), optional `final_playback` is played once after the last stanza (D.C. al Fine), and an
   entry's `silence_last` lists voices whose last note (an optional pickup) becomes a rest there.
-  `sections` (`{"at":[measure,beat],"name":"chorus"}`; names verse/chorus/intro/interlude/coda) label
+  Optional `verse_order` is the all-stanzas sequence (it may repeat a stanza:
+  Jingle Bells 1, 2, 1) and `hidden_verses` the stanzas not sung. `sections` (`{"at":[measure,beat],"name":"chorus"}`; names verse/chorus/intro/interlude/coda) label
   the position. `shared_lyrics` prints common words once. The `compact` block drives printed PDFs:
   `refrain_measures`, `merge_refrain_systems`, `refrain_pickup_measures`, `annotations`
   (`measure`, `voice`, `note` index or `beat`, `text`), `lyric_replace`, `instructions`, `notes`,

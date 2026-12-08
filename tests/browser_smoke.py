@@ -44,7 +44,7 @@ with sync_playwright() as p:
         page.wait_for_function('document.body.dataset.view === "library"')
         assert page.locator('#library-panel').is_visible()
         titles=page.locator('#song-list .song-title').all_text_contents()
-        assert titles[0].startswith('We Wish') and titles[1].startswith('Hark') and {'Jingle Bells','The First Nowell'}<=set(titles)
+        assert titles[0].startswith('Hark') and {'Jingle Bells','The First Nowell'}<=set(titles)
         assert page.locator('#song-list .song-row').first.locator('.song-num, .song-art svg, .song-meta').count()==3
         assert page.locator('#song-list .song-row[aria-current] .song-title').inner_text()==titles[0]
         page.locator('#song-list .song-row', has_text='Jingle Bells').click()
@@ -65,7 +65,7 @@ with sync_playwright() as p:
         assert page.locator('#play').bounding_box()['height']>=44
         # Stanzas: one chip each with the opening words; the head shows the stanza being sung.
         options(page)
-        assert page.locator('#verses .verse-chip').count()==3
+        assert page.locator('#verses .verse-chip').count()==2  # stanzas 1, 2 (sung 1, 2, 1)
         assert '“Dashing through the snow' in page.locator('#verses .verse-chip').first.inner_text()
         page.keyboard.press('Escape')
         # Syllables follow actual beat positions, including the delayed soprano entry.

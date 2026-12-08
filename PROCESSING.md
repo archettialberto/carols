@@ -71,6 +71,10 @@ harmonization was substituted; the supplied scans remain the source.
 - Visual review corrected soprano pitches in measures 21–24 and 28–32.
 - **Review status:** manually transcribed and visually checked on all pages;
   still a draft without independent musical proofreading.
+- Sung as stanzas 1, 2, then 1 again (user choice, 2026-12-08): `verse_order: [1, 2, 1]` sets the
+  all-stanzas order (repeats allowed; chips still list each stanza once), stanza 3 is hidden by
+  `hidden_verses`. The Cantai parts were spliced from the original WAVs: beats 0–128 (stanzas 1–2),
+  0–64 again (stanza 1), then the D.C. chorus from beat 192, with 20 ms crossfades just after each bar line.
 
 ## Validation and limits
 
@@ -328,7 +332,8 @@ in Mi”, dynamics, part allocation) are not transcribed; playback is at printed
 light/dark digital PDFs were generated and visually compared with the clean pages. 15 unit tests
 and the browser/notation suites pass; the starting-note suite can fail intermittently in headless
 Chromium under WSL because the Web Audio clock stalls there (rerun passes).
-
+- God Rest Ye Merry: only stanzas 1–3 are sung (user choice, 2026-12-08): stanza 4 stays in the data,
+  hidden by `hidden_verses`; the Cantai parts were cut before stanza 4 (beat 231) with a 0.6 s fade.
 
 ## Transposition and static hosting
 
@@ -445,6 +450,8 @@ within each beat group. The notation suite re-verified every engraved note and s
 - New reusable check: `sources/scripts/check_lyrics.py` matches every printed syllable of a vector
   PDF to its notehead column and to the (measure, beat) of the data. Away in a Manger, I Saw Three
   Ships and O Holy Night all pass with no differences.
+- Not sung this season (user choice, 2026-12-08): `"hidden": true`, so it is left out of the app,
+  the PDF tab, the playlists and the static site; data, exports and recordings are kept.
 
 ## What Child Is This
 
@@ -459,6 +466,8 @@ within each beat group. The notation suite re-verified every engraved note and s
   you” and “lullaby” are restored on the three printed notes. Stanza 2 typos “bourne”/“bane” are
   corrected. `check_lyrics.py` reports exactly these differences. Tempo ♩ = 78.
   Generator: `sources/scripts/make_what_child.py`.
+- Not sung this season (user choice, 2026-12-08): `"hidden": true`, so it is left out of the app,
+  the PDF tab, the playlists and the static site; data, exports and recordings are kept.
 
 ## Dio ci benedirà
 
@@ -605,6 +614,8 @@ within each beat group. The notation suite re-verified every engraved note and s
   and slid into “mas” in bar 5); soprano and bass were rendered with “Kriss” (the user kept them). Each file is one voice (others' least-squares gains < .04),
   first sounds 0.92 s (T/B, beat 3 of bar 1 at 1.0 s) and 12.87 s (S/A, 13.0 s), 95–99 % of notes
   within 40 cents of the score. Generator: `sources/scripts/make_we_wish.py`.
+- Not sung this season (user choice, 2026-12-08): `"hidden": true`, so it is left out of the app,
+  the PDF tab, the playlists and the static site; data, exports and recordings are kept.
 
 ## Rehearsal recordings
 
