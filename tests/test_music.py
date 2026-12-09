@@ -1,7 +1,7 @@
 import copy
 import unittest
 import xml.etree.ElementTree as ET
-from music import VOICES, ROOT, load_songs, parse_bar, performance, section_at, validate
+from music import VOICES, ROOT, load_songs, parse_bar, performance, public, section_at, validate
 from tools.export import midi, musicxml
 
 
@@ -50,7 +50,11 @@ class ScoresTest(unittest.TestCase):
         for song in self.songs.values():
             root=ET.fromstring(musicxml(song))
             parts=root.findall('part')
-            self.assertEqual(len(parts),4+len(song.get('backing_track',{}).get('parts',{})))
+            self.assertEqual(len(parts),4+('descant' in song)+len(song.get('backing_track',{}).get('parts',{})))
+            if 'descant' in song:  # an extra sung part, as long as the others, only in MusicXML
+                self.assertEqual(sum(int(n.text) for n in parts[4].findall('.//duration')),
+                                 sum(int(n.text) for n in parts[0].findall('.//duration')))
+                self.assertNotIn('descant',public(song))
             for voice,part in zip(VOICES,parts):
                 self.assertEqual(len(part.findall('measure')),len(performance(song,'all')['bars']))
                 expected=sum(4*n['duration'] for bar in performance(song,'all')['bars'] for n in bar['parts'][voice])
@@ -100,7 +104,8 @@ class ScoresTest(unittest.TestCase):
                     self.assertLess(cue['start'],cue['end'])
                     self.assertLessEqual(cue['end'],perf['duration'])
             root=ET.fromstring(musicxml(song))
-            self.assertEqual(len(root.findall('.//lyric')),sum(len(c) for c in perf['lyrics'].values()))
+            parts=root.findall('part')[:4]  # a descant part follows with its own words
+            self.assertEqual(sum(len(p.findall('.//lyric')) for p in parts),sum(len(c) for c in perf['lyrics'].values()))
 
 
     def test_lyric_on_a_rest_is_rejected(self):

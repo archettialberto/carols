@@ -1,6 +1,6 @@
 """Rehearsal recordings: convert files and build the playlist tracks (development only).
 
-    python tools/recordings.py convert <input> <song-id> <voice> [--source TEXT]
+    python tools/recordings.py convert <input> <song-id> <voice> [--source TEXT] [--add WAV[@dB]]
     .venv/bin/python tools/recordings.py build [--retitle]
     python tools/recordings.py piano-notes [<musescore-wav>]
 
@@ -10,6 +10,8 @@ including iOS Safari) and records it, with its length and the song's current tem
 recordings/index.json. The interactive score plays it instead of piano at that tempo. The recording
 must start exactly at the beginning of the score (measure 1, beat 1), as a MuseScore/Cantai export
 does. Voices: soprano, alto, tenor, bass, tenor-bass (men together), all (whole choir).
+--add mixes another render into the part first, at a gain in dB (default -4): a descant the voice's
+singers share, e.g. Astro del ciel's Soprano I under the soprano (Soprano II, the melody).
 A recording in another key than the printed score gets `"transpose": <semitones>` in the index
 (check with a pitch-class histogram); its starting note then sounds in the recording's key.
 
@@ -46,7 +48,8 @@ INDEX = ROOT/'recordings'/'index.json'
 VOICES = ('soprano', 'alto', 'tenor', 'bass', 'tenor-bass', 'all')
 PARTS = ('soprano', 'alto', 'tenor', 'bass')
 # Titles are spoken in their own language.
-TITLE_VOICE = {'dio-ci-benedira': 'it_IT-paola-medium'}
+TITLE_VOICE = {'dio-ci-benedira': 'it_IT-paola-medium', 'astro-del-ciel': 'it_IT-paola-medium',
+               'venite-fedeli': 'it_IT-paola-medium', 'adeste-fideles': 'it_IT-paola-medium'}  # Latin read the Italian way
 DEFAULT_TITLE_VOICE = 'en_GB-alba-medium'
 RATE = 48000
 LEAD_OTHERS = .4  # "in evidenza" with recorded voices: the others at -8 dB
@@ -76,13 +79,23 @@ def seconds(path):
     return round(float(out), 1)
 
 
-def convert(source, song_id, voice, note=None):
+def convert(source, song_id, voice, note=None, add=None):
     if voice not in VOICES:
         raise SystemExit(f'voice must be one of {", ".join(VOICES)}')
     if not (ROOT/'data'/f'{song_id}.json').exists():
         raise SystemExit(f'unknown song id {song_id!r} (no data/{song_id}.json)')
     target = ROOT/'recordings'/song_id/f'{voice}.m4a'
-    encode(source, target)
+    if add:
+        path, _, gain = add.partition('@')
+        with tempfile.TemporaryDirectory() as tmp:
+            mixed = pathlib.Path(tmp)/'mixed.wav'
+            # both from time 0, the added part `gain` dB down, summed without amix's level division
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(source), '-i', path, '-filter_complex',
+                            f'[1:a]volume={float(gain or -4)}dB[b];[0:a][b]amix=inputs=2:duration=longest:normalize=0',
+                            '-ac', '1', '-c:a', 'pcm_f32le', str(mixed)], check=True)
+            encode(mixed, target)
+    else:
+        encode(source, target)
     index = load_index()
     # Generated entries (the whole-choir track) are dropped: `build` recreates them from the parts.
     entries = [e for e in index['songs'].get(song_id, []) if e['voice'] != voice and not e.get('built')]
@@ -382,6 +395,7 @@ if __name__ == '__main__':
     commands = parser.add_subparsers(dest='command', required=True)
     c = commands.add_parser('convert')
     c.add_argument('input'); c.add_argument('song_id'); c.add_argument('voice'); c.add_argument('--source')
+    c.add_argument('--add', help='WAV[@dB]: another render mixed into this part first (default -4 dB)')
     p = commands.add_parser('piano', help='parts played by the app piano (songs Cantai cannot sing)')
     p.add_argument('song_id')
     n = commands.add_parser('piano-notes', help='without input: write scratch/piano-notes.musicxml; '
@@ -391,7 +405,7 @@ if __name__ == '__main__':
     b.add_argument('--retitle', action='store_true', help='remake the spoken titles')
     args = parser.parse_args()
     if args.command == 'convert':
-        print(convert(args.input, args.song_id, args.voice, args.source).relative_to(ROOT))
+        print(convert(args.input, args.song_id, args.voice, args.source, args.add).relative_to(ROOT))
     elif args.command == 'piano-notes':
         if args.input:
             store_piano_notes(args.input); print(PIANO_NOTES.relative_to(ROOT))

@@ -36,18 +36,19 @@ import sys
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VOICES = ('Soprano', 'Alto', 'Tenor', 'Bass')
-NOT_ENGLISH = {'dio-ci-benedira'}  # Italian: render with Cantai's language set to Latin (see AS_LATIN)
+VOICES = ('Soprano', 'Alto', 'Tenor', 'Bass', 'Soprano I')  # Soprano I: a descant (Astro del ciel)
+NOT_ENGLISH = {'dio-ci-benedira', 'astro-del-ciel', 'venite-fedeli', 'adeste-fideles'}  # Italian: render with Cantai's language set to Latin (see AS_LATIN); Adeste fideles is Latin
 # song → {(syllable, next syllable)} sung together on the next syllable's note
 # song → {(syllable, next syllable): vowel sung on the eighth before the two, sung together}
 JOIN = {'ding-dong': {('ri', 'a'): 'aw'}}  # Gloria: "…o-o-aw-ria", "aw" on beat 1½ and "ria" on 2 in every voice
 # song → {syllable: vowel sung on each following note until the next syllable}
 VOWEL = {'ding-dong': {'Glo': 'o'}}
-A_CAPPELLA = {'dio-ci-benedira'}
+A_CAPPELLA = {'dio-ci-benedira', 'astro-del-ciel', 'venite-fedeli', 'adeste-fideles'}
 # Cantai sings only English and Latin (its FAQ, 2026-11). Church Latin is pronounced like Italian, so
 # these Italian songs' plain file is respelled for Cantai's Latin voice (set the language to Latin).
-AS_LATIN = {'dio-ci-benedira'}
+AS_LATIN = {'dio-ci-benedira', 'astro-del-ciel', 'venite-fedeli'}
 SUNG_AS = {'angels-carol': 'latin', 'ding-dong': 'latin', 'dio-ci-benedira': 'italian',
+           'astro-del-ciel': 'italian', 'venite-fedeli': 'italian', 'adeste-fideles': 'latin',
            'we-wish-you-a-merry-christmas': 'english'}
 # song → [(whole word, lower case without punctuation, as a regex; {syllable: respelling})], for
 # Cantai's English voice (2026-11-18, We Wish You): "Christ" alone was sung "kraist", and "Kriss"
@@ -67,6 +68,41 @@ LATIN = {
     'hosanna': {'ho': 'oh', 'san': 'sahn', 'na': 'nah'},  # h silent
     'io': {'i': 'ee', 'o': 'oh'},  # Ding Dong's "i-o, i-o, i-o"
 }
+# Whole-Latin songs: every word respelled for the English voice (Italianate church Latin: c/g soft
+# before e/i, h silent, ae as "eh", j as "y", s between vowels "z"); song → {word: {syllable: sung}}.
+LATIN_SONGS = {'adeste-fideles': {
+    'adeste': {'a': 'ah', 'de': 'deh', 'ste': 'steh'}, 'fideles': {'fi': 'fee', 'de': 'deh', 'les': 'less'},
+    'laeti': {'lae': 'leh', 'ti': 'tee'}, 'triumphantes': {'tri': 'tree', 'um': 'oom', 'phan': 'fahn', 'tes': 'tess'},
+    'venite': {'ve': 'veh', 'ni': 'nee', 'te': 'teh'}, 'in': {'in': 'een'},
+    'bethleem': {'beth': 'bet', 'le': 'leh', 'em': 'em'}, 'natum': {'na': 'nah', 'tum': 'toom'},
+    'videte': {'vi': 'vee', 'de': 'deh', 'te': 'teh'}, 'regem': {'re': 'reh', 'gem': 'jem'},
+    'angelorum': {'an': 'ahn', 'ge': 'jeh', 'lo': 'loh', 'rum': 'room'},
+    'adoremus': {'a': 'ah', 'do': 'doh', 're': 'reh', 'mus': 'moos'},
+    'dominum': {'do': 'doh', 'mi': 'mee', 'num': 'noom'}, 'en': {'en': 'en'},
+    'grege': {'gre': 'greh', 'ge': 'jeh'}, 'relicto': {'re': 'reh', 'lic': 'leek', 'to': 'toh'},
+    'humiles': {'hu': 'oo', 'mi': 'mee', 'les': 'less'}, 'ad': {'ad': 'ahd'},
+    'cunas': {'cu': 'koo', 'nas': 'nahs'}, 'vocati': {'vo': 'voh', 'ca': 'kah', 'ti': 'tee'},
+    'pastores': {'pa': 'pah', 'sto': 'stoh', 'res': 'ress'},
+    'adproperant': {'ad': 'ahd', 'pro': 'proh', 'pe': 'peh', 'rant': 'rahnt'}, 'et': {'et': 'et'},
+    'nos': {'nos': 'nohs'}, 'ovanti': {'o': 'oh', 'van': 'vahn', 'ti': 'tee'}, 'gradu': {'gra': 'grah', 'du': 'doo'},
+    'festinemus': {'fe': 'feh', 'sti': 'stee', 'ne': 'neh', 'mus': 'moos'},
+    'aeterni': {'ae': 'eh', 'ter': 'tair', 'ni': 'nee'}, 'parentis': {'pa': 'pah', 'ren': 'ren', 'tis': 'tees'},
+    'splendorem': {'splen': 'splen', 'do': 'doh', 'rem': 'rem'}, 'aeternum': {'ae': 'eh', 'ter': 'tair', 'num': 'noom'},
+    'velatum': {'ve': 'veh', 'la': 'lah', 'tum': 'toom'}, 'sub': {'sub': 'soob'}, 'carne': {'car': 'kahr', 'ne': 'neh'},
+    'videbimus': {'vi': 'vee', 'de': 'deh', 'bi': 'bee', 'mus': 'moos'}, 'deum': {'de': 'deh', 'um': 'oom'},
+    'infantem': {'in': 'een', 'fan': 'fahn', 'tem': 'tem'}, 'pannis': {'pan': 'pahn', 'nis': 'nees'},
+    'involutum': {'in': 'een', 'vo': 'voh', 'lu': 'loo', 'tum': 'toom'}, 'ergo': {'er': 'air', 'go': 'goh'},
+    'qui': {'qui': 'kwee'}, 'natus': {'na': 'nah', 'tus': 'toos'}, 'die': {'di': 'dee', 'e': 'eh'},
+    'hodierna': {'ho': 'oh', 'di': 'dee', 'er': 'air', 'na': 'nah'}, 'jesu': {'je': 'yeh', 'su': 'zoo'},
+    'tibi': {'ti': 'tee', 'bi': 'bee'}, 'sit': {'sit': 'seet'}, 'gloria': {'glo': 'gloh', 'ri': 'ree', 'a': 'ah'},
+    'patris': {'pa': 'pah', 'tris': 'trees'}, 'verbum': {'ver': 'vair', 'bum': 'boom'},
+    'caro': {'ca': 'kah', 'ro': 'roh'}, 'factum': {'fac': 'fahk', 'tum': 'toom'},
+}}
+for _words in LATIN_SONGS.values():  # one respelling per syllable, whatever the word
+    _seen = {}
+    for _word in _words.values():
+        for _k, _v in _word.items():
+            assert _seen.setdefault(_k, _v) == _v, _k
 # Italian syllable → respelling: c/g soft before e/i, ch/gh hard ("keh", "gheh"), gn and gli as plain
 # n and l (an English voice garbles "ny"/"ly"), z "ts", pure vowels ah/eh/ee/oh/oo, real English words
 # where one fits ("chair", "pair"); two vowels on one note are joined by a y/w glide, never an
@@ -85,6 +121,25 @@ ITALIAN = {
     'sof': 'sohf', 'sul': 'zool', 'sù': 'soo', 'ta': 'tah', 'te': 'teh', 'to': 'toh', 'tro': 'troh',
     'tà': 'tah', 'va': 'vah', 'vin': 'veen', 'za‿in': 'tsayeen', 'zia': 'tsyah',
 }
+# Astro del ciel and Venite fedeli (2026-12-09)
+ITALIAN.update({
+    'ac': 'ahk', 'al': 'ahl', 'all': 'ahl', 'an': 'ahn', 'bam': 'bahm', 'bi': 'bee', 'bin': 'been',
+    'bon': 'bohn', 'car': 'kahr', 'che‿an': 'kehyahn', 'che‿i': 'kay', 'che‿è': 'keh', 'ciel': 'tchell',
+    'cio': 'tchoh', 'ci‿an': 'tchahn', 'cor': 'kohr', 'cri': 'kree', 'del': 'dehl', 'den': 'dehn',
+    'do': 'doh', 'dre': 'dreh', 'd’a': 'dah', 'em': 'ehm', 'fa': 'fah', 'fie': 'fyeh', 'ge': 'jeh',
+    'gi': 'jee', 'gli‿u': 'leeyoo', 'glo': 'gloh', 'gnar': 'nahr', 'gnel': 'nehl', 'gnor': 'nohr',
+    'gol': 'gohl', 'greg': 'grehg', 'grot': 'groht', 'in': 'een', 'ja': 'yah', 'ja‿al': 'yahl',
+    'la': 'lah', 'lie': 'lyeh', 'lu': 'loo', 'lui': 'looee', 'lun': 'loon', 'l’e': 'leh',
+    'man': 'mahn', 'men': 'mehn', 'mia': 'meeyah', 'mor': 'mohr', 'na‿al': 'nahl', 'nel': 'nehl',
+    'noi': 'noy', 'no‿ac': 'nowahk', 'no‿il': 'noweel', 'nun': 'noon', 'par': 'pahr', 'pli': 'plee',
+    'po': 'poh', 'pra': 'prah', 'pu': 'poo', 'rez': 'rehts', 'ria': 'ryah', 'san': 'sahn',
+    'sce': 'sheh', 'sce‿av': 'shehyahv', 'scia': 'shah', 'se': 'seh', 'si‿al': 'syahl',
+    'splen': 'splehn', 'sta': 'stah', 'stan': 'stahn', 'sto': 'stoh', 'stor': 'stohr',
+    'stro': 'stroh', 'tal': 'tahl', 'tan': 'tahn', 'ta‿i': 'tie', 'ter': 'tair', 'te‿a': 'tehyah',
+    'ti': 'tee', 'ti‿an': 'tyahn', 'ti‿e': 'tyeh', 'ti‿ed': 'tyehd', 'tle': 'tleh', 'tor': 'tohr',
+    'to‿il': 'toweel', 'tre': 'treh', 'tu': 'too', 've': 'veh', 'vi': 'vee', 'vo': 'voh',
+    'vol': 'vohl', 'va‿il': 'vahyeel', 'za‿e': 'tsahyeh', 'ziar': 'tsyahr',
+})
 # Whole Italian words respelled syllable by syllable where the table alone misleads: "chahs" was
 # sung with a hard k ("k ascolterà"), and so was "chah skohl": "tch" is never a k in English;
 # the s goes to the next note, as Italian splits "a-scol".
@@ -224,7 +279,8 @@ def a_cappella(root, final_bars=2):
             after = order[order.index(chain[-1]) + 1:order.index(chain[-1]) + 2]
             if i == len(chains) - 1:
                 limit = min(total, bar[chain[0]] * final_bars)
-            elif total >= bar[chain[0]] and after and after[0].find('rest') is None:
+            elif total >= bar[chain[0]] and total > divisions and after and after[0].find('rest') is None:
+                # (not a one-beat pickup bar: that is the whole note)
                 limit = total - divisions  # a breath before the next phrase starts on the beat
             else:
                 limit = total
@@ -287,6 +343,7 @@ def latin_spelling(text):
     import unicodedata
     text = ''.join(c for c in unicodedata.normalize('NFD', text) if unicodedata.category(c) != 'Mn')
     text = text.replace('gli', 'li').replace('’', '').replace("'", '')
+    text = re.sub('‿([AEIOU])', lambda m: '‿' + m[1].lower(), text)  # "mi-te‿A-gnel-lo" → "tea"
     text = re.sub(r'([aeiou])‿([aeiou])', lambda m: m[1] if m[1] == m[2] else m[1] + (' ' if m[1] + m[2] in ('ae', 'oe', 'au') else '') + m[2], text)
     return text.replace('‿', '')
 
@@ -319,14 +376,18 @@ def respell_as(root, language, song=''):
                 name = ''.join(core for _, core, _ in texts).lower()
                 name = 'gloria' if re.fullmatch('glo+(aw)?ria', name) else name
                 following = ''.join(split(l.findtext('text'))[1] for l in words[i + 1]).lower() if i + 1 < len(words) else ''
-                if name not in LATIN or (name == 'in' and following != 'excelsis'):
+                if song in LATIN_SONGS:
+                    # by syllable: a part entering mid-word (altos on the "e" of "di-e") has no whole word
+                    table = {k: v for word in LATIN_SONGS[song].values() for k, v in word.items()}
+                elif name not in LATIN or (name == 'in' and following != 'excelsis'):
                     continue
-                table = LATIN[name]
+                else:
+                    table = LATIN[name]
             whole = ITALIAN_WORDS.get(''.join(core for _, core, _ in texts).lower()) if language == 'italian' else None
             for k, (lyric, (lead, core, trail)) in enumerate(zip(word, texts)):
                 sung = whole[k] if whole else table[core.lower()]
                 lyric.find('text').text = lead + (sung.capitalize() if core[:1].isupper() else sung) + trail
-                if language in ('italian', 'english'):
+                if language in ('italian', 'english') or song in LATIN_SONGS:
                     # each syllable its own word: Cantai respells a whole word by English rules and
                     # spreads it over the notes, which put "di" of "be-ne-di-rà" and the middle of
                     # "pre-ghe-re-mo" early and made "e-sul-ta" "ee-ee-sul-ta"

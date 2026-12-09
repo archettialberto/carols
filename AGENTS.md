@@ -218,7 +218,7 @@ Run locally: `python app.py`, then open http://localhost:8000. Validate with `py
   note of a long melisma, across rests: Ding Dong's Gloria is “Glo-o-…-o-aw-ria”, “aw” on beat 1½ and “ria” on beat 2 of bar 14 in all voices (straight from the “o” run, Cantai started “ria” early) (a “ri” on its own sixteenth, the earlier `LATE` split, still came early in Cantai's bass and also shifted “mer-ri-ly”); `A_CAPPELLA` songs, now Dio ci benedirà (Italian, rendered
   on request), drop the bars where no voice sings and hold a note at most one bar, the final one two); the user renders each part in MuseScore Studio + Cantai and exports WAVs that
   start at measure 1 beat 1. `SUNG_AS` songs also get `scratch/<song-id>-latin.musicxml` (Angels' Carol,
-  Ding Dong) or `-italian.musicxml` (Dio ci benedirà) for an English-only voice: Latin (Italianate
+  Ding Dong, Adeste fideles: every word, `LATIN_SONGS`) or `-italian.musicxml` (Dio ci benedirà, Astro del ciel, Venite fedeli) for an English-only voice: Latin (Italianate
   church pronunciation) or Italian respelled per syllable for English letter-to-sound rules,
   e.g. “ex-cel-sis” → “Eck-shell-cease”, “be-ne-di-rà” → “beh-neh-dee-rah”. `scratch/` holds only these import files.
 - `python tools/recordings.py convert <wav> <song-id> <voice> --source "…"` writes

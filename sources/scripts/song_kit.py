@@ -70,6 +70,40 @@ def crop_systems(slug, pdf, systems, page=0, x=(.07, .9), scale=2, first=1, star
     return out
 
 
+def crop_photo_systems(slug, systems, first=1, start_index=0):
+    """crop_systems for phone photos (JPEG pages): `systems` holds (image path, measure_count,
+    (x0, y0, x1, y1) in pixels). Saves web/scores/<slug>-<n>.png and returns the `systems` list."""
+    from PIL import Image
+    out = []
+    (ROOT / 'web' / 'scores').mkdir(parents=True, exist_ok=True)
+    for index, (image, count, box) in enumerate(systems):
+        crop = Image.open(ROOT / image).crop(box)
+        name = f'{slug}-{start_index + index + 1}.png'
+        crop.save(ROOT / 'web' / 'scores' / name)
+        out.append(dict(image='scores/' + name, page=image, first_measure=first,
+                        barlines=[round(i / count, 5) for i in range(count + 1)], width=crop.width, height=crop.height))
+        first += count
+    return out
+
+
+def slot_lyrics(slots, syllables, count):
+    """Per-measure cue rows from `slots` [(measure, beat, syllable index)] and one stanza's
+    syllable list ('A-', 'stro', ...): a voice sings the syllables its slots name."""
+    rows = [[] for _ in range(count)]
+    for measure, beat, index in slots:
+        rows[measure - 1].append(f'{beat:g}:{syllables[index]}')
+    return [' '.join(r) for r in rows]
+
+
+def syllabify(text):
+    """'A-stro del ciel' -> ['A-', 'stro', 'del', 'ciel'] (hyphens join; ‿ marks an elision)."""
+    out = []
+    for word in text.split():
+        parts = word.split('-')
+        out += [p + '-' for p in parts[:-1]] + [parts[-1]]
+    return out
+
+
 def save_song(song):
     """Validate and write data/<id>.json; run tools/export.py and tools/digital_score.py --pdf next."""
     validate(song)

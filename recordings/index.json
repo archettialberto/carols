@@ -52,6 +52,58 @@
         "built": true
       }
     ],
+    "adeste-fideles": [
+      {
+        "voice": "soprano",
+        "file": "recordings/adeste-fideles/soprano.m4a",
+        "seconds": 224.0,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/adeste-fideles-latin.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/adeste-fideles/play-soprano.m4a",
+        "play_seconds": 229.8,
+        "lead": "recordings/adeste-fideles/play-lead-soprano.m4a",
+        "lead_seconds": 230.8
+      },
+      {
+        "voice": "alto",
+        "file": "recordings/adeste-fideles/alto.m4a",
+        "seconds": 224.0,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/adeste-fideles-latin.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/adeste-fideles/play-alto.m4a",
+        "play_seconds": 223.7,
+        "lead": "recordings/adeste-fideles/play-lead-alto.m4a",
+        "lead_seconds": 230.8
+      },
+      {
+        "voice": "tenor",
+        "file": "recordings/adeste-fideles/tenor.m4a",
+        "seconds": 224.0,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/adeste-fideles-latin.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/adeste-fideles/play-tenor.m4a",
+        "play_seconds": 230.7,
+        "lead": "recordings/adeste-fideles/play-lead-tenor.m4a",
+        "lead_seconds": 231.7
+      },
+      {
+        "voice": "bass",
+        "file": "recordings/adeste-fideles/bass.m4a",
+        "seconds": 224.0,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/adeste-fideles-latin.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/adeste-fideles/play-bass.m4a",
+        "play_seconds": 230.7,
+        "lead": "recordings/adeste-fideles/play-lead-bass.m4a",
+        "lead_seconds": 231.7
+      },
+      {
+        "voice": "choir",
+        "file": "recordings/adeste-fideles/choir.m4a",
+        "seconds": 224.0,
+        "built": true
+      }
+    ],
     "angels-carol": [
       {
         "voice": "soprano",
@@ -101,6 +153,58 @@
         "voice": "choir",
         "file": "recordings/angels-carol/choir.m4a",
         "seconds": 178.7,
+        "built": true
+      }
+    ],
+    "astro-del-ciel": [
+      {
+        "voice": "soprano",
+        "file": "recordings/astro-del-ciel/soprano.m4a",
+        "seconds": 97.1,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/astro-del-ciel-italian.musicxml (tools/cantai_scores.py); Soprano I (descant) mixed in at -4 dB",
+        "play": "recordings/astro-del-ciel/play-soprano.m4a",
+        "play_seconds": 102.0,
+        "lead": "recordings/astro-del-ciel/play-lead-soprano.m4a",
+        "lead_seconds": 103.0
+      },
+      {
+        "voice": "alto",
+        "file": "recordings/astro-del-ciel/alto.m4a",
+        "seconds": 97.1,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/astro-del-ciel-italian.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/astro-del-ciel/play-alto.m4a",
+        "play_seconds": 102.1,
+        "lead": "recordings/astro-del-ciel/play-lead-alto.m4a",
+        "lead_seconds": 103.1
+      },
+      {
+        "voice": "tenor",
+        "file": "recordings/astro-del-ciel/tenor.m4a",
+        "seconds": 97.1,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/astro-del-ciel-italian.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/astro-del-ciel/play-tenor.m4a",
+        "play_seconds": 102.8,
+        "lead": "recordings/astro-del-ciel/play-lead-tenor.m4a",
+        "lead_seconds": 103.8
+      },
+      {
+        "voice": "bass",
+        "file": "recordings/astro-del-ciel/bass.m4a",
+        "seconds": 97.1,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/astro-del-ciel-italian.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/astro-del-ciel/play-bass.m4a",
+        "play_seconds": 100.5,
+        "lead": "recordings/astro-del-ciel/play-lead-bass.m4a",
+        "lead_seconds": 103.5
+      },
+      {
+        "voice": "choir",
+        "file": "recordings/astro-del-ciel/choir.m4a",
+        "seconds": 97.2,
         "built": true
       }
     ],
@@ -725,6 +829,58 @@
         "voice": "choir",
         "file": "recordings/the-first-nowell/choir.m4a",
         "seconds": 161.9,
+        "built": true
+      }
+    ],
+    "venite-fedeli": [
+      {
+        "voice": "soprano",
+        "file": "recordings/venite-fedeli/soprano.m4a",
+        "seconds": 224.0,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/venite-fedeli-italian.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/venite-fedeli/play-soprano.m4a",
+        "play_seconds": 229.8,
+        "lead": "recordings/venite-fedeli/play-lead-soprano.m4a",
+        "lead_seconds": 230.8
+      },
+      {
+        "voice": "alto",
+        "file": "recordings/venite-fedeli/alto.m4a",
+        "seconds": 224.0,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/venite-fedeli-italian.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/venite-fedeli/play-alto.m4a",
+        "play_seconds": 223.7,
+        "lead": "recordings/venite-fedeli/play-lead-alto.m4a",
+        "lead_seconds": 230.8
+      },
+      {
+        "voice": "tenor",
+        "file": "recordings/venite-fedeli/tenor.m4a",
+        "seconds": 224.0,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/venite-fedeli-italian.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/venite-fedeli/play-tenor.m4a",
+        "play_seconds": 230.7,
+        "lead": "recordings/venite-fedeli/play-lead-tenor.m4a",
+        "lead_seconds": 231.7
+      },
+      {
+        "voice": "bass",
+        "file": "recordings/venite-fedeli/bass.m4a",
+        "seconds": 224.0,
+        "tempo": 88,
+        "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/venite-fedeli-italian.musicxml (tools/cantai_scores.py)",
+        "play": "recordings/venite-fedeli/play-bass.m4a",
+        "play_seconds": 230.7,
+        "lead": "recordings/venite-fedeli/play-lead-bass.m4a",
+        "lead_seconds": 231.7
+      },
+      {
+        "voice": "choir",
+        "file": "recordings/venite-fedeli/choir.m4a",
+        "seconds": 224.0,
         "built": true
       }
     ],

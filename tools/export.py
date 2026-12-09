@@ -1,5 +1,6 @@
 """Export the checked score data to portable MusicXML and MIDI, without packages."""
 import struct
+from copy import deepcopy
 import sys
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -19,9 +20,19 @@ def musicxml(song, verse='all'):
     ident=element(root,'identification')
     listing=element(root,'part-list')
     perf=performance(song,verse)
-    for i,voice in enumerate(VOICES,1):
+    staves=[(voice.title(),voice,perf) for voice in VOICES]
+    descant=song.get('descant')
+    if descant:
+        # An extra sung part (a descant) on its own staff, with its own words: the soprano of a copy.
+        extra=deepcopy(song)
+        extra['parts']['soprano']=descant['parts']
+        for stanza in extra['verses']:
+            stanza.get('parts',{}).pop('soprano',None)
+            stanza['lyrics']['soprano']=descant['lyrics'][str(stanza['number'])]
+        staves.append((descant['name'],'soprano',performance(extra,verse)))
+    for i,(name,voice,perf) in enumerate(staves,1):
         part_id=f'P{i}'
-        element(element(listing,'score-part',id=part_id),'part-name',voice.title())
+        element(element(listing,'score-part',id=part_id),'part-name',name)
         part=element(root,'part',id=part_id)
         previous_tie=False
         for index,bar in enumerate(perf['bars'],1):
@@ -73,7 +84,7 @@ def musicxml(song, verse='all'):
             if index==len(perf['bars']): element(element(measure,'barline',location='right'),'bar-style','light-heavy')
     backing=song.get('backing_track')
     if backing:
-        for lane_number,(lane,source_bars) in enumerate(backing['parts'].items(),len(VOICES)+1):
+        for lane_number,(lane,source_bars) in enumerate(backing['parts'].items(),len(staves)+1):
             part_id=f'P{lane_number}'
             element(element(listing,'score-part',id=part_id),'part-name',f'Organ – {lane.replace("_"," ").title()}')
             part=element(root,'part',id=part_id);previous_tie=False

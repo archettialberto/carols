@@ -1,0 +1,725 @@
+{
+  "id": "venite-fedeli",
+  "title": "Venite fedeli",
+  "emoji": "⛪",
+  "meter": [
+    4,
+    4
+  ],
+  "key_fifths": 1,
+  "tempo": 88,
+  "measure_beats": [
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "source_pdf": "songs/Venite fedeli - 1.jpg",
+  "review_notes": [
+    "Transcribed from three blurred phone photos: staff lines were straightened and each notehead’s position measured against the local lines, then every bar was checked against the harmony. Not an authoritative edition: please check doubtful bars with the paper copy.",
+    "Data measure 1 is the quarter-note pickup; printed bar n is data measure n + 1.",
+    "The organ part (“ad libitum”) is not transcribed: the choir sings a cappella like every other song in the app.",
+    "The parts enter in turn as printed: the altos rest in bars 1–2 and 13, the tenors in bars 3–4, the basses in bars 14–16; they sing the words of the syllables that fall on their notes, and skip those that fall in their rests.",
+    "Printed repeat signs: a start repeat at bar 9 (all four staves) and an end repeat at the final bar, i.e. line 3 and the refrain twice. Only one text is printed for them, so the repeat is not unfolded: each stanza sings the hymn once, pickup to refrain (to be confirmed with the choir).",
+    "Tenor bar 18 (“-mo il”): the two quarters sit between the A and G spaces in the photo; read G3 G3 (the G of the G/B chord on beat 2, then held into bar 19), not A3.",
+    "Last bar: the bass divides (D3 and G2) on the final chord; the low G2 is kept.",
+    "Italian text (F. Filisetti). The same arrangement with the printed Latin text is the separate song “Adeste fideles” (adeste-fideles), at the user’s request (2026-12-09).",
+    "Tempo: quarter = 88 at the user’s request (2026-12-09); the print says Moderato, quarter = 76 (the “rit.” before the refrain and “a tempo” are not encoded)."
+  ],
+  "parts": {
+    "soprano": [
+      "G4:1",
+      "G4:2 D4:1 G4:1",
+      "A4:1 F#4:1 D4:2",
+      "B4:1 A4:1 B4:1 C5:1",
+      "B4:2 A4:1 G4:1",
+      "G4:2 F#4:1 E4:1",
+      "F#4:1 G4:1 A4:1 B4:0.5 G4:0.5",
+      "F#4:2 E4:1~ E4:0.5 D4:0.5",
+      "D4:4",
+      "D5:2 C5:1 B4:1",
+      "C5:2 B4:2",
+      "A4:1 B4:1 G4:1 A4:1",
+      "F#4:1 E4:1 D4:1 G4:1",
+      "G4:1 F#4:1 G4:1 A4:1",
+      "G4:2 D4:1 B4:1",
+      "B4:1 A4:1 B4:1 C5:1",
+      "B4:2 A4:1 B4:1",
+      "C5:1 B4:1 A4:1 G4:1",
+      "F#4:2 G4:1 C5:1",
+      "B4:2 A4:1~ A4:0.5 G4:0.5",
+      "G4:2~ G4:1 R:1"
+    ],
+    "alto": [
+      "R:1",
+      "R:4",
+      "R:4",
+      "D4:1 D4:1 D4:1 G4:1",
+      "G4:2 F#4:1 D4:1",
+      "B3:1 C#4:1 D4:1 C#4:1",
+      "D4:2 D4:1 D4:1",
+      "D4:2 C#4:2",
+      "D4:4",
+      "G4:2 G4:1 G4:1",
+      "G4:1 F#4:1 G4:2",
+      "F#4:1 F#4:1 E4:1 E4:1",
+      "D4:1 C#4:1 D4:1 R:1",
+      "R:4",
+      "R:2 R:1 G4:1",
+      "G4:1 F#4:1 G4:1 E4:1",
+      "G4:2 F#4:1 G#4:1",
+      "A4:1 G#4:1 E4:1 E4:1",
+      "D4:2 D4:1 E4:1",
+      "D4:2 C4:1~ C4:0.5 B3:0.5",
+      "B3:2~ B3:1 R:1"
+    ],
+    "tenor": [
+      "G3:1",
+      "G3:1 A3:1 B3:1 G3:1",
+      "F#3:1 A3:1 F#3:2",
+      "R:4",
+      "R:2 R:1 G3:1",
+      "G3:2 A3:1 A3:1",
+      "A3:2 A3:1 D4:0.5 B3:0.5",
+      "A3:2 G3:2",
+      "F#3:4",
+      "D4:2 D4:1 D4:1",
+      "D4:2 D4:2",
+      "D4:1 D4:1 B3:1 A3:1",
+      "A3:1 G3:1 F#3:1 D4:1",
+      "D4:1 D4:1 D4:1 E4:1",
+      "D4:1 C4:1 B3:1 D4:1",
+      "D4:1 D4:1 D4:1 D4:1",
+      "D4:1 C#4:1 D4:1 D4:1",
+      "E4:1 D4:1 C4:1 B3:1",
+      "A3:2 G3:1 G3:1",
+      "G3:2 F#3:2",
+      "G3:2~ G3:1 R:1"
+    ],
+    "bass": [
+      "G3:1",
+      "G3:2 G3:1 G3:1",
+      "D3:2 D3:2",
+      "G3:1 F#3:1 G3:1 E3:1",
+      "D3:2 D3:1 B2:1",
+      "E3:2 D3:1 A2:1",
+      "D3:1 E3:1 F#3:1 G3:1",
+      "A3:2 A2:2",
+      "D3:4",
+      "B3:2 A3:1 G3:1",
+      "A3:2 G3:2",
+      "D3:1 B2:1 E3:1 C#3:1",
+      "D3:2 D3:1 B3:1",
+      "B3:1 A3:1 B3:1 C4:1",
+      "B3:1 A3:1 G3:1 R:1",
+      "R:4",
+      "R:2 R:1 B2:1",
+      "A2:1 B2:1 C3:1 C#3:1",
+      "D3:1 C3:1 B2:1 A2:1",
+      "D3:2 D3:2",
+      "G2:2~ G2:1 R:1"
+    ]
+  },
+  "playback": [
+    {
+      "measure": 1
+    },
+    {
+      "measure": 2
+    },
+    {
+      "measure": 3
+    },
+    {
+      "measure": 4
+    },
+    {
+      "measure": 5
+    },
+    {
+      "measure": 6
+    },
+    {
+      "measure": 7
+    },
+    {
+      "measure": 8
+    },
+    {
+      "measure": 9
+    },
+    {
+      "measure": 10
+    },
+    {
+      "measure": 11
+    },
+    {
+      "measure": 12
+    },
+    {
+      "measure": 13
+    },
+    {
+      "measure": 14
+    },
+    {
+      "measure": 15
+    },
+    {
+      "measure": 16
+    },
+    {
+      "measure": 17
+    },
+    {
+      "measure": 18
+    },
+    {
+      "measure": 19
+    },
+    {
+      "measure": 20
+    },
+    {
+      "measure": 21
+    }
+  ],
+  "staff_bands": {
+    "soprano": [
+      0,
+      0.25
+    ],
+    "alto": [
+      0.25,
+      0.5
+    ],
+    "tenor": [
+      0.5,
+      0.75
+    ],
+    "bass": [
+      0.75,
+      1
+    ]
+  },
+  "sections": [
+    {
+      "at": [
+        1,
+        0
+      ],
+      "name": "verse"
+    },
+    {
+      "at": [
+        13,
+        3
+      ],
+      "name": "chorus"
+    }
+  ],
+  "compact": {
+    "refrain_measures": [
+      14,
+      21
+    ],
+    "merge_refrain_systems": false,
+    "refrain_pickup_measures": [
+      13
+    ],
+    "annotations": [
+      {
+        "measure": 13,
+        "voice": "soprano",
+        "beat": 3,
+        "text": "Ritornello"
+      }
+    ],
+    "instructions": "Strofe 1–4 sulle righe numerate; il ritornello “Venite, adoriamo” è comune."
+  },
+  "verses": [
+    {
+      "number": 1,
+      "title": "Strofa 1",
+      "lyrics": {
+        "soprano": [
+          "0:Ve-",
+          "0:ni- 2:te, 3:fe-",
+          "0:de- 2:li,",
+          "0:lie- 1:ti‿ed 2:e- 3:sul-",
+          "0:tan- 2:ti; 3:ve-",
+          "0:ni- 2:te, 3:ve-",
+          "0:ni- 2:te 3:in",
+          "0:Be- 3.5:tle-",
+          "0:em.",
+          "0:Na- 2:to 3:ve-",
+          "0:dre- 2:te",
+          "0:Cri- 1:sto 2:Re- 3:den-",
+          "0:to- 2:re. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 3.5:del",
+          "0:ciel!"
+        ],
+        "alto": [
+          "",
+          "",
+          "",
+          "0:lie- 1:ti‿ed 2:e- 3:sul-",
+          "0:tan- 2:ti; 3:ve-",
+          "0:ni- 2:te, 3:ve-",
+          "0:ni- 2:te 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Na- 2:to 3:ve-",
+          "0:dre- 2:te",
+          "0:Cri- 1:sto 2:Re- 3:den-",
+          "0:to- 2:re.",
+          "",
+          "3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 3.5:del",
+          "0:ciel!"
+        ],
+        "tenor": [
+          "0:Ve-",
+          "0:ni- 2:te, 3:fe-",
+          "0:de- 2:li,",
+          "",
+          "3:ve-",
+          "0:ni- 2:te, 3:ve-",
+          "0:ni- 2:te 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Na- 2:to 3:ve-",
+          "0:dre- 2:te",
+          "0:Cri- 1:sto 2:Re- 3:den-",
+          "0:to- 2:re. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 2:del",
+          "0:ciel!"
+        ],
+        "bass": [
+          "0:Ve-",
+          "0:ni- 2:te, 3:fe-",
+          "0:de- 2:li,",
+          "0:lie- 1:ti‿ed 2:e- 3:sul-",
+          "0:tan- 2:ti; 3:ve-",
+          "0:ni- 2:te, 3:ve-",
+          "0:ni- 2:te 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Na- 2:to 3:ve-",
+          "0:dre- 2:te",
+          "0:Cri- 1:sto 2:Re- 3:den-",
+          "0:to- 2:re. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo,",
+          "",
+          "3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 2:del",
+          "0:ciel!"
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "title": "Strofa 2",
+      "lyrics": {
+        "soprano": [
+          "0:La-",
+          "0:scia- 2:ro- 3:no‿il",
+          "0:greg- 2:ge",
+          "0:gli‿u- 1:mi- 2:li 3:pa-",
+          "0:sto- 2:ri; 3:con",
+          "0:sem- 2:pli- 3:ce",
+          "0:fe- 2:de 3:ac-",
+          "0:cor- 3.5:se-",
+          "0:ro.",
+          "0:Lie- 2:ti‿e 3:fe-",
+          "0:stan- 2:ti‿an-",
+          "0:che 1:noi 2:a- 3:do-",
+          "0:ria- 2:mo. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 3.5:del",
+          "0:ciel!"
+        ],
+        "alto": [
+          "",
+          "",
+          "",
+          "0:gli‿u- 1:mi- 2:li 3:pa-",
+          "0:sto- 2:ri; 3:con",
+          "0:sem- 2:pli- 3:ce",
+          "0:fe- 2:de 3:ac-",
+          "0:cor- 2:se-",
+          "0:ro.",
+          "0:Lie- 2:ti‿e 3:fe-",
+          "0:stan- 2:ti‿an-",
+          "0:che 1:noi 2:a- 3:do-",
+          "0:ria- 2:mo.",
+          "",
+          "3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 3.5:del",
+          "0:ciel!"
+        ],
+        "tenor": [
+          "0:La-",
+          "0:scia- 2:ro- 3:no‿il",
+          "0:greg- 2:ge",
+          "",
+          "3:con",
+          "0:sem- 2:pli- 3:ce",
+          "0:fe- 2:de 3:ac-",
+          "0:cor- 2:se-",
+          "0:ro.",
+          "0:Lie- 2:ti‿e 3:fe-",
+          "0:stan- 2:ti‿an-",
+          "0:che 1:noi 2:a- 3:do-",
+          "0:ria- 2:mo. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 2:del",
+          "0:ciel!"
+        ],
+        "bass": [
+          "0:La-",
+          "0:scia- 2:ro- 3:no‿il",
+          "0:greg- 2:ge",
+          "0:gli‿u- 1:mi- 2:li 3:pa-",
+          "0:sto- 2:ri; 3:con",
+          "0:sem- 2:pli- 3:ce",
+          "0:fe- 2:de 3:ac-",
+          "0:cor- 2:se-",
+          "0:ro.",
+          "0:Lie- 2:ti‿e 3:fe-",
+          "0:stan- 2:ti‿an-",
+          "0:che 1:noi 2:a- 3:do-",
+          "0:ria- 2:mo. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo,",
+          "",
+          "3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 2:del",
+          "0:ciel!"
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "title": "Strofa 3",
+      "lyrics": {
+        "soprano": [
+          "0:Il",
+          "0:vi- 2:vo 3:splen-",
+          "0:do- 2:re",
+          "0:del- 1:l’e- 2:ter- 3:no",
+          "0:Pa- 2:dre 3:si",
+          "0:ve- 2:la 3:di",
+          "0:car- 2:ne 3:in",
+          "0:Be- 3.5:tle-",
+          "0:em.",
+          "0:Di- 2:o 3:Bam-",
+          "0:bi- 2:no",
+          "0:nel- 1:le 2:fa- 3:sce‿av-",
+          "0:vol- 2:to. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 3.5:del",
+          "0:ciel!"
+        ],
+        "alto": [
+          "",
+          "",
+          "",
+          "0:del- 1:l’e- 2:ter- 3:no",
+          "0:Pa- 2:dre 3:si",
+          "0:ve- 2:la 3:di",
+          "0:car- 2:ne 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Di- 2:o 3:Bam-",
+          "0:bi- 2:no",
+          "0:nel- 1:le 2:fa- 3:sce‿av-",
+          "0:vol- 2:to.",
+          "",
+          "3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 3.5:del",
+          "0:ciel!"
+        ],
+        "tenor": [
+          "0:Il",
+          "0:vi- 2:vo 3:splen-",
+          "0:do- 2:re",
+          "",
+          "3:si",
+          "0:ve- 2:la 3:di",
+          "0:car- 2:ne 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Di- 2:o 3:Bam-",
+          "0:bi- 2:no",
+          "0:nel- 1:le 2:fa- 3:sce‿av-",
+          "0:vol- 2:to. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 2:del",
+          "0:ciel!"
+        ],
+        "bass": [
+          "0:Il",
+          "0:vi- 2:vo 3:splen-",
+          "0:do- 2:re",
+          "0:del- 1:l’e- 2:ter- 3:no",
+          "0:Pa- 2:dre 3:si",
+          "0:ve- 2:la 3:di",
+          "0:car- 2:ne 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Di- 2:o 3:Bam-",
+          "0:bi- 2:no",
+          "0:nel- 1:le 2:fa- 3:sce‿av-",
+          "0:vol- 2:to. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo,",
+          "",
+          "3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 2:del",
+          "0:ciel!"
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "title": "Strofa 4",
+      "lyrics": {
+        "soprano": [
+          "0:Va-",
+          "0:gi- 2:sce 3:tre-",
+          "0:man- 2:te",
+          "0:so- 1:pra 2:po- 3:co",
+          "0:fie- 2:no 3:il",
+          "0:Re 2:del- 3:la",
+          "0:glo- 2:ria 3:in",
+          "0:Be- 3.5:tle-",
+          "0:em.",
+          "0:Lui 2:che 3:ci",
+          "0:a- 2:ma,",
+          "0:an- 1:che 2:noi 3:a-",
+          "0:mia- 2:mo. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 3.5:del",
+          "0:ciel!"
+        ],
+        "alto": [
+          "",
+          "",
+          "",
+          "0:so- 1:pra 2:po- 3:co",
+          "0:fie- 2:no 3:il",
+          "0:Re 2:del- 3:la",
+          "0:glo- 2:ria 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Lui 2:che 3:ci",
+          "0:a- 2:ma,",
+          "0:an- 1:che 2:noi 3:a-",
+          "0:mia- 2:mo.",
+          "",
+          "3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 3.5:del",
+          "0:ciel!"
+        ],
+        "tenor": [
+          "0:Va-",
+          "0:gi- 2:sce 3:tre-",
+          "0:man- 2:te",
+          "",
+          "3:il",
+          "0:Re 2:del- 3:la",
+          "0:glo- 2:ria 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Lui 2:che 3:ci",
+          "0:a- 2:ma,",
+          "0:an- 1:che 2:noi 3:a-",
+          "0:mia- 2:mo. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo, 3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 2:del",
+          "0:ciel!"
+        ],
+        "bass": [
+          "0:Va-",
+          "0:gi- 2:sce 3:tre-",
+          "0:man- 2:te",
+          "0:so- 1:pra 2:po- 3:co",
+          "0:fie- 2:no 3:il",
+          "0:Re 2:del- 3:la",
+          "0:glo- 2:ria 3:in",
+          "0:Be- 2:tle-",
+          "0:em.",
+          "0:Lui 2:che 3:ci",
+          "0:a- 2:ma,",
+          "0:an- 1:che 2:noi 3:a-",
+          "0:mia- 2:mo. 3:Ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo,",
+          "",
+          "3:ve-",
+          "0:ni- 1:te, 2:a- 3:do-",
+          "0:ria- 2:mo 3:il",
+          "0:Re 2:del",
+          "0:ciel!"
+        ]
+      }
+    }
+  ],
+  "systems": [
+    {
+      "image": "scores/venite-fedeli-1.png",
+      "page": "songs/Venite fedeli - 1.jpg",
+      "first_measure": 1,
+      "barlines": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "width": 705,
+      "height": 415
+    },
+    {
+      "image": "scores/venite-fedeli-2.png",
+      "page": "songs/Venite fedeli - 1.jpg",
+      "first_measure": 5,
+      "barlines": [
+        0.0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "width": 980,
+      "height": 400
+    },
+    {
+      "image": "scores/venite-fedeli-3.png",
+      "page": "songs/Venite fedeli - 2.jpg",
+      "first_measure": 10,
+      "barlines": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "width": 990,
+      "height": 470
+    },
+    {
+      "image": "scores/venite-fedeli-4.png",
+      "page": "songs/Venite fedeli - 2.jpg",
+      "first_measure": 14,
+      "barlines": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "width": 990,
+      "height": 420
+    },
+    {
+      "image": "scores/venite-fedeli-5.png",
+      "page": "songs/Venite fedeli - 3.jpg",
+      "first_measure": 18,
+      "barlines": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "width": 970,
+      "height": 430
+    }
+  ]
+}

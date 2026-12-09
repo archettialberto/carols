@@ -116,6 +116,7 @@ def validate(song):
 SONG_ORDER = ['we-wish-you-a-merry-christmas', 'hark-the-herald', 'god-rest-ye-merry', 'angels-carol',
               'ding-dong', 'away-in-a-manger-cradle-song', 'carol-of-the-bells', 'a-new-year-carol',
               'good-king-wenceslas', 'the-first-nowell', 'joy-to-the-world', 'dio-ci-benedira', 'i-saw-three-ships', 'jingle-bells',
+              'venite-fedeli', 'adeste-fideles', 'astro-del-ciel',
               'what-child-is-this', 'o-holy-night']
 
 
@@ -277,7 +278,7 @@ def verse_incipit(song, number, words=4):
 
 # Processing records stay in data/ and PROCESSING.md; published files (app API, editions)
 # omit credits and sources: these are internal rehearsal copies.
-PRIVATE_FIELDS = ('composer', 'arranger', 'sources', 'review_notes', 'review_notes_it', 'source_pdf')
+PRIVATE_FIELDS = ('composer', 'arranger', 'sources', 'review_notes', 'review_notes_it', 'source_pdf', 'descant')
 
 
 def public(song):

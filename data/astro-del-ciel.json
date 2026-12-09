@@ -1,0 +1,574 @@
+{
+  "id": "astro-del-ciel",
+  "title": "Astro del ciel",
+  "emoji": "⭐",
+  "meter": [
+    3,
+    4
+  ],
+  "key_fifths": -2,
+  "tempo": 88,
+  "source_pdf": "songs/Astro del ciel - 1.jpg",
+  "review_notes": [
+    "Transcribed from two blurred phone photos: staff lines were straightened and each notehead’s position measured against the local lines, then every bar was checked against the harmony. Not an authoritative edition: please check the doubtful readings below with the paper copy.",
+    "Five printed parts. Soprano II (the melody) is the app’s soprano; Soprano I (descant) is kept as `descant` and only appears in the MusicXML export, for a separate Cantai render (user choice, 2026-12-09).",
+    "The printed score has no words; both stanzas are handwritten under Soprano II, Alto, Tenor and Bass and are used as written (“voci annunziar”, “nel cuor”). Stanza 2 ends “vi-va‿il Bam-bi-no Ge-sù” on the seven notes of “pace infondi nel cuor”, as handwritten (“va il” on one note).",
+    "Soprano I has no words: it sings the melody’s words fitted to its notes (user choice), skipping “pace in-” in its rest bar 21; its bar-18 half note E♭5 is split into two quarters so “do-na al-le” has a note per syllable.",
+    "Soprano I bar 6 lies next to a glare on page 1; the three noteheads, rechecked enlarged, read C5 D5 E♭5.",
+    "Printed rhythm errors corrected: bar 6 Soprano II and Alto print a dotted half plus a quarter (read as half + quarter, like the other parts); bar 21 Tenor and Bass print a half and two quarters (read as dotted quarter, eighth, quarter, the rhythm of “Pa-ce in-” in the other parts); bar 23 Soprano I prints a dotted half D5 followed by a stray rest (read as a dotted half).",
+    "The bass enters in bar 2 on “del ciel” and sings “Mi-te A-gnel-lo Re-den-tor” a bar behind the tune (bars 4–8), as handwritten; “del”, “Mi-” and “den-” are each held over two notes.",
+    "The printed last bar 24 (rests in every part) is left out: data has 23 bars. Handwritten fingering-like numbers (2, 3) over the bass are rehearsal marks and are ignored.",
+    "No tempo is printed: quarter = 88 at the user’s request (2026-12-09)."
+  ],
+  "parts": {
+    "soprano": [
+      "F4:1.5 G4:0.5 F4:1",
+      "D4:3",
+      "F4:1.5 G4:0.5 F4:1",
+      "D4:3",
+      "C5:2 C5:1",
+      "A4:2 A4:1",
+      "Bb4:2 Bb4:1",
+      "F4:3",
+      "G4:2 G4:1",
+      "Bb4:1.5 A4:0.5 G4:1",
+      "F4:1.5 G4:0.5 F4:1",
+      "D4:3",
+      "G4:2 G4:1",
+      "Bb4:1.5 A4:0.5 G4:1",
+      "F4:1.5 G4:0.5 F4:1",
+      "D4:3",
+      "C5:2 C5:1",
+      "Eb5:1.5 C5:0.5 A4:1",
+      "Bb4:3",
+      "D5:3",
+      "Bb4:1.5 F4:0.5 D4:1",
+      "F4:1.5 Eb4:0.5 C4:1",
+      "Bb3:3"
+    ],
+    "alto": [
+      "D4:1.5 Eb4:0.5 D4:1",
+      "Bb3:3",
+      "D4:1.5 Eb4:0.5 D4:1",
+      "Bb3:3",
+      "G4:2 F4:1",
+      "Eb4:2 Eb4:1",
+      "F4:2 Eb4:1",
+      "D4:3",
+      "Eb4:2 Eb4:1",
+      "G4:1.5 F4:0.5 Eb4:1",
+      "D4:1.5 Eb4:0.5 D4:1",
+      "Bb3:3",
+      "Eb4:2 Eb4:1",
+      "G4:1.5 F4:0.5 Eb4:1",
+      "D4:1.5 Eb4:0.5 D4:1",
+      "Bb3:3",
+      "Eb4:2 Eb4:1",
+      "C4:1.5 F4:0.5 Eb4:1",
+      "D4:3",
+      "C4:2 Bb3:1",
+      "D4:1.5 D4:0.5 Bb3:1",
+      "C4:1.5 C4:0.5 A3:1",
+      "F3:3"
+    ],
+    "tenor": [
+      "Bb3:1.5 Bb3:0.5 Bb3:1",
+      "F3:3",
+      "Bb3:1.5 Bb3:0.5 Bb3:1",
+      "F3:3",
+      "Eb4:2 Eb4:1",
+      "Eb4:1 D4:1 C4:1",
+      "D4:2 C4:1",
+      "C4:2 Bb3:1",
+      "Eb3:2 Eb3:1",
+      "Eb3:1.5 Eb3:0.5 Bb3:1",
+      "Bb3:1.5 Bb3:0.5 Bb3:1",
+      "F3:3",
+      "Eb3:2 Eb3:1",
+      "Eb3:1.5 Eb3:0.5 Bb3:1",
+      "Bb3:1.5 Bb3:0.5 Bb3:1",
+      "F3:3",
+      "G3:2 G3:1",
+      "Bb3:1.5 A3:0.5 F3:1",
+      "F3:3~",
+      "F3:2 F3:1",
+      "F3:1.5 F3:0.5 F3:1",
+      "A3:1.5 A3:0.5 A3:1",
+      "D3:3"
+    ],
+    "bass": [
+      "R:3",
+      "R:1 Bb2:1 Bb2:1",
+      "Bb2:3",
+      "Bb2:1 Bb2:1 Bb2:1",
+      "C3:2 C3:1",
+      "F3:3",
+      "F3:2 F3:1",
+      "Bb2:3",
+      "Eb3:2 Eb3:1",
+      "Eb3:1.5 Eb3:0.5 Eb3:1",
+      "Bb2:1.5 Bb2:0.5 Bb2:1",
+      "Bb2:3",
+      "Bb2:2 Eb3:1",
+      "Eb3:1.5 Eb3:0.5 Eb3:1",
+      "Bb2:1.5 Bb2:0.5 Bb2:1",
+      "Bb2:3",
+      "Eb3:2 D3:1",
+      "C3:1.5 C3:0.5 C3:1",
+      "D3:2 C3:1",
+      "Bb2:3",
+      "F3:1.5 F3:0.5 F3:1",
+      "F2:1.5 F2:0.5 F2:1",
+      "Bb2:3"
+    ]
+  },
+  "playback": [
+    {
+      "measure": 1
+    },
+    {
+      "measure": 2
+    },
+    {
+      "measure": 3
+    },
+    {
+      "measure": 4
+    },
+    {
+      "measure": 5
+    },
+    {
+      "measure": 6
+    },
+    {
+      "measure": 7
+    },
+    {
+      "measure": 8
+    },
+    {
+      "measure": 9
+    },
+    {
+      "measure": 10
+    },
+    {
+      "measure": 11
+    },
+    {
+      "measure": 12
+    },
+    {
+      "measure": 13
+    },
+    {
+      "measure": 14
+    },
+    {
+      "measure": 15
+    },
+    {
+      "measure": 16
+    },
+    {
+      "measure": 17
+    },
+    {
+      "measure": 18
+    },
+    {
+      "measure": 19
+    },
+    {
+      "measure": 20
+    },
+    {
+      "measure": 21
+    },
+    {
+      "measure": 22
+    },
+    {
+      "measure": 23
+    }
+  ],
+  "systems": [
+    {
+      "image": "scores/astro-del-ciel-1.png",
+      "page": "songs/Astro del ciel - 1.jpg",
+      "first_measure": 1,
+      "barlines": [
+        0.0,
+        0.16667,
+        0.33333,
+        0.5,
+        0.66667,
+        0.83333,
+        1.0
+      ],
+      "width": 910,
+      "height": 635
+    },
+    {
+      "image": "scores/astro-del-ciel-2.png",
+      "page": "songs/Astro del ciel - 1.jpg",
+      "first_measure": 7,
+      "barlines": [
+        0.0,
+        0.16667,
+        0.33333,
+        0.5,
+        0.66667,
+        0.83333,
+        1.0
+      ],
+      "width": 910,
+      "height": 680
+    },
+    {
+      "image": "scores/astro-del-ciel-3.png",
+      "page": "songs/Astro del ciel - 2.jpg",
+      "first_measure": 13,
+      "barlines": [
+        0.0,
+        0.16667,
+        0.33333,
+        0.5,
+        0.66667,
+        0.83333,
+        1.0
+      ],
+      "width": 930,
+      "height": 620
+    },
+    {
+      "image": "scores/astro-del-ciel-4.png",
+      "page": "songs/Astro del ciel - 2.jpg",
+      "first_measure": 19,
+      "barlines": [
+        0.0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "width": 945,
+      "height": 685
+    }
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "title": "Strofa 1",
+      "lyrics": {
+        "soprano": [
+          "0:A- 1.5:stro 2:del",
+          "0:ciel,",
+          "0:Par- 1.5:gol 2:di-",
+          "0:vin,",
+          "0:mi- 2:te‿A-",
+          "0:gnel- 2:lo",
+          "0:Re- 2:den-",
+          "0:tor!",
+          "0:Tu 2:che‿i",
+          "0:Va- 1.5:ti 2:da",
+          "0:lun- 1.5:gi 2:so-",
+          "0:gnar,",
+          "0:tu 2:che‿an-",
+          "0:ge- 1.5:li- 2:che",
+          "0:vo- 1.5:ci‿an- 2:nun-",
+          "0:ziar,",
+          "0:lu- 2:ce",
+          "0:do- 1.5:na‿al- 2:le",
+          "0:men-",
+          "0:ti,",
+          "0:pa- 1.5:ce 2:in-",
+          "0:fon- 1.5:di 2:nel",
+          "0:cuor!"
+        ],
+        "alto": [
+          "0:A- 1.5:stro 2:del",
+          "0:ciel,",
+          "0:Par- 1.5:gol 2:di-",
+          "0:vin,",
+          "0:mi- 2:te‿A-",
+          "0:gnel- 2:lo",
+          "0:Re- 2:den-",
+          "0:tor!",
+          "0:Tu 2:che‿i",
+          "0:Va- 1.5:ti 2:da",
+          "0:lun- 1.5:gi 2:so-",
+          "0:gnar,",
+          "0:tu 2:che‿an-",
+          "0:ge- 1.5:li- 2:che",
+          "0:vo- 1.5:ci‿an- 2:nun-",
+          "0:ziar,",
+          "0:lu- 2:ce",
+          "0:do- 1.5:na‿al- 2:le",
+          "0:men-",
+          "2:ti,",
+          "0:pa- 1.5:ce 2:in-",
+          "0:fon- 1.5:di 2:nel",
+          "0:cuor!"
+        ],
+        "tenor": [
+          "0:A- 1.5:stro 2:del",
+          "0:ciel,",
+          "0:Par- 1.5:gol 2:di-",
+          "0:vin,",
+          "0:mi- 2:te‿A-",
+          "0:gnel- 2:lo",
+          "0:Re- 2:den-",
+          "0:tor!",
+          "0:Tu 2:che‿i",
+          "0:Va- 1.5:ti 2:da",
+          "0:lun- 1.5:gi 2:so-",
+          "0:gnar,",
+          "0:tu 2:che‿an-",
+          "0:ge- 1.5:li- 2:che",
+          "0:vo- 1.5:ci‿an- 2:nun-",
+          "0:ziar,",
+          "0:lu- 2:ce",
+          "0:do- 1.5:na‿al- 2:le",
+          "0:men-",
+          "2:ti,",
+          "0:pa- 1.5:ce 2:in-",
+          "0:fon- 1.5:di 2:nel",
+          "0:cuor!"
+        ],
+        "bass": [
+          "",
+          "1:del",
+          "0:ciel,",
+          "0:mi- 2:te‿A-",
+          "0:gnel- 2:lo",
+          "0:Re-",
+          "0:den-",
+          "0:tor!",
+          "0:Tu 2:che‿i",
+          "0:Va- 1.5:ti 2:da",
+          "0:lun- 1.5:gi 2:so-",
+          "0:gnar,",
+          "0:tu 2:che‿an-",
+          "0:ge- 1.5:li- 2:che",
+          "0:vo- 1.5:ci‿an- 2:nun-",
+          "0:ziar,",
+          "0:lu- 2:ce",
+          "0:do- 1.5:na‿al- 2:le",
+          "0:men-",
+          "0:ti,",
+          "0:pa- 1.5:ce 2:in-",
+          "0:fon- 1.5:di 2:nel",
+          "0:cuor!"
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "title": "Strofa 2",
+      "lyrics": {
+        "soprano": [
+          "0:San- 1.5:to 2:Na-",
+          "0:tal,",
+          "0:fe- 1.5:sta 2:d’a-",
+          "0:mor,",
+          "0:di 2:pu-",
+          "0:rez- 2:za‿e",
+          "0:di 2:bon-",
+          "0:tà.",
+          "0:All’- 2:an-",
+          "0:nun- 1.5:cio 2:che‿è",
+          "0:na- 1.5:to‿il 2:Si-",
+          "0:gnor",
+          "0:so- 2:no‿ac-",
+          "0:cor- 1.5:si‿al- 2:la",
+          "0:grot- 1.5:ta‿i 2:pa-",
+          "0:stor.",
+          "0:Al- 2:le-",
+          "0:lu- 1.5:ja‿al- 2:le-",
+          "0:lu-",
+          "0:ja,",
+          "0:vi- 1.5:va‿il 2:Bam-",
+          "0:bi- 1.5:no 2:Ge-",
+          "0:sù!"
+        ],
+        "alto": [
+          "0:San- 1.5:to 2:Na-",
+          "0:tal,",
+          "0:fe- 1.5:sta 2:d’a-",
+          "0:mor,",
+          "0:di 2:pu-",
+          "0:rez- 2:za‿e",
+          "0:di 2:bon-",
+          "0:tà.",
+          "0:All’- 2:an-",
+          "0:nun- 1.5:cio 2:che‿è",
+          "0:na- 1.5:to‿il 2:Si-",
+          "0:gnor",
+          "0:so- 2:no‿ac-",
+          "0:cor- 1.5:si‿al- 2:la",
+          "0:grot- 1.5:ta‿i 2:pa-",
+          "0:stor.",
+          "0:Al- 2:le-",
+          "0:lu- 1.5:ja‿al- 2:le-",
+          "0:lu-",
+          "2:ja,",
+          "0:vi- 1.5:va‿il 2:Bam-",
+          "0:bi- 1.5:no 2:Ge-",
+          "0:sù!"
+        ],
+        "tenor": [
+          "0:San- 1.5:to 2:Na-",
+          "0:tal,",
+          "0:fe- 1.5:sta 2:d’a-",
+          "0:mor,",
+          "0:di 2:pu-",
+          "0:rez- 2:za‿e",
+          "0:di 2:bon-",
+          "0:tà.",
+          "0:All’- 2:an-",
+          "0:nun- 1.5:cio 2:che‿è",
+          "0:na- 1.5:to‿il 2:Si-",
+          "0:gnor",
+          "0:so- 2:no‿ac-",
+          "0:cor- 1.5:si‿al- 2:la",
+          "0:grot- 1.5:ta‿i 2:pa-",
+          "0:stor.",
+          "0:Al- 2:le-",
+          "0:lu- 1.5:ja‿al- 2:le-",
+          "0:lu-",
+          "2:ja,",
+          "0:vi- 1.5:va‿il 2:Bam-",
+          "0:bi- 1.5:no 2:Ge-",
+          "0:sù!"
+        ],
+        "bass": [
+          "",
+          "1:Na-",
+          "0:tal,",
+          "0:di 2:pu-",
+          "0:rez- 2:za‿e",
+          "0:di",
+          "0:bon-",
+          "0:tà.",
+          "0:All’- 2:an-",
+          "0:nun- 1.5:cio 2:che‿è",
+          "0:na- 1.5:to‿il 2:Si-",
+          "0:gnor",
+          "0:so- 2:no‿ac-",
+          "0:cor- 1.5:si‿al- 2:la",
+          "0:grot- 1.5:ta‿i 2:pa-",
+          "0:stor.",
+          "0:Al- 2:le-",
+          "0:lu- 1.5:ja‿al- 2:le-",
+          "0:lu-",
+          "0:ja,",
+          "0:vi- 1.5:va‿il 2:Bam-",
+          "0:bi- 1.5:no 2:Ge-",
+          "0:sù!"
+        ]
+      }
+    }
+  ],
+  "staff_bands": {
+    "soprano": [
+      0.2,
+      0.4
+    ],
+    "alto": [
+      0.4,
+      0.6
+    ],
+    "tenor": [
+      0.6,
+      0.8
+    ],
+    "bass": [
+      0.8,
+      1
+    ]
+  },
+  "descant": {
+    "name": "Soprano I",
+    "parts": [
+      "R:3",
+      "F5:1.5 G5:0.5 F5:1",
+      "D5:3",
+      "F5:1.5 G5:0.5 F5:1",
+      "D5:3",
+      "C5:1 D5:1 Eb5:1",
+      "D5:3",
+      "F5:1 Eb5:1 D5:1",
+      "Bb4:2 Eb5:1",
+      "G5:1.5 F5:0.5 Eb5:1",
+      "D5:3",
+      "F5:1 Eb5:1 D5:1",
+      "Bb4:2 Eb5:1",
+      "G5:1.5 F5:0.5 Eb5:1",
+      "D5:3",
+      "F4:1 Bb4:1 D5:1",
+      "C5:2 C5:1",
+      "Eb5:1 Eb5:1 C5:1",
+      "D5:3",
+      "F5:3",
+      "R:3",
+      "F5:1.5 G5:0.5 Eb5:1",
+      "D5:3"
+    ],
+    "lyrics": {
+      "1": [
+        "",
+        "0:A- 1.5:stro 2:del",
+        "0:ciel,",
+        "0:Par- 1.5:gol 2:di-",
+        "0:vin,",
+        "0:mi- 1:te‿A- 2:gnel-",
+        "0:lo",
+        "0:Re- 1:den- 2:tor!",
+        "0:Tu 2:che‿i",
+        "0:Va- 1.5:ti 2:da",
+        "0:lun-",
+        "0:gi 1:so- 2:gnar,",
+        "0:tu 2:che‿an-",
+        "0:ge- 1.5:li- 2:che",
+        "0:vo-",
+        "0:ci‿an- 1:nun- 2:ziar,",
+        "0:lu- 2:ce",
+        "0:do- 1:na‿al- 2:le",
+        "0:men-",
+        "0:ti,",
+        "",
+        "0:fon- 1.5:di 2:nel",
+        "0:cuor!"
+      ],
+      "2": [
+        "",
+        "0:San- 1.5:to 2:Na-",
+        "0:tal,",
+        "0:fe- 1.5:sta 2:d’a-",
+        "0:mor,",
+        "0:di 1:pu- 2:rez-",
+        "0:za‿e",
+        "0:di 1:bon- 2:tà.",
+        "0:All’- 2:an-",
+        "0:nun- 1.5:cio 2:che‿è",
+        "0:na-",
+        "0:to‿il 1:Si- 2:gnor",
+        "0:so- 2:no‿ac-",
+        "0:cor- 1.5:si‿al- 2:la",
+        "0:grot-",
+        "0:ta‿i 1:pa- 2:stor.",
+        "0:Al- 2:le-",
+        "0:lu- 1:ja‿al- 2:le-",
+        "0:lu-",
+        "0:ja,",
+        "",
+        "0:bi- 1.5:no 2:Ge-",
+        "0:sù!"
+      ]
+    }
+  },
+  "compact": {}
+}

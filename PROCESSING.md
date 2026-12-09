@@ -672,3 +672,34 @@ within each beat group. The notation suite re-verified every engraved note and s
   quarter-rest breath, the final chord one whole bar, and “benedirà!” before “I-nizia” takes the
   pickup into its own bar (printed bars 27, 51, 55, 61, 62, 80, 94–96 left out; 76 data bars).
   First Cantai recording (English voice singing the respelled Italian), replacing the piano parts.
+
+## Astro del ciel and Venite fedeli (2026-12-09)
+
+Both transcribed from the user's blurred phone photos (gitignored `songs/Astro del ciel - 1..2.jpg`,
+`songs/Venite fedeli - 1..3.jpg`): the staff lines were straightened and each notehead's position
+measured against the local lines, then every bar was checked against the harmony. Generators:
+`sources/scripts/make_astro.py`, `make_venite.py`; doubtful readings are in each song's `review_notes`.
+
+- Astro del ciel: typeset SSATB “Stille Nacht – Versione 2004”, B♭ major, 3/4, no printed words;
+  both stanzas are handwritten under the staves. Soprano II (the melody) is the app's soprano
+  (user choice); Soprano I, a descant, is kept as `descant` (private, like the review notes) and
+  appears only as a fifth MusicXML part, “Soprano I”, for its own Cantai render; it sings the melody's
+  words fitted to its notes (user choice). Printed rhythm slips in bars 6, 21 and 23 corrected; the
+  empty last bar 24 left out. Stanza 2 ends “vi-va‿il Bam-bi-no Ge-sù” as handwritten.
+- Venite fedeli: Edizioni Carrara n. 3794, Italian words by F. Filisetti, G major, 4/4, Moderato
+  ♩ = 76. The user sings it in Italian and in Latin: the printed Latin text is a second song,
+  Adeste fideles (`adeste-fideles`, same notes, from the same generator); “Do-mi-num” follows the
+  printed underlay, stanza 4 (fewer syllables, no underlay) is our fit. The organ ad libitum is not transcribed (a cappella). Data measure 1 is the pickup. The
+  parts enter in turn as printed and sing the syllables falling on their notes. The printed repeat
+  signs (bar 9 to the end) are not unfolded: each of the four stanzas sings the hymn once.
+- Tempo ♩ = 88 for all three (user request, 2026-12-09).
+- Cantai: the Italian two are A_CAPPELLA, SUNG_AS 'italian' and AS_LATIN like Dio ci benedirà
+  (Adeste fideles: A_CAPPELLA, its plain file for Cantai's Latin voice, and
+  `-latin.musicxml` with every word respelled for the English voice, `LATIN_SONGS`), with the new
+  syllables added to the ITALIAN table. The a cappella breath before a phrase no longer silences a
+  one-beat pickup bar (Venite lost its pickups; Dio ci benedirà's file is unchanged).
+- Recordings (2026-12-09): Cantai renders at ♩ = 88 of the three `scratch/` files (Italian respelled
+  for the English voice; Adeste fideles in Latin respelled the same way), converted with
+  `tools/recordings.py convert`. Astro del ciel's Soprano I (descant) is mixed into the soprano part
+  4 dB below Soprano II (`convert --add`, user request), so the app keeps four voices and the
+  sopranos hear both lines. Titles are spoken by the Italian Piper voice.
