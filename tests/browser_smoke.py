@@ -20,9 +20,9 @@ with sync_playwright() as p:
         page.on('pageerror',lambda error:errors.append(str(error)))
         page.goto(base)
         page.wait_for_function('songs.length > 0 && !!performanceData')
-        # No home: the app opens on the playlists; the tabs are Playlist, Spartiti, PDF.
+        # No home: the app opens on the playlists; the tabs are Playlist, Spartiti, Direttore, PDF.
         assert page.evaluate('document.body.dataset.view')=='albums'
-        assert page.locator('.tabs a').all_inner_texts()==['Playlist','Spartiti','PDF']
+        assert page.locator('.tabs a').all_inner_texts()==['Playlist','Spartiti','Direttore','PDF']
         assert page.locator('.tabs a[aria-current=page]').inner_text()=='Playlist'
         assert page.locator('.player-dock').is_hidden()
         assert page.title()=='Christmas Carol Choir' and page.locator('html').get_attribute('lang')=='it'
@@ -39,6 +39,27 @@ with sync_playwright() as p:
         assert page.locator('html').get_attribute('data-theme')=='dark' and page.locator('#theme use').get_attribute('href')=='icons.svg#moon'
         page.locator('#theme').click(); page.emulate_media(color_scheme='light')
         page.wait_for_function('document.documentElement.dataset.theme === "light"')
+        # Direttore: each part's first note on a large piano key, transposition, previous/next song
+        # (replacing the page: back returns to the list), the form; one screen on phones.
+        page.locator('.tabs a', has_text='Direttore').click(); page.wait_for_function('document.body.dataset.view === "directorList"')
+        page.locator('#director-list .song-row', has_text='The First Nowell').click(); page.wait_for_function('document.body.dataset.view === "director"')
+        assert page.locator('.pk-note').all_inner_texts()==['Fa♯','Do♯','La','La'] and page.locator('.pk-part').all_inner_texts()==['Soprani','Contralti','Tenori','Bassi']
+        assert page.locator('#director-plan li').first.inner_text().split()[:3]==['1','The','first']
+        # The refrain (R.) is written out every time, never an empty mark.
+        assert all(li.inner_text().split()[1:] for li in page.locator('#director-plan li').all())
+        assert page.locator('#director-plan li', has_text='R.').count()==3
+        page.locator('#director-up').click(); assert page.locator('.pk-note').all_inner_texts()[0]=='Sol'
+        page.locator('.pitch-key').first.click(); assert page.locator('.pitch-key[data-sounding=note]').count()==1
+        # Held half a second, a key plays the part's opening bars until it is let go.
+        alto=page.locator('.pitch-key').nth(1); alto.dispatch_event('pointerdown'); page.wait_for_timeout(650)
+        assert alto.get_attribute('data-sounding')=='phrase' and page.evaluate("Director.song.performance.events.alto.length")>3
+        alto.dispatch_event('pointerup'); alto.dispatch_event('click'); assert alto.get_attribute('data-sounding') is None
+        assert page.evaluate('document.documentElement.scrollWidth')<=width
+        if width<600: assert page.evaluate('document.documentElement.scrollHeight')<=height and page.locator('.tabs').is_hidden()
+        nxt=page.locator('#director-next .dir-song').inner_text()
+        page.locator('#director-next').click(); page.wait_for_function(f'document.querySelector("#director-title").textContent === {nxt!r}')
+        assert page.locator('#director-transpose').inner_text()=='Tono originale'
+        page.go_back(); page.wait_for_function('document.body.dataset.view === "directorList"')
         # Spartiti: one list in the choir's running order, the same rows as the playlists (number, tile, title, length).
         page.locator('.tabs a', has_text='Spartiti').click()
         page.wait_for_function('document.body.dataset.view === "library"')

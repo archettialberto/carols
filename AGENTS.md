@@ -67,10 +67,20 @@ Run locally: `python app.py`, then open http://localhost:8000. Validate with `py
   ink, vermilion rubrics (numbers, the current note and syllable, the main action), double gilt rules
   on covers; the dark theme is the same in reverse. IM Fell English (vendored, OFL) for titles,
   EB Garamond (vendored, OFL, `web/fonts/`) for sung words and small italics, system UI for controls.
-- Three tabs, Playlist · Spartiti · PDF (a bottom bar on phones, hidden in the score), no home page:
-  the app opens on Playlist. Every view is a URL hash (`#/playlist[/<album>]`, `#/brani`,
-  `#/spartito/<id>`, `#/pdf`), so the phone's back gesture and links work. Leaving the score pauses
+- Four tabs, Playlist · Spartiti · Direttore · PDF (a bottom bar on phones, hidden in the score and
+  a Direttore song), no home page: the app opens on Playlist. Every view is a URL hash
+  (`#/playlist[/<album>]`, `#/brani`, `#/spartito/<id>`, `#/direttore[/<id>]`, `#/pdf`), so the
+  phone's back gesture and links work. Leaving the score pauses
   its audio; opening the current song again keeps its position. Every list (Spartiti, PDF, playlists) follows the choir's running order, `SONG_ORDER` in `music.py` (set 2026-11-23); songs not named there follow alphabetically.
+- Direttore (`web/director.js`, added 2026-12-09), for whoever leads the choir: the song rows, then
+  per song one phone screen, clear and minimal: the form at a glance (each stanza's number and first
+  words in the order sung, repeats and `verse_order` included, all in one face, no italics; the refrain
+  as “R.” with its words every time, no empty mark), four large keys in the voices' playlist inks with the full names (Soprani, Contralti,
+  Tenori, Bassi) and each part's first note in Italian solfège (spelled for the transposed key; “entra
+  a b. n” for a later entry) that sound it on the app's piano for 1.7 s (held half a second: the part from its first note at
+  the song's tempo, up to the last bar line within ten seconds, until the key is let go), a ± semitone transposition
+  (printed key on every song), and the previous/next song by title (replacing the page, so back
+  returns to the list). A key pauses the playlist; the mini player is hidden there.
 - Show the minimum and never repeat information on one screen: no page title that repeats the tab,
   no captions under covers, no decorative eyebrows or taglines, no "Strofa" section beside a stanza
   number, no lyric heading or tap hints.
@@ -218,7 +228,7 @@ Run locally: `python app.py`, then open http://localhost:8000. Validate with `py
   note of a long melisma, across rests: Ding Dong's Gloria is “Glo-o-…-o-aw-ria”, “aw” on beat 1½ and “ria” on beat 2 of bar 14 in all voices (straight from the “o” run, Cantai started “ria” early) (a “ri” on its own sixteenth, the earlier `LATE` split, still came early in Cantai's bass and also shifted “mer-ri-ly”); `A_CAPPELLA` songs, now Dio ci benedirà (Italian, rendered
   on request), drop the bars where no voice sings and hold a note at most one bar, the final one two); the user renders each part in MuseScore Studio + Cantai and exports WAVs that
   start at measure 1 beat 1. `SUNG_AS` songs also get `scratch/<song-id>-latin.musicxml` (Angels' Carol,
-  Ding Dong, Adeste fideles: every word, `LATIN_SONGS`) or `-italian.musicxml` (Dio ci benedirà, Astro del ciel, Venite fedeli) for an English-only voice: Latin (Italianate
+  Ding Dong, Adeste fideles: every word, `LATIN_SONGS`) or `-italian.musicxml` (Dio ci benedirà, Astro del ciel, Venite fedeli: the standard liturgical Italian words, not the edition's) for an English-only voice: Latin (Italianate
   church pronunciation) or Italian respelled per syllable for English letter-to-sound rules,
   e.g. “ex-cel-sis” → “Eck-shell-cease”, “be-ne-di-rà” → “beh-neh-dee-rah”. `scratch/` holds only these import files.
 - `python tools/recordings.py convert <wav> <song-id> <voice> --source "…"` writes

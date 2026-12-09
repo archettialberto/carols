@@ -26,6 +26,7 @@
   <script src="booklet.js" defer></script>
   <script src="playlist.js" defer></script>
   <script src="player.js" defer></script>
+  <script src="director.js" defer></script>
   <script src="snow.js" defer></script>
 </head>
 <body>
@@ -35,6 +36,7 @@
   <nav class="tabs" aria-label="Sezioni" data-label="sections">
     <a href="#/playlist" data-nav="albums"><svg class="ic" aria-hidden="true"><use href="icons.svg#headphones"/></svg><span data-i18n="recordings">Playlist</span></a>
     <a href="#/brani" data-nav="library"><svg class="ic" aria-hidden="true"><use href="icons.svg#score"/></svg><span data-i18n="scores">Spartiti</span></a>
+    <a href="#/direttore" data-nav="director"><svg class="ic" aria-hidden="true"><use href="icons.svg#baton"/></svg><span data-i18n="director">Direttore</span></a>
     <a href="#/pdf" data-nav="booklet"><svg class="ic" aria-hidden="true"><use href="icons.svg#doc"/></svg><span>PDF</span></a>
   </nav>
   <button id="theme" class="icon-btn" type="button"><svg class="ic" aria-hidden="true"><use href="icons.svg#theme"/></svg></button>
@@ -107,6 +109,35 @@
       <div id="score" class="stage-sheet"><div class="notation"></div><div class="cursor" aria-hidden="true"></div></div>
     </div>
     <div id="lyric-rows" class="lyrics"></div>
+  </section>
+
+  <section id="director-list-panel" class="page" data-view="directorList" aria-labelledby="director-list-title" hidden>
+    <h1 id="director-list-title" class="sr-only" data-i18n="director">Direttore</h1>
+    <ol id="director-list" class="index"></ol>
+  </section>
+
+  <!-- Direttore: the parts' first notes, the key, the form at a glance, the next song. -->
+  <section id="director-panel" class="director" data-view="director" aria-labelledby="director-title" hidden>
+    <header class="score-head">
+      <a class="icon-btn back" href="#/direttore" data-label="backToLibrary" aria-label="Torna ai brani"><svg class="ic" aria-hidden="true"><use href="icons.svg#back"/></svg></a>
+      <div class="score-titles">
+        <p id="director-place" class="kicker"></p>
+        <h1 id="director-title"></h1>
+      </div>
+    </header>
+    <ol id="director-plan" class="plan" data-label="structure" aria-label="Struttura"></ol>
+    <div class="director-tools">
+      <div id="director-keys" class="pitch-keys" role="group" data-label="startingNotes" aria-label="Note di partenza"></div>
+      <div class="stepper director-key" role="group" data-label="transpose" aria-label="Trasposizione">
+        <button id="director-down" type="button" data-label="transposeDown" aria-label="Abbassa di un semitono"><svg class="ic" aria-hidden="true"><use href="icons.svg#minus"/></svg></button>
+        <output id="director-transpose" aria-live="polite"></output>
+        <button id="director-up" type="button" data-label="transposeUp" aria-label="Alza di un semitono"><svg class="ic" aria-hidden="true"><use href="icons.svg#plus"/></svg></button>
+      </div>
+      <div class="director-songs">
+        <button id="director-previous" class="dir-step" type="button"><svg class="ic" aria-hidden="true"><use href="icons.svg#chev-left"/></svg><span class="dir-song"></span></button>
+        <button id="director-next" class="dir-step" type="button"><span class="dir-song"></span><svg class="ic" aria-hidden="true"><use href="icons.svg#chev-right"/></svg></button>
+      </div>
+    </div>
   </section>
 
   <section id="booklet-panel" class="page booklet" data-view="booklet" aria-labelledby="booklet-title" hidden>

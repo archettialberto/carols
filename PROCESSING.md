@@ -703,3 +703,19 @@ measured against the local lines, then every bar was checked against the harmony
   `tools/recordings.py convert`. Astro del ciel's Soprano I (descant) is mixed into the soprano part
   4 dB below Soprano II (`convert --add`, user request), so the app keeps four voices and the
   sopranos hear both lines. Titles are spoken by the Italian Piper voice.
+- Standard Italian words for Venite fedeli (user request, 2026-12-09): the edition's Filisetti text
+  is replaced by the common liturgical one (“Venite fedeli, l'angelo ci invita… / La luce del mondo…
+  / La notte risplende…”, each ending “Nasce per noi Cristo Salvatore”, refrain “…il Signore
+  Gesù!”), as printed in the Clarisse di Rimini songbook, n. 281
+  (chiesa.rimini.it/clarisse/wp-content/canti-Clarisse-Rimini.pdf). Three stanzas: a fourth found in
+  some booklets could not be confirmed from a printed source. Fit (user choices): the refrain ends
+  “a-do-ria-mo | il‿Si-gno-re Ge-sù”, “mo” alone on the G, “il‿Si” on the C, “gno” on the half
+  note B, “re” on the tied A, “Ge-” on the eighth G; for that extra syllable the tenor and bass half
+  notes of printed bar 19 are split into dotted quarter and eighth (this song only). The sopranos
+  sing “Be-tlem-me”'s “tlem” on beat 3 with the other parts. Adeste fideles is unchanged. Cantai:
+  every Italian “c” before e/i is respelled “tch” (“ce” → “tcheh”, “ci” → “tchee”…), since “ch”
+  was sung as a k (“luce” as “luke”), as “ciel” → “tchell” before; this also changes the
+  Dio ci benedirà and Astro del ciel import files, not their recordings.
+  “adoriamo” is respelled “ah-dohr-yah-moh”: “ryah” on the half note was sung “ree-ah”. The Cantai recordings were rendered again from
+  `scratch/venite-fedeli-italian.musicxml` with these words (same day, ♩ = 88; the old-text WAVs
+  are kept locally in `songs/recordings/cantai/venite-fedeli/old-text/`).

@@ -836,51 +836,51 @@
       {
         "voice": "soprano",
         "file": "recordings/venite-fedeli/soprano.m4a",
-        "seconds": 224.0,
+        "seconds": 168.7,
         "tempo": 88,
         "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/venite-fedeli-italian.musicxml (tools/cantai_scores.py)",
         "play": "recordings/venite-fedeli/play-soprano.m4a",
-        "play_seconds": 229.8,
+        "play_seconds": 174.5,
         "lead": "recordings/venite-fedeli/play-lead-soprano.m4a",
-        "lead_seconds": 230.8
+        "lead_seconds": 175.5
       },
       {
         "voice": "alto",
         "file": "recordings/venite-fedeli/alto.m4a",
-        "seconds": 224.0,
+        "seconds": 168.7,
         "tempo": 88,
         "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/venite-fedeli-italian.musicxml (tools/cantai_scores.py)",
         "play": "recordings/venite-fedeli/play-alto.m4a",
-        "play_seconds": 223.7,
+        "play_seconds": 168.5,
         "lead": "recordings/venite-fedeli/play-lead-alto.m4a",
-        "lead_seconds": 230.8
+        "lead_seconds": 175.6
       },
       {
         "voice": "tenor",
         "file": "recordings/venite-fedeli/tenor.m4a",
-        "seconds": 224.0,
+        "seconds": 168.7,
         "tempo": 88,
         "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/venite-fedeli-italian.musicxml (tools/cantai_scores.py)",
         "play": "recordings/venite-fedeli/play-tenor.m4a",
-        "play_seconds": 230.7,
+        "play_seconds": 175.4,
         "lead": "recordings/venite-fedeli/play-lead-tenor.m4a",
-        "lead_seconds": 231.7
+        "lead_seconds": 176.4
       },
       {
         "voice": "bass",
         "file": "recordings/venite-fedeli/bass.m4a",
-        "seconds": 224.0,
+        "seconds": 168.7,
         "tempo": 88,
         "source": "synthesized: MuseScore Studio 4.7 + Cantai from scratch/venite-fedeli-italian.musicxml (tools/cantai_scores.py)",
         "play": "recordings/venite-fedeli/play-bass.m4a",
-        "play_seconds": 230.7,
+        "play_seconds": 175.4,
         "lead": "recordings/venite-fedeli/play-lead-bass.m4a",
-        "lead_seconds": 231.7
+        "lead_seconds": 176.4
       },
       {
         "voice": "choir",
         "file": "recordings/venite-fedeli/choir.m4a",
-        "seconds": 224.0,
+        "seconds": 168.7,
         "built": true
       }
     ],

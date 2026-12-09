@@ -108,8 +108,8 @@ for _words in LATIN_SONGS.values():  # one respelling per syllable, whatever the
 # where one fits ("chair", "pair"); two vowels on one note are joined by a y/w glide, never an
 # h, which would be sounded ("deeyoh", "noween")
 ITALIAN = {
-    'a': 'ah', 'ar': 'ahr', 'be': 'beh', 'ca': 'kah', 'ce': 'cheh', 'cer': 'chair', 'che': 'keh',
-    'chi‿è': 'keeyeh', 'ci': 'chee', 'ci‿a': 'chah', 'ci‿as': 'chahs', 'co': 'koh', 'col': 'kohl',
+    'a': 'ah', 'ar': 'ahr', 'be': 'beh', 'ca': 'kah', 'ce': 'tcheh', 'cer': 'tchair', 'che': 'keh',
+    'chi‿è': 'keeyeh', 'ci': 'tchee', 'ci‿a': 'tchah', 'ci‿as': 'tchahs', 'co': 'koh', 'col': 'kohl',
     'con': 'kohn', 'cuor': 'kwor', 'da': 'dah', 'dal': 'dahl', 'de': 'deh', 'di': 'dee',
     'dio': 'deeyoh', 'dri': 'dree', 'e': 'eh', 'fe': 'feh', 'fi': 'fee', 'fon': 'fohn', 'for': 'fohr',
     'fri': 'free', 'ghe': 'gheh', 'già': 'jah', 'gli': 'lee', 'gni': 'nee', 'gno': 'noh',
@@ -139,11 +139,18 @@ ITALIAN.update({
     'ti': 'tee', 'ti‿an': 'tyahn', 'ti‿e': 'tyeh', 'ti‿ed': 'tyehd', 'tle': 'tleh', 'tor': 'tohr',
     'to‿il': 'toweel', 'tre': 'treh', 'tu': 'too', 've': 'veh', 'vi': 'vee', 'vo': 'voh',
     'vol': 'vohl', 'va‿il': 'vahyeel', 'za‿e': 'tsahyeh', 'ziar': 'tsyahr',
+    # Venite fedeli, standard Italian words (2026-12-09).
+    'bril': 'breel', 'ci‿in': 'tcheen', 'do‿at': 'dowaht', 'guia': 'gwyah', 'la‿in': 'lahyeen',
+    'l’an': 'lahn', 'me': 'meh', 'mon': 'mohn', 'mo‿i': 'moy', 'mo‿il': 'moweel', 'sal': 'sahl',
+    'ten': 'tehn', 'tlem': 'tlehm', 'tut': 'toot', 'u': 'oo', 'il‿si': 'eelsee',
 })
 # Whole Italian words respelled syllable by syllable where the table alone misleads: "chahs" was
 # sung with a hard k ("k ascolterà"), and so was "chah skohl": "tch" is never a k in English;
 # the s goes to the next note, as Italian splits "a-scol".
-ITALIAN_WORDS = {'ci‿ascolterà': ['tchah', 'skohl', 'teh', 'rah']}
+ITALIAN_WORDS = {'ci‿ascolterà': ['tchah', 'skohl', 'teh', 'rah'],
+                 # "ryah" on a long note was sung "ree-ah": the r goes to the note before and "ria"
+                 # starts on its glide, so the note holds the a (Venite fedeli, 2026-12-09).
+                 'adoriamo': ['ah', 'dohr', 'yah', 'moh']}
 PUNCTUATION = '.,;:!?’‘\'"“”()'
 TYPES = {.25: '16th', .5: 'eighth', .75: 'eighth', 1: 'quarter', 1.5: 'quarter', 2: 'half', 3: 'half', 4: 'whole'}
 

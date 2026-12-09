@@ -38,18 +38,17 @@ parts = {
 }
 COUNT = len(parts['soprano'])
 
-# Stanza 1 printed under the notes; 2-4 below the music; the refrain is printed once ("R) Venite,
-# adoriamo il Re del ciel!") and sung after every stanza. ‿ joins two vowels sung on one note.
-REFRAIN = 'Ve-ni-te, a-do-ria-mo, ve-ni-te, a-do-ria-mo, ve-ni-te, a-do-ria-mo il Re del ciel!'
+# The Italian words are the standard liturgical text, not the edition's (user request, 2026-12-09):
+# “Venite fedeli” n. 281 in the Clarisse di Rimini songbook (chiesa.rimini.it/clarisse), three
+# stanzas, each ending “Nasce per noi Cristo Salvatore”, refrain “…il Signore Gesù!”. The edition
+# prints F. Filisetti's words (“Venite fedeli, lieti ed esultanti… il Re del ciel!”), not used.
+# ‿ joins two vowels sung on one note.
+REFRAIN = 'Ve-ni-te, a-do-ria-mo, ve-ni-te, a-do-ria-mo, ve-ni-te, a-do-ria-mo il‿Si-gno-re Ge-sù!'
+LINE3 = 'Na-sce per no-i Cri-sto Sal-va-to-re.'
 STANZAS = [
-    'Ve-ni-te, fe-de-li, lie-ti‿ed e-sul-tan-ti; ve-ni-te, ve-ni-te in Be-tle-em. '
-    'Na-to ve-dre-te Cri-sto Re-den-to-re.',
-    'La-scia-ro-no‿il greg-ge gli‿u-mi-li pa-sto-ri; con sem-pli-ce fe-de ac-cor-se-ro. '
-    'Lie-ti‿e fe-stan-ti‿an-che noi a-do-ria-mo.',
-    'Il vi-vo splen-do-re del-l’e-ter-no Pa-dre si ve-la di car-ne in Be-tle-em. '
-    'Di-o Bam-bi-no nel-le fa-sce‿av-vol-to.',
-    'Va-gi-sce tre-man-te so-pra po-co fie-no il Re del-la glo-ria in Be-tle-em. '
-    'Lui che ci a-ma, an-che noi a-mia-mo.',
+    'Ve-ni-te, fe-de-li, l’an-ge-lo ci‿in-vi-ta, ve-ni-te, ve-ni-te a Be-tlem-me. ' + LINE3,
+    'La lu-ce del mon-do bril-la‿in u-na grot-ta: la fe-de ci gui-da a Be-tlem-me. ' + LINE3,
+    'La not-te ri-splen-de, tut-to‿il mon-do‿at-ten-de: se-guia-mo‿i pa-sto-ri a Be-tlem-me. ' + LINE3,
 ]
 # The Latin text (Adeste fideles), as printed: stanza 1 as a second line under the notes, 2-4 below
 # the music, the refrain "R) Venite adoremus Dominum!".
@@ -89,37 +88,58 @@ def onset_beats(bar):
 # Melody notes that continue the previous syllable: "de-" (bar 2), "ni-" and "in" (bar 6),
 # "Be-" (bar 7), "-to-" (bar 12) and "Re" (bar 19), in printed bar numbers.
 MELISMA = {(3, 1), (7, 1), (7, 3.5), (8, 2), (13, 1), (20, 2)}
-melody = []
-for m, bar in enumerate(parts['soprano'], 1):
-    for beat in onset_beats(bar):
-        if (m, beat) not in MELISMA:
-            melody.append((m, beat, len(melody)))
-assert len(melody) == 58, len(melody)
+# The standard Italian words (user choices, 2026-12-09):
+# - "Be-tlem-me": the sopranos sing "tlem" on the E of printed bar 7 (beat 3), with the other parts,
+#   and hold it over the eighth D (before, the late "t" was heard after everyone else's).
+# - "a-do-ria-mo | il‿Si-gno-re Ge-sù": "mo" has the G of printed bar 18 to itself, "il‿Si" shares
+#   the C, "gno" the half note B and "re" the tied A of printed bar 19, "Ge-" its eighth G; the tenors
+#   and basses split their half note there into a dotted quarter and an eighth, as the altos sing.
+ITALIAN_MELISMA = MELISMA - {(8, 2), (20, 2)} | {(8, 3.5)}
+ITALIAN_BAR_20 = {'tenor': 'G3:2 F#3:1.5 F#3:0.5', 'bass': 'D3:2 D3:1.5 D3:0.5'}
+ITALIAN_PARTS = {v: bars[:19] + [ITALIAN_BAR_20.get(v, bars[19])] + bars[20:] for v, bars in parts.items()}
+
+
+def melody_slots(melisma, voices):
+    out = []
+    for m, bar in enumerate(voices['soprano'], 1):
+        for beat in onset_beats(bar):
+            if (m, beat) not in melisma:
+                out.append((m, beat, len(out)))
+    return out
+
 
 # Where the lower parts sing a melody syllable earlier: "Be-tle-em" ("tle" on beat 3 of printed bar
-# 7, where the soprano's eighth D comes later) and "del ciel" in printed bar 19 (tenor and bass).
+# 7, where the soprano's eighth D comes later) and, in Latin, "Do-mi-num" in printed bar 19 (tenor
+# and bass have a half note where the soprano's eighth G comes).
 MOVED = {'alto': {(8, 3.5): 2}, 'tenor': {(8, 3.5): 2, (20, 3.5): 2}, 'bass': {(8, 3.5): 2, (20, 3.5): 2}}
+ITALIAN_MOVED = {}
 
 
-def voice_slots(voice):
+def voice_slots(voice, voices, melody, moved):
     """The melody's syllables on the beats where this voice starts a note (it skips those that fall
     in its rests: the staggered entries of the printed arrangement)."""
     if voice == 'soprano':
         return melody
-    starts = {m: set(onset_beats(bar)) for m, bar in enumerate(parts[voice], 1)}
+    starts = {m: set(onset_beats(bar)) for m, bar in enumerate(voices[voice], 1)}
     out = []
     for m, beat, i in melody:
-        beat = MOVED.get(voice, {}).get((m, beat), beat)
+        beat = moved.get(voice, {}).get((m, beat), beat)
         if beat in starts[m]:
             out.append((m, beat, i))
     return out
 
 
-slots = {v: voice_slots(v) for v in parts}
+VARIANTS = {}
+for latin in (False, True):
+    voices = parts if latin else ITALIAN_PARTS
+    melody = melody_slots(MELISMA if latin else ITALIAN_MELISMA, voices)
+    VARIANTS[latin] = melody, {v: voice_slots(v, voices, melody, MOVED if latin else ITALIAN_MOVED) for v in parts}
+assert [len(VARIANTS[k][0]) for k in (False, True)] == [59, 58]
 
 
-def stanza_lyrics(text, skip=(), move={}):
+def stanza_lyrics(latin, text, skip=(), move={}):
     """Per-voice cue rows: the syllables in order on the melody slots, except those in `skip`."""
+    melody, slots = VARIANTS[latin]
     syllables = syllabify(text)
     sung = [i for i in range(len(melody)) if i not in skip]
     assert len(syllables) == len(sung), (len(syllables), len(sung), text[:30])
@@ -131,7 +151,8 @@ def stanza_lyrics(text, skip=(), move={}):
 def build(latin):
     texts = [t + ' ' + (LATIN_REFRAIN if latin else REFRAIN) for t in (LATIN if latin else STANZAS)]
     verses = [{'number': n, 'title': f'Strofa {n}',
-               'lyrics': stanza_lyrics(texts[n - 1], *((LATIN_SKIP[n], LATIN_MOVE) if latin else ()))} for n in (1, 2, 3, 4)]
+               'lyrics': stanza_lyrics(latin, texts[n - 1], *((LATIN_SKIP[n], LATIN_MOVE) if latin else ()))}
+              for n in range(1, len(texts) + 1)]
     slug = 'adeste-fideles' if latin else 'venite-fedeli'
     song = dict(SONG, id=slug, verses=verses, systems=crop_photo_systems(slug, SYSTEMS))
     if latin:
@@ -139,7 +160,9 @@ def build(latin):
                     review_notes=SONG['review_notes'][:-2] + LATIN_NOTES + SONG['review_notes'][-1:])
         song['compact'] = dict(SONG['compact'], instructions='Strofe 1–4 sulle righe numerate; il ritornello “Venite adoremus” è comune.')
     else:
+        song['parts'] = ITALIAN_PARTS
         song['review_notes'] = SONG['review_notes'][:-2] + ITALIAN_NOTES + SONG['review_notes'][-1:]
+        song['compact'] = dict(SONG['compact'], instructions='Strofe 1–3 sulle righe numerate; il ritornello “Venite, adoriamo” è comune.')
     return song
 
 
@@ -147,7 +170,10 @@ SYSTEMS = [
     (P[0], 4, (240, 165, 945, 580)), (P[0], 5, (40, 800, 1020, 1200)),
     (P[1], 4, (40, 120, 1030, 590)), (P[1], 4, (40, 940, 1030, 1360)),
     (P[2], 4, (40, 80, 1010, 510))]
-ITALIAN_NOTES = ['Italian text (F. Filisetti). The same arrangement with the printed Latin text is the separate song “Adeste fideles” (adeste-fideles), at the user’s request (2026-12-09).']
+ITALIAN_NOTES = [
+    'Italian words: the standard liturgical text (user request, 2026-12-09), as in the Clarisse di Rimini songbook, n. 281 “Venite fedeli” (chiesa.rimini.it/clarisse/wp-content/canti-Clarisse-Rimini.pdf): three stanzas (“Venite fedeli, l’angelo ci invita” / “La luce del mondo” / “La notte risplende”), each ending “Nasce per noi Cristo Salvatore”, refrain “Venite adoriamo… il Signore Gesù!”. A fourth stanza found in some booklets (“Il Figlio di Dio…”) could not be confirmed from a printed source and is not included. The edition’s own Italian text (F. Filisetti, four stanzas, refrain “…il Re del ciel!”) is no longer used.',
+    'Fit: “ci‿in-”, “bril-la‿in”, “tut-to‿il”, “mon-do‿at-” and “se-guia-mo‿i” are each sung on one note; “no-i” on two. “Be-tlem-me”: the sopranos sing “tlem” on the E of printed bar 7 with the other parts (user choice, 2026-12-09). The refrain ends “a-do-ria-mo | il‿Si-gno-re Ge-sù” (user choice, 2026-12-09): “mo” alone on the G of printed bar 18, “il‿Si” together on the C, “gno” on the half note B and “re” on the tied A of bar 19, “Ge-” on its eighth G; one syllable more than the edition’s “il Re del ciel”, so the tenor and bass half notes of bar 19 are split into a dotted quarter and an eighth, as the alto sings, in this song only.',
+    'The same arrangement with the printed Latin text is the separate song “Adeste fideles” (adeste-fideles), at the user’s request (2026-12-09).']
 LATIN_NOTES = [
     'Latin text as printed in the same edition (stanza 1 under the notes, 2–4 and the refrain “Venite adoremus Dominum!” below the music); the Italian version is the song “Venite fedeli”. Spelling as printed (“Beth-le-em”, “adproperant”, “Jesu”).',
     'Underlay as printed for stanza 1 and the refrain, except “Do-mi-num”: the print puts “Do-” on the C of bar 18 and “mi-” on the last eighth of bar 19; the choir holds “mus” over that C and sings “Do-” on beat 1 of bar 19, “mi-” on its beat 3 and “num” on the last bar, on the falling notes (user choice, 2026-12-09). Stanzas 2–3 fit the same notes syllable for syllable.',
@@ -169,7 +195,7 @@ SONG = {
         'Printed repeat signs: a start repeat at bar 9 (all four staves) and an end repeat at the final bar, i.e. line 3 and the refrain twice. Only one text is printed for them, so the repeat is not unfolded: each stanza sings the hymn once, pickup to refrain (to be confirmed with the choir).',
         'Tenor bar 18 (“-mo il”): the two quarters sit between the A and G spaces in the photo; read G3 G3 (the G of the G/B chord on beat 2, then held into bar 19), not A3.',
         'Last bar: the bass divides (D3 and G2) on the final chord; the low G2 is kept.',
-        'Stanza 1 is printed under the notes (Italian, then Latin); stanzas 2–4 and the refrain (“Venite, adoriamo il Re del ciel!” / “Venite adoremus Dominum!”) are printed below the music and fitted to the same notes.',
+        'Stanza 1 is printed under the notes (Italian, then Latin); stanzas 2–4 and the refrain (“Venite, adoriamo il Re del ciel!” / “Venite adoremus Dominum!”) are printed below the music.',
         'Tempo: quarter = 88 at the user’s request (2026-12-09); the print says Moderato, quarter = 76 (the “rit.” before the refrain and “a tempo” are not encoded).',
     ],
     'parts': parts, 'playback': [{'measure': m} for m in range(1, COUNT + 1)],
@@ -186,4 +212,4 @@ if __name__ == '__main__':
         song = build(latin)
         save_song(song)
         for v in parts:
-            print(v, ' | '.join(song['verses'][3 if latin else 0]['lyrics'][v]))
+            print(v, ' | '.join(song['verses'][-1]['lyrics'][v]))

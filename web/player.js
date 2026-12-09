@@ -654,11 +654,13 @@ function updatePosition(forcePan = false) {
 
 /* Views: Playlist (the albums and one album), Spartiti (the songs, then a score), PDF. Each is a
    URL hash, so the phone's back gesture moves back through them and a link opens the same view. */
-const views = {albums:'albums-panel', playlist:'playlist-panel', library:'library-panel', practice:'practice-panel', booklet:'booklet-panel'};
+const views = {albums:'albums-panel', playlist:'playlist-panel', library:'library-panel', practice:'practice-panel', booklet:'booklet-panel',
+  directorList:'director-list-panel', director:'director-panel'};
 let view = '';
 function route() {
   const [name = '', arg = ''] = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
-  const next = {'':'albums', playlist:arg ? 'playlist' : 'albums', brani:'library', spartito:'practice', pdf:'booklet'}[name] || 'albums';
+  const next = {'':'albums', playlist:arg ? 'playlist' : 'albums', brani:'library', spartito:'practice', pdf:'booklet',
+    direttore:arg ? 'director' : 'directorList'}[name] || 'albums';
   if (next === 'practice') {
     if (!songs.length) return;
     const chosen = songs.find(item => item.id === arg) || song || songs[0];
@@ -666,6 +668,10 @@ function route() {
     if (chosen !== song) chooseSong(chosen);
   }
   if (next === 'playlist') Playlist.open(arg);
+  if (next === 'director') {
+    if (!songs.length) return;
+    Director.open(songs.find(item => item.id === arg) || Director.song || songs[0]);
+  }
   showView(next);
 }
 function showView(name) {
@@ -675,16 +681,18 @@ function showView(name) {
   document.body.dataset.view = name;
   document.querySelector('.player-dock').hidden = name !== 'practice';
   document.querySelector('.make-bar').hidden = name !== 'booklet';
-  const tab = {albums:'albums', playlist:'albums', library:'library', practice:'library', booklet:'booklet'}[name];
+  const tab = {albums:'albums', playlist:'albums', library:'library', practice:'library', booklet:'booklet', directorList:'director', director:'director'}[name];
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.nav === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  document.title = name === 'practice' && song ? `${song.title} · Christmas Carol Choir` : 'Christmas Carol Choir';
+  const titled = name === 'practice' ? song : name === 'director' ? Director.song : null;
+  document.title = titled ? `${titled.title} · Christmas Carol Choir` : 'Christmas Carol Choir';
   renderMiniPlayer();
   scrollTo(0, 0);
   if (name === 'practice') { renderScore(); shownBeat = -1; updatePosition(true); }
 }
-// The playing playlist stays reachable everywhere except inside a score (which has its own dock).
+// The playing playlist stays reachable everywhere except inside a score (which has its own dock) and
+// a song's Direttore page (its keys pause it).
 function renderMiniPlayer() {
-  const show = view !== 'practice' && Playlist.hasQueue;
+  const show = view !== 'practice' && view !== 'director' && Playlist.hasQueue;
   $('mini-player').hidden = !show; document.body.classList.toggle('mini-open', show);
 }
 document.addEventListener('playlistchange', renderMiniPlayer);
@@ -765,7 +773,7 @@ route();
 fetch('api/songs.json').then(response => { if (!response.ok) throw Error(t('loadError')); return response.json(); }).then(data => {
   songs = data;  // the server's order (music.SONG_ORDER)
   if (!songs.length) throw Error(t('noScores'));
-  renderLibrary(); Booklet.render(songs);
+  renderLibrary(); Booklet.render(songs); Director.renderList(songs);
   if (!song) chooseSong(songs[0]);  // the first song is ready for practice
   route();
   frame();

@@ -41,6 +41,8 @@ const messages = {
     stanzaShort:'Strofa {n}', transposeDown:'Abbassa di un semitono', transposeUp:'Alza di un semitono', nowPlaying:'Playlist in riproduzione',
     resume:'Riprendi', evenPages:'Pagine pari', evenHint:'Fronte‑retro: ogni brano inizia a destra',
     preparing:'Preparazione…', pdfReady:'PDF pronto: {n} pagine', pdfError:'Impossibile creare il PDF.',
+    director:'Direttore', structure:'Struttura', startingNotes:'Note di partenza', chorusShort:'R.',
+    entersAt:'entra a b. {n}', playPartNote:'{part}: suona il {note}',
     loadError:'Impossibile caricare i brani.', noScores:'Nessuno spartito disponibile.',
   },
 };
