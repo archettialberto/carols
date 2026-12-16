@@ -450,8 +450,8 @@ within each beat group. The notation suite re-verified every engraved note and s
 - New reusable check: `sources/scripts/check_lyrics.py` matches every printed syllable of a vector
   PDF to its notehead column and to the (measure, beat) of the data. Away in a Manger, I Saw Three
   Ships and O Holy Night all pass with no differences.
-- Not sung this season (user choice, 2026-12-08): `"hidden": true`, so it is left out of the app,
-  the PDF tab, the playlists and the static site; data, exports and recordings are kept.
+- Hidden on 2026-12-08 (`"hidden": true`) and visible again on 2026-12-16 (user choice): it is back
+  in the app, the PDF tab, the playlists and the static site.
 
 ## What Child Is This
 
