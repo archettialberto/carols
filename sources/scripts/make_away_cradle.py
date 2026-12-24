@@ -48,7 +48,7 @@ rows = [
      '0:wakes, 2:But', '0:lit- 1:tle 2:Lord', '0:Je- 1:sus, 2:no',
      '0:cry- 1:ing 2:He', '0:makes; 2:I', '0:love 1:Thee, 2:Lord',
      '0:Je- 1:sus, 2:look', '0:down 1:from 2:the', '0:sky 2:And',
-     '0:stay 1:by 2:my', '0:cra- 1:dle 2:til', '0:morn- 1:ing 2:is', '0:nigh.'],
+     '0:stay 1:by 2:my', '0:cra- 1:dle 2:till', '0:morn- 1:ing 2:is', '0:nigh.'],
     ['0:Be', '0:near 1:me, 2:Lord', '0:Je- 1:sus, 2:I', '0:ask 1:Thee 2:to',
      '0:stay 2:Close', '0:by 1:me 2:for-', '0:ev- 1:er, 2:and',
      '0:love 1:me, 2:I', '0:pray; 2:Bless', '0:all 1:the 2:dear',

@@ -60,7 +60,7 @@ assert len(SHAPE) == 50
 words = [
  # stanza 1
  'O Ho- ly | Night! The | stars are bright- ly | shi- | ning, It is the | night of our | dear Sav- iour’s | birth. | |'
- ' Long lay the | world in | sin and er- ror | pin- | ning. Till He ap- | peared and the | soul felt its | worth. |'
+ ' Long lay the | world in | sin and er- ror | pi- | ning. Till He ap- | peared and the | soul felt its | worth. |'
  ' A | thrill of | hope the | wea- ry world re- | joi- ces, For | yon- der | breaks a | new and glor- ious | morn. |'
  ' Fall | on your | knees! | Oh, | hear | the an- gel | voi- | ces! O | night | di- |'
  ' vine, | O | night | when Christ was | born; | O | night, | O | Ho- | ly | Night, | O night di- | vine! |',

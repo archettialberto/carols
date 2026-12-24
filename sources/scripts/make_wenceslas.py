@@ -27,7 +27,7 @@ parts = {v: PHRASE[v] * 2 + SECOND[v] for v in PHRASE}
 ONSETS = ([[0, 1, 2, 3], [0, 1, 2], [0, 1, 2, 3], [0, 2]] * 4) + [[0]]
 ONSETS[15] = [0]  # bar 16: one syllable over the two-note melisma
 words = [
-    'Good King Wen- ces- | las looked out, | on the fest of | Ste- phen, | when the snow lay | round a- bout, |'
+    'Good King Wen- ces- | las looked out, | on the feast of | Ste- phen, | when the snow lay | round a- bout, |'
     ' deep and crisp and | e- ven: | Bright- ly shone the | moon that night, | though the frost was | cru- el, |'
     ' when a poor man | came in sight, | ga- th’ring win- ter | fu- | el.',
     '“Hi- ther page and | stand by me, | if thou know’st it | tell- ing, | yon- der pea- sant, | who is he? |'
