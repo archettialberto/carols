@@ -4,23 +4,19 @@ Copia tutto il riquadro, cambia le parti in MAIUSCOLO, incolla in Claude, ChatGP
 
 ## Prompt 1 — Accompagnami dall'inizio
 
+Allega `progetto.md`, `AGENTE.md` e `1-pubblicare.md` (o lo ZIP con tutte le guide, se te l'hanno dato).
+
 ```text
-Voglio creare un'app di studio per il mio coro partendo da un progetto pubblico su GitHub.
-Non sono un tecnico: parla in italiano semplice, un passo alla volta, e aspetta la mia conferma prima del successivo.
+Voglio creare un'app di studio per il mio coro. Ti allego le guide (se sono in uno ZIP, estrailo): leggi per primo progetto.md e segui le sue istruzioni, poi AGENTE.md e 1-pubblicare.md.
 
-Leggi prima questi file:
-https://raw.githubusercontent.com/archettialberto/carols/main/handoff/README.md
-https://raw.githubusercontent.com/archettialberto/carols/main/handoff/1-pubblicare.md
-https://raw.githubusercontent.com/archettialberto/carols/main/handoff/AGENTE.md
+Parto da zero: non ho ancora una copia su GitHub e non sono un tecnico.
 
-Se non riesci ad aprirli dimmelo subito, senza inventare: te li allego io.
+1. Fammi poche domande, al massimo due per volta, per capire il coro: nome, voci, canti, spartiti che abbiamo, stile.
+2. Proponimi nome dell'app, voci, emoji e colori, e aspetta il mio ok.
+3. Guidami su GitHub un passo alla volta, con i nomi esatti dei pulsanti. Dopo ogni passo dimmi che cosa dovrei vedere e aspetta la mia conferma.
+4. Quando l'app è online, aiutami ad aggiungere il primo canto.
 
-Il mio coro: NOME, CITTÀ
-Le voci: PER ESEMPIO DONNE E UOMINI, OPPURE SOPRANI CONTRALTI TENORI BASSI, OPPURE TUTTI INSIEME
-Che cosa cantiamo: GENERE
-Ho già: SPARTITI SU CARTA / PDF / FILE MUSESCORE
-
-Aiutami a scegliere nome, voci, emoji e colori, poi guidami nella pubblicazione.
+Se qualcosa non riesci a farlo o a leggerlo, dimmelo subito senza inventare. Comincia dalle domande.
 ```
 
 ## Prompt 2 — Aggiungi un canto
