@@ -1,0 +1,66 @@
+# Prepares a copy of this repository for another choir: Actions → "Nuovo coro" → Run workflow.
+# Guide: handoff/1-pubblicare.md. It does nothing in the original repository.
+name: Nuovo coro
+on:
+  workflow_dispatch:
+    inputs:
+      nome:
+        description: Nome del coro (massimo 40 caratteri)
+        required: true
+      nome_breve:
+        description: Nome sotto l'icona del telefono (massimo 14 caratteri)
+        required: false
+      voci:
+        description: Voci, dalla più acuta, separate da virgole (da 1 a 8; es. Donne, Uomini oppure Tutti)
+        default: Soprani, Contralti, Tenori, Bassi
+      emoji:
+        description: Emoji dell'app
+        default: 🎵
+      colori:
+        description: Colori
+        type: choice
+        options: [azzurro, rosso, verde, viola, arancio]
+      carattere:
+        description: Caratteri (classico = libro antico)
+        type: choice
+        options: [classico, moderno]
+      neve:
+        description: Neve che cade sullo sfondo
+        type: choice
+        options: ['no', 'si']
+permissions:
+  contents: write
+  actions: write
+jobs:
+  prepara:
+    if: github.repository != 'archettialberto/carols'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - env:
+          NOME: ${{ inputs.nome }}
+          BREVE: ${{ inputs.nome_breve }}
+          VOCI: ${{ inputs.voci }}
+          EMOJI: ${{ inputs.emoji }}
+          COLORI: ${{ inputs.colori }}
+          CARATTERE: ${{ inputs.carattere }}
+          NEVE: ${{ inputs.neve }}
+        run: >
+          python tools/new_choir.py --nome="$NOME" --nome-breve="$BREVE" --voci="$VOCI" --emoji="$EMOJI"
+          --colori="$COLORI" --carattere="$CARATTERE" --neve="$NEVE" --conferma
+      - run: pip install playwright==1.64.1 && playwright install --with-deps chromium && sudo apt-get install -y fonts-noto-color-emoji
+      - run: python tools/make_icons.py
+      - run: python -m unittest discover -s tests
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Nuovo coro"
+          git push
+      # A push made by a workflow does not start the others: start the publication explicitly.
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${{ github.ref_name }}"

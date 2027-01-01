@@ -44,9 +44,9 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+from music import VOICES as PARTS, load_songs, performance, song_voices
 INDEX = ROOT/'recordings'/'index.json'
-VOICES = ('soprano', 'alto', 'tenor', 'bass', 'tenor-bass', 'all')
-PARTS = ('soprano', 'alto', 'tenor', 'bass')
+VOICES = (*PARTS, 'tenor-bass', 'all')  # the choir's voices (web/voices.js) and shared recordings
 # Titles are spoken in their own language.
 TITLE_VOICE = {'dio-ci-benedira': 'it_IT-paola-medium', 'astro-del-ciel': 'it_IT-paola-medium',
                'venite-fedeli': 'it_IT-paola-medium', 'adeste-fideles': 'it_IT-paola-medium'}  # Latin read the Italian way
@@ -247,7 +247,6 @@ def lead_mix(parts, voice, others=LEAD_OTHERS):
 def sung_span(song, voice):
     """Seconds from the start of the first bar where `voice` sings to the end of its last such bar
     (all verses): a solo track skips the bars before and after, where the voice has nothing to sing."""
-    from music import performance
     perf = performance(song, 'all')
     events = perf['events'][voice]
     if not events:
@@ -264,7 +263,6 @@ def track(song, voice, entry, title, recording=None, trim=False):
     """Title, starting note, count-in and recording as one array (the recording starts at its score
     time 0, or with `trim` at the voice's first sung bar, ending 2 s after its last one)."""
     import numpy as np
-    from music import performance
     if recording is None:
         recording = decode(ROOT/entry['file'])
     if trim:
@@ -290,18 +288,17 @@ def track(song, voice, entry, title, recording=None, trim=False):
     return np.concatenate([gap(.15), speech, gap(.45), tone, gap(.35), lead, recording]).clip(-1, 1)
 
 
-def piano(song_id):
+def piano(song_id, voices=None):
     """Parts played by the app's piano, for songs no singing synthesizer can sing (Italian): each
     voice of the all-verses performance at the score's tempo, converted like a recording and marked
     "piano" (the interactive score keeps its own live piano for these)."""
     import numpy as np
     import wave
-    from music import load_songs, performance
     song = next(s for s in load_songs() if s['id'] == song_id)
     spb = 60/song['tempo']
     perf = performance(song, 'all')
     length = round((perf['duration']*spb + 2.5)*RATE)
-    for voice in PARTS:
+    for voice in voices or song_voices(song):
         out = np.zeros(length)
         for event in perf['events'][voice]:
             held = event['duration']*spb
@@ -339,7 +336,6 @@ def built(song_id, entries):
 
 def build(retitle=False):
     import numpy as np
-    from music import load_songs
     songs = {s['id']: s for s in load_songs()}
     index = load_index()
     with tempfile.TemporaryDirectory() as tmp:
@@ -356,7 +352,8 @@ def build(retitle=False):
             title = spoken_title(song, ROOT/'recordings'/song_id/'title.m4a', retitle)
             parts = {e['voice']: decode(ROOT/e['file']) for e in entries if e['voice'] in PARTS}
             entries[:] = [e for e in entries if e['voice'] != 'choir']
-            if len(parts) == len(PARTS) and not any('transpose' in e for e in entries):
+            complete = set(parts) == set(song_voices(song))
+            if complete and not any('transpose' in e for e in entries):
                 length = max(len(p) for p in parts.values())
                 mix = sum(np.pad(p, (0, length - len(p))) for p in parts.values())
                 raw = pathlib.Path(tmp)/'choir.f32'
@@ -371,7 +368,7 @@ def build(retitle=False):
                 if entry['voice'] not in PARTS:
                     continue
                 kinds = [('play', parts[entry['voice']])]
-                if len(parts) == len(PARTS) and 'transpose' not in entry:
+                if complete and len(parts) > 1 and 'transpose' not in entry:
                     others = PIANO_OTHERS if entry.get('piano') else LEAD_OTHERS
                     kinds.append(('lead', lead_mix(parts, entry['voice'], others)))
                 for kind, recording in kinds:

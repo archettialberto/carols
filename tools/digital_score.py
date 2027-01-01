@@ -9,13 +9,16 @@ import json
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from music import ROOT, load_songs, public
+from music import CHOIR_VOICES, ROOT, load_songs, public, song_voices
 from tools.compact_score import compact_score
 
 
 def digital_html(song):
     data=json.dumps({'song':public(song),'compact':compact_score(song)},ensure_ascii=False).replace('<','\\u003c')
     renderer=(ROOT/'web'/'notation.js').read_text()
+    choir=(ROOT/'web'/'voices.js').read_text()
+    voices=json.dumps(song_voices(song))
+    names=json.dumps({**{v['id']:v['name'] for v in CHOIR_VOICES},'organ_rh':'Organo','organ_lh':' '},ensure_ascii=False)
     library=(ROOT/'web'/'vendor'/'abcjs-basic-6.7.2.min.js').read_text()
     title=html.escape(song['title'])
     # Victorian title face, embedded so the printable edition stays fully offline.
@@ -47,11 +50,11 @@ body {{ color:var(--print-ink); background:var(--print-paper); font-family:Georg
 @media print {{ .page {{ margin:0; }} #print {{ display:none; }} }}
 </style></head><body>
 <button id="print" onclick="window.print()">Stampa / Salva PDF</button><div id="edition"></div>
-<script>{library}</script><script>{renderer}</script><script>
+<script>{library}</script><script>{choir}</script><script>{renderer}</script><script>
 const data={data};
-const voices=['soprano','alto','tenor','bass'];
+const voices={voices};
 if (data.song.backing_track) voices.push('organ_rh','organ_lh');  // printed accompaniment
-const names={{soprano:'Soprano',alto:'Contralto',tenor:'Tenore',bass:'Basso',organ_rh:'Organo',organ_lh:' '}};
+const names={names};
 const edition=document.getElementById('edition');
 function newPage() {{
  const page=document.createElement('section');page.className='page';

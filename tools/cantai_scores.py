@@ -1,6 +1,7 @@
 """Scores for a singing synthesizer (MuseScore Studio + Cantai): one SATB MusicXML per song.
 
     python tools/cantai_scores.py [song-id ...]      # default: every English song, and SUNG_AS ones
+    python tools/cantai_scores.py --italiano song-id # also respelled for an English voice
 
 Writes scratch/<song-id>.musicxml (gitignored) from exports/<song-id>.musicxml, which already
 unfolds every verse in playback order. Only the sung parts are kept (no organ). The export puts
@@ -36,7 +37,9 @@ import sys
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VOICES = ('Soprano', 'Alto', 'Tenor', 'Bass', 'Soprano I')  # Soprano I: a descant (Astro del ciel)
+sys.path.insert(0, str(ROOT))
+from music import VOICES as CHOIR  # noqa: E402
+VOICES = (*(v.title() for v in CHOIR), 'Soprano I')  # Soprano I: a descant (Astro del ciel)
 NOT_ENGLISH = {'dio-ci-benedira', 'astro-del-ciel', 'venite-fedeli', 'adeste-fideles'}  # Italian: render with Cantai's language set to Latin (see AS_LATIN); Adeste fideles is Latin
 # song → {(syllable, next syllable)} sung together on the next syllable's note
 # song → {(syllable, next syllable): vowel sung on the eighth before the two, sung together}
@@ -364,6 +367,10 @@ def split(text):
 
 def respell_as(root, language, song=''):
     """Respell the words sung in `language` for an English voice, keeping punctuation and capitals."""
+    if language == 'italian':
+        missing = sorted({split(l.findtext('text'))[1].lower() for l in root.iter('lyric')} - set(ITALIAN))
+        if missing:
+            raise SystemExit(f'{song}: add these syllables to ITALIAN (rules in handoff/4-voci-cantate.md): ' + ' '.join(missing))
     for part in root.findall('part'):
         words, word = [], []  # each word: the lyric elements of its syllables
         for lyric in part.iter('lyric'):
@@ -424,4 +431,7 @@ def main(songs):
 
 
 if __name__ == '__main__':
+    if '--italiano' in sys.argv:  # also write the respelled file for these Italian songs
+        sys.argv.remove('--italiano')
+        SUNG_AS.update({song: 'italian' for song in sys.argv[1:]})
     main(sys.argv[1:] or sorted(p.stem for p in (ROOT/'exports').glob('*.musicxml') if p.stem not in NOT_ENGLISH or p.stem in SUNG_AS))

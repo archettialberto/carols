@@ -4,7 +4,9 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-VOICES = ('soprano', 'alto', 'tenor', 'bass')
+# The choir's voices (web/voices.js, shared with the browser); each song uses some or all of them.
+CHOIR_VOICES = json.loads(re.search(r'CHOIR_VOICES = (\[.*\]);', (ROOT/'web'/'voices.js').read_text(encoding='utf-8'), re.S)[1])
+VOICES = tuple(v['id'] for v in CHOIR_VOICES)
 SECTIONS = ('verse', 'chorus', 'intro', 'interlude', 'coda')
 TOKEN = re.compile(r'(R|[A-G](?:#|b)?[0-8]):(0\.25|0\.5|0\.75|1|1\.5|2|3|4)(~?)')
 
@@ -36,9 +38,19 @@ def parse_lyrics(text):
             for token in text.split()]
 
 
+def song_voices(song):
+    """The choir's voices that have a part in this song, high to low."""
+    return tuple(voice for voice in VOICES if voice in song['parts'])
+
+
+def bar_count(song):
+    return len(next(iter(song['parts'].values())))
+
+
 def validate(song):
-    assert set(song['parts']) == set(VOICES), 'Expected four SATB parts'
-    count=len(song['parts']['soprano'])
+    voices=song_voices(song)
+    assert voices and set(song['parts']) == set(voices), f"Voices must be among {', '.join(VOICES)}"
+    count=bar_count(song)
     beats=song['meter'][0]*4/song['meter'][1]
     lengths=song.get('measure_beats',[beats]*count)
     assert len(lengths)==count and all(0<b<=beats for b in lengths), 'Invalid measure lengths'
@@ -46,7 +58,7 @@ def validate(song):
     assert set(p['measure'] for order in playbacks for p in order) == set(range(1,count+1)), 'Every measure must be played'
     for entry in [e for order in playbacks for e in order]+song.get('final_playback',[]):
         assert 1<=entry['measure']<=count
-        assert set(entry.get('silence_last',[])) <= set(VOICES)
+        assert set(entry.get('silence_last',[])) <= set(voices)
     assert all(s['name'] in SECTIONS for s in song.get('sections',[]))
     assert sum(len(s['barlines'])-1 for s in song['systems'])==count
     for voice,bars in song['parts'].items():
@@ -80,24 +92,23 @@ def validate(song):
                     pending=note['pitch'] if note['tie'] else None
             assert pending is None, f'backing {lane}: unfinished tie'
 
-    assert set(song['staff_bands'])==set(VOICES)
-    assert all(0<=top<bottom<=1 for top,bottom in song['staff_bands'].values())
+    assert all(voice in voices and 0<=top<bottom<=1 for voice,(top,bottom) in song.get('staff_bands',{}).items())
     for verse in song.get('verses', []):
         assert verse['number'] >= 1
         for voice, overrides in verse.get('parts',{}).items():
-            assert voice in VOICES
+            assert voice in voices
             for measure,text in overrides.items():
                 assert 1<=int(measure)<=count
                 assert sum(n['duration'] for n in parse_bar(text))==lengths[int(measure)-1], 'Wrong verse rhythm'
         for voice, lines in verse['lyrics'].items():
-            assert voice in (*VOICES, 'all')
+            assert voice in (*voices, 'all')
             assert len(lines) == count, 'Missing lyric measures'
             for number,line in enumerate(lines):
                 cues = parse_lyrics(line)
                 positions = [cue['beat'] for cue in cues]
                 assert positions == sorted(set(positions)), 'Unordered lyric cues'
                 assert all(0 <= b < lengths[number] for b in positions), 'Lyric outside measure'
-        for voice in VOICES:
+        for voice in voices:
             rows=verse['lyrics'].get(voice,verse['lyrics'].get('all'))
             assert rows is not None, 'Missing lyrics for a voice'
             # A voice's own words never fall on a tied-over note (shared "all" words may: another
@@ -170,26 +181,27 @@ def key_at(song, number):
 def performance(song, verse=1):
     """Unfold notes and syllables together, using quarter-note beats for both."""
     beats=song['meter'][0]*4/song['meter'][1]
+    voices=song_voices(song)
     bars=[]
-    events={voice:[] for voice in VOICES}
-    lyrics={voice:[] for voice in VOICES}
-    rests={voice:[] for voice in VOICES}
-    pending={voice:False for voice in VOICES}
+    events={voice:[] for voice in voices}
+    lyrics={voice:[] for voice in voices}
+    rests={voice:[] for voice in voices}
+    pending={voice:False for voice in voices}
     backing=song.get('backing_track')
     backing_events=[]
     backing_pending={lane:False for lane in backing['parts']} if backing else {}
-    lyric_join={voice:False for voice in VOICES}
+    lyric_join={voice:False for voice in voices}
     verse_data={v['number']:v for v in song['verses']}
     order=playback_order(song,verse)
     offset=0
     for index,entry in enumerate(order):
         number=entry['measure']
-        bar_beats=song.get('measure_beats',[beats]*len(song['parts']['soprano']))[number-1]
+        bar_beats=song.get('measure_beats',[beats]*bar_count(song))[number-1]
         parts={}
         system=next(i for i,s in enumerate(song['systems'])
                     if s['first_measure'] <= number < s['first_measure']+len(s['barlines'])-1)
         stanza=verse_data[entry['verse']]
-        for voice in VOICES:
+        for voice in voices:
             text=stanza.get('parts',{}).get(voice,{}).get(str(number),song['parts'][voice][number-1])
             notes=parse_bar(text)
             if voice in entry.get('silence_last',[]):
@@ -259,7 +271,7 @@ def performance(song, verse=1):
 def verse_incipit(song, number, words=4):
     """First few sung words of a stanza's own text (skipping a common opening chorus)."""
     verse=next(v for v in song['verses'] if v['number']==number)
-    rows=verse['lyrics'].get('soprano',verse['lyrics'].get('all'))
+    rows=verse['lyrics'].get(song_voices(song)[0],verse['lyrics'].get('all'))
     start=next((m for m in range(1,len(rows)+1) if section_at(song,m)=='verse'),1)
     text=''
     for row in rows[start-1:]:
@@ -303,10 +315,9 @@ def songs_payload():
 
 # Rehearsal recordings (recordings/index.json, written by tools/recordings.py).
 RECORDINGS = ROOT/'recordings'/'index.json'
-PLAYLIST_VOICES = ('soprano', 'alto', 'tenor', 'bass')
 # Albums: "Christmas Carols" (the whole choir, nothing before each song), each voice alone (then the
-# shared recordings), and each voice "in evidenza" in the full mix.
-ALBUMS = ('choir', *PLAYLIST_VOICES, *(f'lead-{voice}' for voice in PLAYLIST_VOICES))
+# shared recordings), and each voice "in evidenza" in the full mix. A choir with one voice has the first only.
+ALBUMS = ('choir', *VOICES, *(f'lead-{voice}' for voice in VOICES)) if len(VOICES) > 1 else ('choir',)
 
 
 def choir_recordings(song, entries):
@@ -314,7 +325,7 @@ def choir_recordings(song, entries):
     at; the score plays them only at that tempo and in the printed key."""
     # Piano parts (songs no synthesizer can sing) are for the playlists only: the score plays its own piano.
     files = {e['voice']: e['file'] for e in entries
-             if e['voice'] in PLAYLIST_VOICES and 'transpose' not in e and not e.get('piano')}
+             if e['voice'] in VOICES and 'transpose' not in e and not e.get('piano')}
     if not files:
         return None
     tempo = next((e['tempo'] for e in entries if e['voice'] in files and 'tempo' in e), song['tempo'])
@@ -342,9 +353,14 @@ def recordings_payload():
             if song.get('hidden'):
                 continue
             entries = index['songs'].get(song['id'], [])
+            # A song in unison is in every voice's albums, with its one part.
+            only = song_voices(song)[0] if len(song_voices(song)) == 1 else None
             if album == 'choir':
                 tracks = [{'file': e['file'], 'voice': 'choir', 'intro': False, 'seconds': e.get('seconds', 0)}
                           for e in entries if e['voice'] == 'choir']
+            elif only:
+                tracks = [{'file': t['play'], 'voice': only, 'intro': True, 'seconds': t['play_seconds']}
+                          for t in entries if t['voice'] == only and 'play' in t]
             elif album.startswith('lead-'):
                 voice = album.removeprefix('lead-')
                 tracks = [{'file': e['lead'], 'voice': album, 'intro': True, 'seconds': e.get('lead_seconds', 0)}

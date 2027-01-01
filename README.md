@@ -5,6 +5,9 @@ Each song is transcribed into editable data, played back voice by voice and
 printed as a clean PDF. These are internal rehearsal copies, not editions for
 distribution.
 
+Another choir can reuse the app with its own songs and voices, without programming:
+[handoff/](handoff/README.md) (in Italian) has the guides, the prompts for Claude, ChatGPT and Gemini, and the costs.
+
 ## Run
 
 ```sh

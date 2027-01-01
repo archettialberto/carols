@@ -5,7 +5,9 @@ import sys
 from pathlib import Path
 import xml.etree.ElementTree as ET
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from music import ROOT, VOICES, load_songs, parse_bar, performance
+from music import CHOIR_VOICES, ROOT, bar_count, load_songs, parse_bar, performance, song_voices
+
+CLEFS={v['id']:v['clef'] for v in CHOIR_VOICES}
 
 
 def element(parent, tag, value=None, **attributes):
@@ -20,7 +22,7 @@ def musicxml(song, verse='all'):
     ident=element(root,'identification')
     listing=element(root,'part-list')
     perf=performance(song,verse)
-    staves=[(voice.title(),voice,perf) for voice in VOICES]
+    staves=[(voice.title(),voice,perf) for voice in song_voices(song)]
     descant=song.get('descant')
     if descant:
         # An extra sung part (a descant) on its own staff, with its own words: the soprano of a copy.
@@ -44,9 +46,9 @@ def musicxml(song, verse='all'):
                 time=element(attrs,'time')
                 element(time,'beats',song['meter'][0]);element(time,'beat-type',song['meter'][1])
                 clef=element(attrs,'clef')
-                element(clef,'sign','F' if voice=='bass' else 'G')
-                element(clef,'line',4 if voice=='bass' else 2)
-                if voice=='tenor': element(clef,'clef-octave-change',-1)
+                element(clef,'sign','F' if CLEFS[voice]=='bass' else 'G')
+                element(clef,'line',4 if CLEFS[voice]=='bass' else 2)
+                if CLEFS[voice]=='treble-8': element(clef,'clef-octave-change',-1)
                 direction=element(measure,'direction')
                 met=element(element(direction,'direction-type'),'metronome')
                 element(met,'beat-unit','quarter');element(met,'per-minute',song['tempo'])
@@ -138,7 +140,8 @@ def midi(song, verse='all'):
     header+=b'\x00\xff\x58\x04'+bytes([song['meter'][0],song['meter'][1].bit_length()-1,24,8])
     header+=b'\x00\xff\x59\x02'+bytes([song['key_fifths'] % 256,0])
     tracks=[chunk(b'MTrk',header+b'\x00\xff\x2f\x00')]
-    for channel,voice in enumerate(VOICES):
+    for channel,voice in enumerate(song_voices(song)):
+        if channel>8: channel+=1  # channel 10 is percussion
         notes=[]
         for n in perf['events'][voice]:
             notes.append((round(n['start']*480),1,bytes([0x90+channel,n['midi'],78])))
@@ -151,7 +154,7 @@ def midi(song, verse='all'):
         body+=vlq(round(perf['duration']*480)-previous)+b'\xff\x2f\x00'
         tracks.append(chunk(b'MTrk',body))
     if perf['backing_events']:
-        channel=4;notes=[]
+        channel=max(4,len(song_voices(song)));notes=[]
         for n in perf['backing_events']:
             notes.append((round(n['start']*480),1,bytes([0x90+channel,n['midi'],68])))
             notes.append((round((n['start']+n['duration'])*480),0,bytes([0x80+channel,n['midi'],0])))
@@ -168,5 +171,5 @@ if __name__=='__main__':
     for song in load_songs():
         (ROOT/'exports'/f"{song['id']}.musicxml").write_bytes(musicxml(song))
         (ROOT/'exports'/f"{song['id']}.mid").write_bytes(midi(song))
-        print(f"{song['title']}: {len(song['parts']['soprano'])} source measures, "
+        print(f"{song['title']}: {bar_count(song)} source measures, "
               f"{len(performance(song,'all')['bars'])} played measures; MusicXML + MIDI exported")

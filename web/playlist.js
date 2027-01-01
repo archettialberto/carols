@@ -7,9 +7,9 @@ const Playlist = (() => {
   const el = id => document.getElementById(id);
   // "Christmas Carols" (the whole choir, songs only), each voice alone with its intro, then each
   // voice "in evidenza" (the full mix with that voice in front).
-  const parts = ['soprano', 'alto', 'tenor', 'bass'];
+  const parts = UI.voices.length > 1 ? UI.voices : [];
   const albumVoices = ['choir', ...parts, ...parts.map(voice => `lead-${voice}`)];
-  const voiceName = voice => t({soprano:'albumSoprano', alto:'albumAlto', tenor:'albumTenor', bass:'albumBass'}[voice]);
+  const voiceName = voice => UI.voice(voice)?.group;
   const albumName = album => album === 'choir' ? t('albumChoir')
     : album.startsWith('lead-') ? `${voiceName(UI.part(album))} ${t('inEvidence')}` : voiceName(album);
   const stepVoice = voice => ({all:t('voiceAll'), 'tenor-bass':t('voiceTenorBass')}[voice] || albumName(voice));
@@ -19,7 +19,7 @@ const Playlist = (() => {
   // Every album plays its songs in the choir's fixed order (music.SONG_ORDER), as Spartiti.
   const songs = v => data[v] || [];
   const length = item => item.tracks.reduce((sum, track) => sum + track.seconds, 0);
-  const cover = v => UI.cover(v, voiceName(UI.part(v)) || albumName(v), (voiceName(UI.part(v)) || '')[0], v.startsWith('lead-'));
+  const cover = v => UI.cover(v, voiceName(UI.part(v)) || albumName(v), UI.voice(UI.part(v))?.key, v.startsWith('lead-'));
 
   /* Lock-screen artwork: the song's tile drawn large (a canvas, as Media Session needs an image). */
   const artwork = {};

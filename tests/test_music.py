@@ -200,15 +200,15 @@ class EmojiTest(unittest.TestCase):
         """Emojis whose default is text (🕯️, ☀️, ❄️, 🖨️) need U+FE0F and draw off-centre or as text
         in HTML on some phones: songs and the page use colour-by-default emojis only. The two album
         seasons that need it (☀️ altos, ❄️ basses) are drawn only inside SVG covers and the lock-screen
-        canvas, centred by their text anchor, and written as \\uFE0F escapes in web/ui.js."""
+        canvas, centred by their text anchor, and written as \\uFE0F escapes in web/voices.js."""
         import pathlib
         root = pathlib.Path(__file__).resolve().parent.parent
         emojis = [s['emoji'] for s in load_songs()]
         self.assertEqual(len(emojis), len(set(emojis)), 'song emojis must be unique')
-        for name in ['playlist.js', 'player.js', 'ui.js', 'index.html']:
+        for name in ['playlist.js', 'player.js', 'ui.js', 'voices.js', 'index.html']:
             self.assertNotIn('️', (root/'web'/name).read_text(), name)
         for emoji in emojis:
             self.assertNotIn('️', emoji)
-        ui = (root/'web'/'ui.js').read_text()
-        self.assertIn("alto:'\\u2600\\uFE0F'", ui)
-        self.assertIn("bass:'\\u2744\\uFE0F'", ui)
+        ui = (root/'web'/'voices.js').read_text()
+        self.assertIn('"\\u2600\\uFE0F"', ui)
+        self.assertIn('"\\u2744\\uFE0F"', ui)

@@ -3,7 +3,6 @@
    glance: every stanza's opening words in the order sung, the refrain (R.) after them. Built for a phone
    held in one hand: the keys and the song buttons sit in the lower half. */
 const Director = (() => {
-  const parts = ['soprano', 'alto', 'tenor', 'bass'];
   const solfege = {C:'Do', D:'Re', E:'Mi', F:'Fa', G:'Sol', A:'La', B:'Si'};
   const sharps = ['Do', 'Do♯', 'Re', 'Re♯', 'Mi', 'Fa', 'Fa♯', 'Sol', 'Sol♯', 'La', 'La♯', 'Si'];
   const flats = ['Do', 'Re♭', 'Re', 'Mi♭', 'Mi', 'Fa', 'Sol♭', 'Sol', 'La♭', 'La', 'Si♭', 'Si'];
@@ -11,7 +10,7 @@ const Director = (() => {
   let list = [], current = null, shift = 0;
   const sounding = {};
   const $ = id => document.getElementById(id);
-  const cap = word => word[0].toUpperCase() + word.slice(1);
+  const partsOf = song => UI.voices.filter(voice => song.parts[voice]);
 
   /* The note's Italian name: as printed in the original key; transposed, spelled for the new key
      (sharps in sharp keys, flats in flat keys). */
@@ -41,7 +40,8 @@ const Director = (() => {
      the order sung (repeats and verse_order included), the refrain (R.) with its words every time. */
   function plan(song) {
     const lyrics = song.performance.lyrics;
-    const lead = lyrics.soprano?.length ? 'soprano' : parts.reduce((best, part) => (lyrics[part]?.length || 0) > (lyrics[best]?.length || 0) ? part : best);
+    const parts = partsOf(song);
+    const lead = lyrics[parts[0]]?.length ? parts[0] : parts.reduce((best, part) => (lyrics[part]?.length || 0) > (lyrics[best]?.length || 0) ? part : best);
     const runs = [];
     for (const cue of lyrics[lead] || []) {
       const section = cue.section || 'verse', last = runs.at(-1);
@@ -69,11 +69,14 @@ const Director = (() => {
   }
 
   function renderKeys() {
+    const parts = partsOf(current);
+    $('director-keys').style.setProperty('--keys', Math.min(4, parts.length));
+    $('director-keys').classList.toggle('many', parts.length > 4);
     $('director-keys').replaceChildren(...parts.map(part => {
       const first = firstNote(part), button = document.createElement('button');
       button.type = 'button'; button.className = 'pitch-key'; button.dataset.part = part;
       button.style.setProperty('--key-ink', UI.ink[part]);  // the voice's ink, as on its playlist cover
-      const name = t(`album${cap(part)}`);
+      const name = UI.voice(part).group;
       button.innerHTML = `<span class="pk-part">${UI.esc(name)}</span>
         <span class="pk-note">${first ? UI.esc(noteName(first.note)) : '—'}</span>
         <span class="pk-enters">${first?.enters ? UI.esc(t('entersAt', {n:first.enters})) : ''}</span>`;

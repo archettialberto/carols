@@ -4,11 +4,13 @@ const UI = (() => {
   const esc = value => String(value).replace(/[&<>"]/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;'}[c]));
   const clock = seconds => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
   // Deep inks per playlist: the whole choir black, then madder, ochre, pine and indigo, high to low.
-  const ink = {choir:'#1e1a16', soprano:'#7f2232', alto:'#8a5d17', tenor:'#2c5440', bass:'#283a5e'};
+  const voices = CHOIR_VOICES.map(voice => voice.id), voice = id => CHOIR_VOICES.find(item => item.id === id);
+  const each = field => Object.fromEntries(CHOIR_VOICES.map(item => [item.id, item[field]]));
+  const ink = {choir:'#1e1a16', ...each('ink')};
   const gilt = '#e6d29c', fell = "font-family:'IM Fell English',Georgia,serif";
   // One season per voice, never a song's emoji. ☀ and ❄ need U+FE0F to draw in colour; inside SVG
   // they are centred by the text anchor, so the old off-centre problem of HTML layout does not apply.
-  const season = {choir:'🎄', soprano:'🌸', alto:'\u2600\uFE0F', tenor:'🍂', bass:'\u2744\uFE0F'};
+  const season = {choir:'🎄', ...each('season')};
   const part = album => (album || 'choir').replace(/^lead-/, '');
 
   /* A song's tile: the playlist's ink (the choir's black outside playlists) with its emoji. */
@@ -62,5 +64,5 @@ const UI = (() => {
     };
     addEventListener('pointermove', move); addEventListener('pointerup', end); addEventListener('pointercancel', end);
   }
-  return {esc, clock, ink, season, part, tile, cover, row, grip, drag};
+  return {esc, clock, voices, voice, ink, season, part, tile, cover, row, grip, drag};
 })();

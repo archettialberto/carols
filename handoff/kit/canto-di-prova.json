@@ -1,0 +1,139 @@
+{
+  "id": "canto-di-prova",
+  "title": "Canto di prova",
+  "emoji": "🎼",
+  "meter": [
+    4,
+    4
+  ],
+  "key_fifths": 0,
+  "tempo": 92,
+  "review_notes": [
+    "Esempio originale, libero da diritti (CC0): cancellalo quando hai aggiunto il primo canto."
+  ],
+  "parts": {
+    "soprano": [
+      "G4:1 G4:1 A4:1 G4:1",
+      "C5:2 B4:2",
+      "A4:1 A4:1 G4:1 F4:1",
+      "E4:4",
+      "F4:1 G4:1 A4:1 A4:1",
+      "G4:1 A4:1 G4:1 E4:1",
+      "D4:3 D4:1",
+      "C4:4"
+    ],
+    "alto": [
+      "E4:1 E4:1 F4:1 E4:1",
+      "G4:2 G4:2",
+      "E4:1 F4:1 E4:1 D4:1",
+      "C4:4",
+      "C4:1 C4:1 C4:1 D4:1",
+      "D4:1 E4:1 E4:1 C4:1",
+      "B3:3 B3:1",
+      "C4:4"
+    ],
+    "tenor": [
+      "C4:1 C4:1 C4:1 C4:1",
+      "E4:2 D4:2",
+      "C4:1 C4:1 C4:1 B3:1",
+      "G3:4",
+      "A3:1 G3:1 A3:1 A3:1",
+      "B3:1 C4:1 C4:1 C4:1",
+      "G3:3 F3:1",
+      "E3:4"
+    ],
+    "bass": [
+      "C3:1 C3:1 F3:1 C3:1",
+      "C3:2 G3:2",
+      "A3:1 F3:1 C3:1 G3:1",
+      "C3:4",
+      "F3:1 E3:1 F3:1 F3:1",
+      "G3:1 A3:1 C3:1 C3:1",
+      "G2:3 G2:1",
+      "C3:4"
+    ]
+  },
+  "playback": [
+    {
+      "measure": 1
+    },
+    {
+      "measure": 2
+    },
+    {
+      "measure": 3
+    },
+    {
+      "measure": 4
+    },
+    {
+      "measure": 5
+    },
+    {
+      "measure": 6
+    },
+    {
+      "measure": 7
+    },
+    {
+      "measure": 8
+    }
+  ],
+  "systems": [
+    {
+      "first_measure": 1,
+      "barlines": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    },
+    {
+      "first_measure": 5,
+      "barlines": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "title": "Strofa 1",
+      "lyrics": {
+        "all": [
+          "0:Tut- 1:ti‿in- 2:sie- 3:me",
+          "0:noi 2:can-",
+          "0:tia- 1:mo‿in 2:li- 3:ber-",
+          "0:tà,",
+          "0:o- 1:gni 2:vo- 3:ce",
+          "0:nel 1:suo 2:co- 3:ro",
+          "0:can- 3:te-",
+          "0:rà."
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "title": "Strofa 2",
+      "lyrics": {
+        "all": [
+          "0:Pia- 1:no 2:pia- 3:no",
+          "0:la 2:can-",
+          "0:zo- 1:ne 2:cre- 3:sce-",
+          "0:rà,",
+          "0:e 1:do- 2:ma- 3:ni",
+          "0:tut- 1:ta‿in- 2:tor- 3:no",
+          "0:suo- 3:ne-",
+          "0:rà."
+        ]
+      }
+    }
+  ],
+  "shared_lyrics": true
+}

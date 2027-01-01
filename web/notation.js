@@ -1,13 +1,15 @@
 /* Convert the same timed notes used by the player into engraved SVG with abcjs. */
 const ScoreNotation = (() => {
-  const allVoices = ['soprano','alto','tenor','bass'];
+  const allVoices = CHOIR_VOICES.map(voice => voice.id);
+  const clefs = {organ_lh:'bass', ...Object.fromEntries(CHOIR_VOICES.map(voice => [voice.id, voice.clef]))};
+  const clefOf = voice => clefs[voice] || 'treble';
   const lengths = {.25:'/4', .5:'/2', .75:'3/4', 1:'', 1.5:'3/2', 2:'2', 3:'3', 4:'4'};
   const keys = {'-7':'Cb','-6':'Gb','-5':'Db','-4':'Ab','-3':'Eb','-2':'Bb','-1':'F',0:'C',1:'G',2:'D',3:'A',4:'E',5:'B',6:'F#',7:'C#'};
   function pitchToken(pitch, voice, keyFifths, state = new Map(), record = true) {
     if (pitch === 'R') return 'z';
     let octave = Number(pitch.at(-1));
     // treble-8 prints written pitches; the canonical note and Web Audio stay at sounding pitch.
-    if (voice === 'tenor') octave++;
+    if (clefOf(voice) === 'treble-8') octave++;
     let letter = octave >= 5 ? pitch[0].toLowerCase() : pitch[0];
     letter += octave > 5 ? "'".repeat(octave-5) : octave < 4 ? ','.repeat(4-octave) : '';
     const expected = keyFifths > 0 ? 'FCGDAEB'.slice(0,keyFifths) : 'BEADGCF'.slice(0,-keyFifths);
@@ -23,7 +25,6 @@ const ScoreNotation = (() => {
     const lines = ['X:1', `M:${song.meter.join('/')}`, 'L:1/4',
       '%%stretchlast 1', `%%staffsep ${options.staffsep || 55}`, '%%vocalfont Georgia 13', '%%annotationfont Georgia 11',
       `%%score [${voices.map((v,i) => v.startsWith('organ') ? '' : 'V'+i).filter(Boolean).join(' ')}]${voices.some(v => v.startsWith('organ')) ? ' {'+voices.map((v,i) => v.startsWith('organ') ? 'V'+i : '').filter(Boolean).join(' ')+'}' : ''}`];
-    const clefOf = voice => voice === 'bass' || voice === 'organ_lh' ? 'bass' : voice === 'tenor' ? 'treble-8' : 'treble';
     // A system opens in the key of its first bar; later changes are inline (see below).
     const startKey = bars.length ? (bars[0].key_fifths ?? song.key_fifths) : song.key_fifths;
     voices.forEach((voice,i) => lines.push(`V:V${i} clef=${clefOf(voice)} ${names[voice] === '' ? '' : ` name="${names[voice] || voice}"`}`));

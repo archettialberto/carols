@@ -1,6 +1,6 @@
 """A printed measure occurs once; alternate stanza syllables share its note grid."""
 from copy import deepcopy
-from music import VOICES, midi_pitch, parse_bar, performance
+from music import CHOIR_VOICES, bar_count, midi_pitch, parse_bar, performance, song_voices
 
 
 ORGAN = ('organ_rh', 'organ_lh')
@@ -15,7 +15,7 @@ def organ_staves(song):
         return sum(pitches) / len(pitches) if pitches else 60
     hands = {'organ_rh': [l for l, b in lanes.items() if mean(b) >= 60], 'organ_lh': [l for l, b in lanes.items() if mean(b) < 60]}
     out = []
-    for index in range(len(song['parts']['soprano'])):
+    for index in range(bar_count(song)):
         bar = {}
         for hand, names in hands.items():
             events = []
@@ -40,6 +40,7 @@ def organ_staves(song):
 
 
 def compact_score(song):
+    voices=song_voices(song)
     # The first time each verse plays each source measure (verses may use different measures).
     played={}
     for verse in song['verses']:
@@ -47,7 +48,7 @@ def compact_score(song):
         for bar in performance(song,verse['number'])['bars']:
             first.setdefault(bar['measure'],bar)
         played[verse['number']]=first
-    count=len(song['parts']['soprano'])
+    count=bar_count(song)
     bars=[]
     variants=[]
     for index in range(count):
@@ -55,7 +56,7 @@ def compact_score(song):
         versions=[{index:played[n][index+1]} for n in singing]
         bar=deepcopy(versions[0][index])
         bar['lyric_numbers']=singing
-        for voice in VOICES:
+        for voice in voices:
             sequences=[]
             lyric_maps=[]
             boundaries=set()
@@ -139,13 +140,13 @@ def compact_score(song):
                         if lyric and first and lyric['text']==first['text'] and first['syllabic']==lyric['syllabic']:
                             lyric.clear()
                 own=layout.get('voice_lyrics',{}).get(voice)
-                if shared and voice!='soprano' and not (own and own[0]<=m<=own[1]):
+                if shared and voice!=voices[0] and not (own and own[0]<=m<=own[1]):
                     # The words and their timing are shared by all voices: one readable set is enough,
                     # except where the print gives a part its own staggered words.
                     note['lyrics']=[]
         for mark in layout.get('annotations',[]):
             if mark['measure']!=m: continue
-            notes=bar['parts'][mark.get('voice','soprano')]
+            notes=bar['parts'][mark.get('voice',voices[0])]
             if 'beat' in mark:
                 at=0
                 for note in notes:
@@ -155,8 +156,8 @@ def compact_score(song):
 
     instructions=layout.get('instructions','')
     notes=[]
-    names={'soprano':'Soprano','alto':'Contralto','tenor':'Tenore','bass':'Basso'}
-    # One footnote per group of stanzas: list voices only when not all four rearticulate.
+    names={v['id']:v['name'] for v in CHOIR_VOICES if v['id'] in voices}
+    # One footnote per group of stanzas: list voices only when not all of them rearticulate.
     groups={}
     for variant in variants:
         groups.setdefault(tuple(variant['verses']),{}).setdefault(variant['measure'],[]).append(variant['voice'])
@@ -164,8 +165,8 @@ def compact_score(song):
         by_voices={}
         for measure,group in measures.items():
             by_voices.setdefault(tuple(v for v in names if v in group),[]).append(measure)
-        for voices,numbers in by_voices.items():
-            who='Tutte le voci' if len(voices)==4 else ', '.join(names[v] for v in voices)
+        for group,numbers in by_voices.items():
+            who='Tutte le voci' if len(group)==len(voices) else ', '.join(names[v] for v in group)
             where=('battuta ' if len(numbers)==1 else 'battute ')+' e '.join(map(str,sorted(numbers)))
             notes.append(f"* {who}, {where}: nella strofa {', '.join(map(str,verses))} non si esegue "
                          f"la legatura: le due note sono riarticolate.")

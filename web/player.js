@@ -3,7 +3,7 @@
    that scrolls under a fixed cursor; Play from the beginning opens like a playlist track, with the
    starting note on the piano and a metronome count-in. */
 const $ = id => document.getElementById(id);
-const voices = ['soprano', 'alto', 'tenor', 'bass'];
+let voices = UI.voices;  // those of the current song, high to low
 const selected = new Set(voices);
 let songs = [], song, performanceData;
 let audio, master, backingBus, playing = false, starting = false, position = 0;
@@ -226,7 +226,7 @@ async function startAudio() {
   await audio.resume();
   if (!master) {
     master = audio.createGain(); master.connect(audio.destination);
-    for (const voice of voices) { voiceBuses[voice] = audio.createGain(); voiceBuses[voice].connect(master); }
+    for (const voice of UI.voices) { voiceBuses[voice] = audio.createGain(); voiceBuses[voice].connect(master); }
     backingBus = audio.createGain(); backingBus.connect(master);
     updateAudioMix();
   }
@@ -338,6 +338,7 @@ function showError(message) { $('error').textContent = message; $('error').hidde
 function chooseSong(next) {
   pause();
   song = next; performanceData = song.performance;
+  voices = UI.voices.filter(voice => song.parts[voice]);
   transpose = 0; zoom = 1; digitalKey = ''; digitalView = null; position = 0;
   $('song-title').textContent = song.title;
   $('seek').max = performanceData.duration;
@@ -354,12 +355,12 @@ function chooseSong(next) {
 /* Voices: Tutti and one key per part; one tap puts the part "in evidenza", a second isolates it, a
    third returns to all voices. Songs with an accompaniment add "Base" (organ, then piano, then off). */
 function renderVoices() {
-  const keys = [['all', t('allShort')], ...voices.map(voice => [voice, t(voice)[0]])];
+  const keys = [['all', t('allShort')], ...voices.map(voice => [voice, UI.voice(voice).key])];
   if (song.backing_track) keys.push(['backing', t('backingShort')]);
   $('voices').replaceChildren(...keys.map(([value, text]) => {
     const button = document.createElement('button'); button.type = 'button'; button.className = 'voice-chip'; button.dataset.voice = value;
     if (value === 'all' || value === 'backing') button.textContent = text;
-    else { const b = document.createElement('b'); b.textContent = text; button.append(b); button.setAttribute('aria-label', t(`album${value[0].toUpperCase()}${value.slice(1)}`)); }
+    else { const b = document.createElement('b'); b.textContent = text; button.append(b); button.setAttribute('aria-label', UI.voice(value).group); }
     button.onclick = () => {
       if (value === 'all') return setMode('all');
       if (value === 'backing') return setMode(mode === 'backing:organ' ? 'backing:piano' : mode === 'backing:piano' ? 'all' : 'backing:organ');
@@ -368,6 +369,9 @@ function renderVoices() {
     return button;
   }));
   if (!song.backing_track && mode.startsWith('backing:')) mode = 'all';
+  // A voice chosen in another song may not sing here; one voice alone has nothing to choose.
+  if (voices.length < 2 || !(mode === 'all' || backingOnly || voices.includes(mode.replace('lead:', '')))) mode = mode.startsWith('backing:') ? mode : 'all';
+  document.querySelector('.voice-group').hidden = keys.length < 3;
   setMode(mode, false);
 }
 function setMode(next, render = true) {
@@ -391,8 +395,8 @@ function modeLabel() {
   if (mode === 'all') return t('allVoices');
   if (mode === 'backing:organ') return t('backingOrgan');
   if (mode === 'backing:piano') return t('backingPiano');
-  const voice = mode.replace('lead:', ''), name = t(`album${voice[0].toUpperCase()}${voice.slice(1)}`);
-  return mode.startsWith('lead:') ? `${name} ${t('inEvidence')}` : t(`solo${voice[0].toUpperCase()}${voice.slice(1)}`);
+  const voice = mode.replace('lead:', ''), name = UI.voice(voice).group;
+  return mode.startsWith('lead:') ? `${name} ${t('inEvidence')}` : `Solo ${name.toLowerCase()}`;
 }
 function renderSummary() {
   // Songs with a recorded choir: say when the piano plays instead (another key, or chosen).
@@ -491,7 +495,7 @@ function renderScore() {
     sheet.style.width = `${width}px`;
     // No words in the staves: they are read from the sliding line below, so the staves sit closer.
     digitalView = ScoreNotation.render(sheet.querySelector('.notation'), song, bars, voices,
-      Object.fromEntries(voices.map(v => [v, phone ? '' : t(v)])), width, note => seek(note.start, true), {paddingtop:8, transpose, lyricVoices:[], staffsep:44});
+      Object.fromEntries(voices.map(v => [v, phone ? '' : UI.voice(v).name])), width, note => seek(note.start, true), {paddingtop:8, transpose, lyricVoices:[], staffsep:44});
     digitalKey = key;
   }
   // Room = the view's height minus everything else in it (head, options, words): the words stay
@@ -543,7 +547,7 @@ function stepPan() {
 // Lyrics run as one line that turns a bar at a time, like the score: the current bar's words start
 // near the left edge, so the next bars are visible ahead (read-ahead). They follow the voice heard.
 let lyricSpans = [], lyricTimeline = null, lyricOffset = -1;
-function lyricVoice() { return emphasizedVoice || (selected.size === 1 ? [...selected][0] : 'soprano'); }
+function lyricVoice() { return emphasizedVoice || (selected.size === 1 ? [...selected][0] : voices[0]); }
 function renderLyrics() {
   const timeline = performanceData.lyrics[lyricVoice()] || [];
   if (timeline === lyricTimeline) return;

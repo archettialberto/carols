@@ -29,6 +29,13 @@ Turn the PDFs in `songs/` into actual editable music and a very simple local cho
 
 Run locally: `python app.py`, then open http://localhost:8000. Validate with `python -m unittest discover -s tests`.
 
+- The choir's voices are listed once, in `web/voices.js` (id, name, group, key, clef, ink, season; read by the
+  browser, `music.py` and the PDFs). A song's `parts` may use only some of them, even one. Never hardcode S/A/T/B.
+- `handoff/` (Italian, for non-technical people and their web agents) turns a copy of this repository into
+  another choir's app: `tools/new_choir.py` (run by the “Nuovo coro” workflow), `tools/import_musicxml.py`
+  (MusicXML → song JSON) and `tools/fill_missing.py` (the Pages workflow makes missing PDFs and piano parts).
+  Keep `tests/test_handoff.py` passing; when the format, the look tokens or a service's price changes, update the guides.
+
 ## Practice interface and lyrics
 
 - Keep the name **Christmas Carol Choir** in English, preceded by the 🎄 emoji (also the app
@@ -252,7 +259,8 @@ Run locally: `python app.py`, then open http://localhost:8000. Validate with `py
   The build skips a song whose inputs (parts, title, data, `tools/recordings.py`) match the fingerprint
   in `recordings/<song>/.build` and whose tracks exist; the workflow keeps the tracks in `actions/cache`,
   so a publish rebuilds only changed songs.
-- Cantai sings only English and Latin (Cantai FAQ, checked 2026-11-15; an earlier note here claimed
+- Cantai's FAQ lists Italian too, marked experimental (checked 2027-01-01, not tried here). Our recordings were
+  made when it sang only English and Latin (checked 2026-11-15; an earlier note here claimed
   Italian, which the user could not find). Dio ci benedirà is rendered with the English voice from
   `scratch/dio-ci-benedira-italian.musicxml` (Italian respelled, every syllable its own word: joined
   words were re-split by Cantai's English rules, putting syllables early); the plain file is

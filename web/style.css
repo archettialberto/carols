@@ -188,11 +188,15 @@ body[data-view=practice] main { padding-bottom:0; }
 .notation .playing-note, .notation .playing-note path, .notation .playing-note text { fill:var(--score-now) !important; opacity:1; }
 /* Emphasis fades whole voices: notes, stems, beams, rests and bar lines all carry abcjs-vN. Staff
    lines and the bracket carry voice 0's class too, so they are excluded. */
-.notation[data-lead]:not([data-lead=""]) :is(.abcjs-v0, .abcjs-v1, .abcjs-v2, .abcjs-v3):not(.abcjs-staff, .abcjs-bracket) { opacity:.32; transition:opacity .2s; }
+.notation[data-lead]:not([data-lead=""]) :is(.abcjs-v0, .abcjs-v1, .abcjs-v2, .abcjs-v3, .abcjs-v4, .abcjs-v5, .abcjs-v6, .abcjs-v7):not(.abcjs-staff, .abcjs-bracket) { opacity:.32; transition:opacity .2s; }
 .notation[data-lead="0"]:not([data-lead=""]) .abcjs-v0:not(.abcjs-staff, .abcjs-bracket),
 .notation[data-lead="1"]:not([data-lead=""]) .abcjs-v1:not(.abcjs-staff, .abcjs-bracket),
 .notation[data-lead="2"]:not([data-lead=""]) .abcjs-v2:not(.abcjs-staff, .abcjs-bracket),
-.notation[data-lead="3"]:not([data-lead=""]) .abcjs-v3:not(.abcjs-staff, .abcjs-bracket) { opacity:1; }
+.notation[data-lead="3"]:not([data-lead=""]) .abcjs-v3:not(.abcjs-staff, .abcjs-bracket),
+.notation[data-lead="4"]:not([data-lead=""]) .abcjs-v4:not(.abcjs-staff, .abcjs-bracket),
+.notation[data-lead="5"]:not([data-lead=""]) .abcjs-v5:not(.abcjs-staff, .abcjs-bracket),
+.notation[data-lead="6"]:not([data-lead=""]) .abcjs-v6:not(.abcjs-staff, .abcjs-bracket),
+.notation[data-lead="7"]:not([data-lead=""]) .abcjs-v7:not(.abcjs-staff, .abcjs-bracket) { opacity:1; }
 .cursor { position:absolute; top:8px; bottom:8px; width:3px; margin-left:-1.5px; border-radius:2px; pointer-events:none; background:var(--score-cursor); }
 .lyrics { position:relative; overflow:hidden; padding:12px 0 14px; border-top:1px solid var(--rule);
   -webkit-mask-image:linear-gradient(90deg, #000 88%, transparent); mask-image:linear-gradient(90deg, #000 88%, transparent); }
@@ -213,10 +217,11 @@ body[data-view=director] main { padding-bottom:0; }
 .plan-mark, .plan-words { font:400 clamp(19px, 2.4vw, 23px)/1.3 var(--text); font-variant-numeric:lining-nums; }
 .plan-mark { color:var(--rubric); text-align:right; white-space:nowrap; }
 .director-tools { display:grid; gap:12px; padding-bottom:calc(24px + env(safe-area-inset-bottom)); }
-.pitch-keys { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:10px; }
+.pitch-keys { display:grid; grid-template-columns:repeat(var(--keys, 4), minmax(0, 1fr)); gap:10px; }
 /* Each key in its voice's ink (the playlist covers'), ivory type; a gilt ring while it sounds. */
 .pitch-key { touch-action:none; -webkit-touch-callout:none; user-select:none; -webkit-user-select:none; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; min-height:clamp(96px, 17dvh, 150px); padding:10px 8px;
   border-radius:12px; background:var(--key-ink); color:#fbf3df; transition:box-shadow .12s, transform .08s; }
+.pitch-keys.many .pitch-key { min-height:72px; }
 .pitch-key:active:enabled { transform:scale(.97); }
 .pk-part { font:400 19px/1.1 var(--display); }
 .pk-note { font:400 clamp(38px, 10vw, 56px)/1 var(--display); }
@@ -282,7 +287,7 @@ body.mini-open main { padding-bottom:210px; }
   body[data-view=director] .appbar, body[data-view=director] .tabs { display:none; }
   .director { height:100dvh; padding-top:6px; gap:10px; }
   .director-tools { padding-bottom:calc(12px + env(safe-area-inset-bottom)); }
-  .pitch-keys { grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:10px; }
+  .pitch-keys { grid-template-columns:repeat(auto-fit, minmax(40%, 1fr)); gap:10px; }
   .tabs a { padding:4px 10px; }
   .practice { height:calc(100dvh - var(--dock-h, 90px)); padding-top:6px; }
   .score-titles h1 { font-size:25px; }
