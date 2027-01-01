@@ -27,7 +27,8 @@ una sola, rallenta, cambia tonalità, offre playlist da ascoltare e un PDF da st
 
 Prima di iniziare guarda [quanto costa](costi.md): il percorso base è a **0 €**.
 
-**Comincia così:** apri [prompt.md](prompt.md), copia il "Prompt 1" in Claude, ChatGPT o Gemini, e fatti accompagnare.
+**Comincia così:** scarica [progetto.md](progetto.md) e [AGENTE.md](AGENTE.md) (pulsante **Download raw file**), allegali a Claude, ChatGPT
+o Gemini e scrivi: *"Leggi progetto.md e dimmi da dove partiamo."* In alternativa copia il "Prompt 1" di [prompt.md](prompt.md).
 
 ## Basta una chat o serve altro?
 
@@ -47,7 +48,7 @@ canto, crea pianoforte e PDF e pubblica.
 Anche gli agenti della seconda colonna si usano dal browser: niente da installare.
 
 **Se la chat dice che non riesce ad aprire i link:** apri tu il file su GitHub, premi **Download raw file**
-(la freccia in giù) e allegalo alla chat. Il file indispensabile è [AGENTE.md](AGENTE.md).
+(la freccia in giù) e allegalo alla chat. I file indispensabili sono [progetto.md](progetto.md) e [AGENTE.md](AGENTE.md).
 
 ## Tre cose da sapere prima
 
